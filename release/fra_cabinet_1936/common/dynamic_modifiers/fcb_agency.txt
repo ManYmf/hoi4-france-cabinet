@@ -1,0 +1,5 @@
+fcb_agency_workers = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_spy_intel
+	civilian_factory_use = fcb_agency_cost
+}

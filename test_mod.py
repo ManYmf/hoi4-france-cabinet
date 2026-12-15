@@ -11,6 +11,10 @@ from build import DIST, GAME, SLUG, build
 from clause import Block, db, read
 from plan import (
     ADVISORS,
+    AGENCY_CREATION_COST,
+    AGENCY_DAYS,
+    AGENCY_OPENING,
+    AGENCY_PROJECTS,
     AVIATION,
     EQUIPMENT,
     FAST,
@@ -66,7 +70,7 @@ class DatabaseChecks(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             build(ROOT, Path(folder))
             self.assertEqual(digest(Path(folder)), digest(DIST))
-        self.assertEqual(len(digest(DIST)), 16)
+        self.assertEqual(len(digest(DIST)), 18)
         desc = read(DIST / (SLUG + ".mod"))
         self.assertEqual(desc.get("path"), '"mod/' + SLUG + '"')
         self.assertEqual(desc.get("supported_version"), '"1.20.*"')
@@ -92,7 +96,8 @@ class DatabaseChecks(unittest.TestCase):
             """AND ENG NOT OR add_idea ai_will_do allowed amount available building communism compare complete_effect cost creator days
             defined_text effect else else_if equipment factor fire_only_once flag focus icon include_constructions include_locked infrastructure
             instant_build level limit localization_key max min name on_actions on_daily_FRA political_advisor popup priority progress ratio
-            remove_idea requested_factories size slots text trigger type value var version_name visible""".split()
+            remove_idea requested_factories size slots text trigger type value var version_name visible
+            FRA civilian_factory_use enable bypass_recruitment modifier nationalities""".split()
         )
         keys = {n.key for n in self.nodes if not n.key.isnumeric() and not n.key.startswith("fcb_")}
         self.assertFalse(
@@ -136,7 +141,60 @@ class DatabaseChecks(unittest.TestCase):
                 self.assertEqual(n.val.get("value"), "1")
                 self.assertGreater(int(n.val.get("days")), 0)
         self.assertFalse(any("FCB_QA" in str(n.val) for n in self.nodes if n.key == "log"))
-        self.assertTrue(all(n.op or n.key == "political_advisor" for n in self.nodes))
+        self.assertTrue(all(n.op or n.key in {"political_advisor", "FRA"} for n in self.nodes))
+
+    def test_agency_defaults_match_game(self):
+        source = (ROOT / "common/defines/00_defines.lua").read_text(encoding="utf-8-sig")
+        for field, expected in {
+            "AGENCY_CREATION_DAYS": AGENCY_DAYS,
+            "AGENCY_UPGRADE_DAYS": AGENCY_DAYS,
+            "AGENCY_CREATION_FACTORIES": AGENCY_CREATION_COST,
+            "AGENCY_UPGRADE_PER_OPERATIVE_SLOT": AGENCY_OPENING,
+            "AGENCY_OPERATIVE_RECRUITMENT_TIME": 30,
+        }.items():
+            self.assertRegex(source, rf"(?m)^\s*{field}\s*=\s*{expected}\s*,")
+        workers = self.scripts["dynamic_modifiers/fcb_agency.txt"].get("fcb_agency_workers")
+        self.assertEqual(workers.get("civilian_factory_use"), "fcb_agency_cost")
+        gfx = (ROOT / "interface/ideas.gfx").read_text(encoding="utf-8-sig", errors="replace")
+        self.assertIn('"' + workers.get("icon") + '"', gfx)
+        recruits = [n.val for n in self.nodes if n.key == "create_operative_leader"]
+        self.assertEqual(len(recruits), 1)
+        self.assertEqual([n.key for n in recruits[0].get("nationalities")], ["FRA"])
+        self.assertEqual(set(n.key for n in recruits[0]), {"nationalities", "bypass_recruitment"})
+        self.assertFalse(
+            any(n.key in {"operative_slot", "new_operative_slot_bonus"} for n in self.nodes)
+        )
+
+    def test_agency_upgrade_costs_and_dependencies(self):
+        source = read(ROOT / "common/intelligence_agency_upgrades/intelligence_agency_upgrades.txt")
+        native = {node.key: node.val for branch in source for node in branch.val}
+        self.assertEqual(len(AGENCY_PROJECTS), len(native))
+        planned = [row[0] for row in AGENCY_PROJECTS]
+        self.assertEqual(set(planned), set(native))
+        self.assertEqual(
+            [n.val for n in self.nodes if n.key == "upgrade_intelligence_agency"], planned
+        )
+        for name, cost, levels, prerequisite, tech in AGENCY_PROJECTS:
+            with self.subTest(name=name):
+                item = native[name]
+                self.assertEqual(
+                    int(item.get("modifiers_during_progress").get("civilian_factory_use")), cost
+                )
+                self.assertEqual(len(item.all("level")), levels)
+                self.assertFalse(item.get("visible"))
+                required = {n.key: n.val for n in item.get("available", [])}
+                self.assertEqual(
+                    required,
+                    {
+                        k: v
+                        for k, v in (("has_done_agency_upgrade", prerequisite), ("has_tech", tech))
+                        if v
+                    },
+                )
+                if prerequisite:
+                    self.assertLess(planned.index(prerequisite), planned.index(name))
+                if tech:
+                    self.assertIn(tech, self.tech)
 
     def test_entry_and_switches(self):
         on = self.scripts["on_actions/fcb_daily.txt"].get("on_actions")
@@ -355,6 +413,7 @@ class DatabaseChecks(unittest.TestCase):
                         "tech",
                         "equip",
                         "lar",
+                        "operatives",
                         "france",
                         "industrial",
                         "industry",

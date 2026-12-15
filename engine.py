@@ -127,7 +127,10 @@ def daily():
                     flag("running"),
                     cond("fcb_eligible = yes", call("run_day")),
                     block(
-                        "else", off("running"), msg("Automatic stop. Country no longer eligible.")
+                        "else",
+                        call("agency_release"),
+                        off("running"),
+                        msg("Automatic stop. Country no longer eligible."),
                     ),
                 ),
             ),
@@ -182,6 +185,7 @@ def core():
                 call("construction_day"),
             ),
             cond(mod_active("lines"), call("production_day")),
+            cond(flag("agency_on"), call("agency_day")),
             cond(eq("heartbeat", 1), msg("First daily tick. Self-check OK.")),
         ),
     )

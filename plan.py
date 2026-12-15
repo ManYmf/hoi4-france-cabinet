@@ -147,4 +147,35 @@ LAWS = [
     "partial_economic_mobilisation",
     "war_economy",
 ]
-MODULES = ["focus", "science", "politics", "build", "lines"]
+MODULES = ["focus", "science", "politics", "build", "lines", "agency"]
+
+# Order matters. The default limit counts completed levels, including manual ones.
+# (vanilla identifier, civilian factories, levels, prerequisite upgrade, technology)
+AGENCY_PROJECTS = [
+    ("upgrade_army_department", 5, 1, None, None),
+    ("upgrade_airforce_department", 5, 1, None, None),
+    ("upgrade_economy_civilian", 5, 1, None, None),
+    ("upgrade_naval_department", 5, 1, None, None),
+    ("upgrade_passive_defense", 5, 4, None, None),
+    ("upgrade_form_department", 8, 1, None, None),
+    ("upgrade_decryption_boost", 5, 2, "upgrade_form_department", None),
+    ("upgrade_crypto_strength", 5, 2, "upgrade_form_department", None),
+    ("upgrade_training_centers", 10, 1, None, None),
+    ("upgrade_interrogation_techniques", 5, 1, None, None),
+    ("upgrade_invisible_ink", 5, 1, None, None),
+    ("upgrade_blueprint_stealing", 5, 1, None, None),
+    ("upgrade_diplo_training", 5, 1, None, None),
+    ("upgrade_anti_partisan", 5, 2, None, None),
+    ("upgrade_commando_training", 5, 1, None, None),
+    ("upgrade_portable_radios", 8, 1, None, "radio"),
+    ("upgrade_psycho_warfare", 8, 1, None, None),
+    ("upgrade_plastic_explosives", 8, 1, None, None),
+    ("upgrade_suicide_pills", 5, 1, None, None),
+    ("upgrade_decryption_boost_2", 10, 3, "upgrade_decryption_boost", "mechanical_computing"),
+    ("upgrade_crypto_strength_2", 15, 3, "upgrade_crypto_strength", "mechanical_computing"),
+]
+AGENCY_DAYS = 30
+AGENCY_CREATION_COST = 5
+AGENCY_RESERVE = 5
+AGENCY_OPENING = 5
+AGENCY_STAFF = 2

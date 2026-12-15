@@ -9,7 +9,7 @@ from functools import lru_cache
 
 from build import DIST, GAME, SLUG
 from clause import Block, read
-from plan import ADVISORS, AVIATION, EQUIPMENT, FOCI, LAWS, STATES
+from plan import ADVISORS, AGENCY_PROJECTS, AVIATION, EQUIPMENT, FOCI, LAWS, STATES
 
 MOD = DIST / SLUG / "common"
 
@@ -20,6 +20,11 @@ def scripts(folder):
 
 TRIGGERS = scripts("scripted_triggers")
 EFFECTS = scripts("scripted_effects")
+MODIFIERS = scripts("dynamic_modifiers")
+UPGRADES = {
+    name: (cost, levels, prerequisite, tech)
+    for name, cost, levels, prerequisite, tech in AGENCY_PROJECTS
+}
 BUTTONS = {n.key: n.val for n in scripts("decisions")["fcb_cabinet"]}
 DAILY = scripts("on_actions")["on_actions"].get("on_daily_FRA").get("effect")
 if GAME is not None:
@@ -101,6 +106,16 @@ class Trial:
         self.known = START_TECH | {"iw_small_airframe"}
         self.hired = set()
         self.bba = True
+        self.lar = True
+        self.agency = False
+        self.agency_speed = 0
+        self.upgrades = {}
+        self.slot_dates = []
+        self.operatives = 0
+        self.project_capacity = 19
+        self.workers = 0
+        self.worker_expiry = None
+        self.civ_days = 0
         self.blocked = set()
         self.orders = []
         self.lines = []
@@ -136,6 +151,20 @@ class Trial:
             return self.mil
         if x == "modifier@research_speed_factor":
             return self.speed
+        if x == "modifier@agency_upgrade_time":
+            return self.agency_speed
+        if x == "modifier@civilian_factory_use":
+            return self.workers
+        if x == "agency_upgrade_number":
+            return sum(self.upgrades.values())
+        if x == "num_of_civilian_factories_available_for_projects":
+            return max(0, self.project_capacity - self.workers)
+        if x == "num_of_operatives":
+            return self.operatives
+        if x == "num_operative_slots":
+            return len(self.slot_dates)
+        if x == "num_free_operative_slots":
+            return max(0, sum(day <= self.d for day in self.slot_dates) - self.operatives)
         return float(x)
 
     def condition(self, body, scope=None):
@@ -178,8 +207,25 @@ class Trial:
         if k == "has_decision":
             return v in self.active
         if k == "has_dlc":
+            if v == '"La Resistance"':
+                return self.lar
             assert v == '"By Blood Alone"'
             return self.bba
+        if k == "has_dynamic_modifier":
+            assert v == "fcb_agency_workers"
+            return self.worker_expiry is not None
+        if k == "has_intelligence_agency":
+            return self.agency == (v == "yes")
+        if k == "has_done_agency_upgrade":
+            return self.upgrades.get(v, 0) >= UPGRADES[v][1]
+        if k in {
+            "num_of_operatives",
+            "num_operative_slots",
+            "num_free_operative_slots",
+            "agency_upgrade_number",
+            "num_of_civilian_factories_available_for_projects",
+        }:
+            return test(self.value(k), op, self.value(v))
         if k in ("tag", "original_tag"):
             return v == self.tag
         if k == "has_focus_tree":
@@ -348,9 +394,10 @@ class Trial:
                     self.flags[v] = None
             elif k == "clr_country_flag":
                 self.flags.pop(v, None)
-            elif k == "clamp_temp_variable":
+            elif k in ("clamp_temp_variable", "clamp_variable"):
                 var = v.get("var")
-                self.tmp[var] = min(float(v.get("max")), max(float(v.get("min")), self.tmp[var]))
+                target = self.tmp if "_temp_" in k else self.vars
+                target[var] = min(float(v.get("max")), max(float(v.get("min")), target[var]))
             elif k in (
                 "set_variable",
                 "set_temp_variable",
@@ -358,6 +405,7 @@ class Trial:
                 "add_to_temp_variable",
                 "subtract_from_variable",
                 "subtract_from_temp_variable",
+                "multiply_variable",
             ):
                 target = self.tmp if "_temp_" in k else self.vars
                 var, _, x = v[0]
@@ -366,6 +414,8 @@ class Trial:
                     target[var] = n
                 elif k.startswith("add_"):
                     target[var] = round(target.get(var, 0) + n, 6)
+                elif k == "multiply_variable":
+                    target[var] = round(target[var] * n, 6)
                 else:
                     target[var] = round(target.get(var, 0) - n, 6)
             elif k == "add_political_power":
@@ -381,6 +431,42 @@ class Trial:
                 self.events.append((self.d, "research", tech))
             elif k in ("activate_advisor", "activate_decision", "swap_ideas"):
                 self.policy(k, v)
+            elif k in ("remove_dynamic_modifier", "add_dynamic_modifier"):
+                key = v.get("modifier")
+                assert key == "fcb_agency_workers"
+                if k == "remove_dynamic_modifier":
+                    self.worker_expiry = None
+                    self.workers = 0
+                elif key not in self.fail:
+                    self.worker_expiry = self.d + int(v.get("days"))
+                    self.workers = self.value(MODIFIERS[key].get("civilian_factory_use"))
+                    assert self.workers > 0
+            elif k == "create_intelligence_agency":
+                assert self.lar and not self.agency and v == "yes"
+                if k not in self.fail:
+                    self.agency = True
+                    self.slot_dates.append(self.d + 30)
+                    self.events.append((self.d, "agency", "created"))
+            elif k == "upgrade_intelligence_agency":
+                assert self.lar and self.agency
+                _, levels, prerequisite, tech = UPGRADES[v]
+                assert self.upgrades.get(v, 0) < levels
+                assert (
+                    not prerequisite
+                    or self.upgrades.get(prerequisite, 0) == UPGRADES[prerequisite][1]
+                )
+                assert not tech or tech in self.known
+                if v not in self.fail:
+                    self.upgrades[v] = self.upgrades.get(v, 0) + 1
+                    if self.value("agency_upgrade_number") == 5:
+                        self.slot_dates.append(self.d + 30)
+                    self.events.append((self.d, "agency", v))
+            elif k == "create_operative_leader":
+                assert self.lar and self.agency and self.value("num_free_operative_slots") > 0
+                assert v.get("bypass_recruitment") == "yes"
+                if k not in self.fail:
+                    self.operatives += 1
+                    self.events.append((self.d, "operative", self.operatives))
             elif k == "add_building_construction":
                 assert scope in self.control and scope in self.owned and scope not in self.queue
                 assert self.regions[scope][1] > 0
@@ -402,6 +488,10 @@ class Trial:
 
     def tick(self, pp=0):
         self.d += 1
+        self.civ_days += self.workers
+        if self.worker_expiry is not None and self.worker_expiry <= self.d:
+            self.workers = 0
+            self.worker_expiry = None
         self.tmp = {}
         self.income = pp
         self.pp = round(self.pp + pp, 6)

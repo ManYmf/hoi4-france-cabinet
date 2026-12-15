@@ -7,12 +7,12 @@
 ## 没有安装游戏时
 
 ```powershell
-python -X utf8 -m unittest -v test_runtime test_package
+python -X utf8 -m unittest -v test_runtime test_agency test_package
 python -X utf8 sandbox.py
 python -X utf8 package_mod.py
 ```
 
-行为测试读取 `release` 中的实际脚本，使用简化的初始条件。`sandbox.py` 会列出均衡和军改优先路线的模拟日期。打包程序核对路径、描述文件、脚本和语言文件后，将 16 个游戏文件与 MIT 许可写入 `dist` 下的 ZIP，并打印 SHA-256。它不会把文件安装进游戏目录。
+行为测试读取 `release` 中的实际脚本，使用简化的初始条件。`sandbox.py` 会列出均衡和军改优先路线的模拟日期。打包程序核对路径、描述文件、脚本和语言文件后，将 18 个游戏文件与 MIT 许可写入 `dist` 下的 ZIP，并打印 SHA-256。它不会把文件安装进游戏目录。
 
 ## 从本机游戏数据生成
 
@@ -26,7 +26,7 @@ python -X utf8 package_mod.py
 git diff --stat -- release
 ```
 
-也可以单次执行 `python -X utf8 build.py --game "游戏安装目录"`。这个参数只对本次生成有效。要运行数据库测试，仍需设置 `HOI4_GAME`。未设置时，`unittest discover` 会明确跳过 8 项数据库测试。
+也可以单次执行 `python -X utf8 build.py --game "游戏安装目录"`。这个参数只对本次生成有效。要运行数据库测试，仍需设置 `HOI4_GAME`。未设置时，`unittest discover` 会明确跳过 10 项数据库测试。
 
 生成器会改写仓库的 `release`。原版数据只从本机读取。请在生成前保存自己的修改。清理意外文件时先检查它们的来源。游戏补丁可能改变前置、互斥或成本，跨版本时请重审规则和实际游戏表现，再更新支持版本。
 
@@ -34,9 +34,10 @@ git diff --stat -- release
 
 | 文件 | 用途 |
 | --- | --- |
-| [plan.py](../plan.py) | 国策候选及顺序、额外门槛、科研项目、顾问、工厂地区和产线批次 |
+| [plan.py](../plan.py) | 国策候选及顺序、额外门槛、科研项目、顾问、工厂地区、产线批次和情报局升级表 |
 | [engine.py](../engine.py) | 每日触发、国家资格、内部计时、政治点和科研槽预算 |
 | [management.py](../management.py) | 政治决策、普通建造队列和新产线 |
+| [agency.py](../agency.py) | 情报局建局和升级、民工占用与释放、可招募名额检查 |
 | [panel.py](../panel.py) | 决议按钮、状态显示与中英文文本 |
 | [clause.py](../clause.py) | 读取本项目需要的脚本结构，保留重复键和顺序 |
 | [build.py](../build.py) | 校验游戏版本并生成两个描述文件、脚本与本地化 |

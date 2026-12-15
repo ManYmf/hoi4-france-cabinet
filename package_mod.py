@@ -18,13 +18,14 @@ LANGUAGES = ("english", "simp_chinese")
 MOD_FILES = {
     "descriptor.mod",
     "common/on_actions/fcb_daily.txt",
+    "common/dynamic_modifiers/fcb_agency.txt",
     "common/decisions/fcb_controls.txt",
     "common/decisions/categories/fcb_category.txt",
     "common/scripted_localisation/fcb_panel.txt",
     *(f"common/scripted_triggers/fcb_{name}.txt" for name in ("context", "focus", "research")),
     *(
         f"common/scripted_effects/fcb_{name}.txt"
-        for name in ("core", "economy", "focus", "politics", "research")
+        for name in ("core", "economy", "focus", "politics", "research", "agency")
     ),
     *(f"localisation/{lang}/fcb_l_{lang}.yml" for lang in LANGUAGES),
 }

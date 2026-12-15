@@ -71,6 +71,12 @@ fcb_run_day = {
 	}
 	if = {
 		limit = {
+			has_country_flag = fcb_agency_on
+		}
+		fcb_agency_day = yes
+	}
+	if = {
+		limit = {
 			check_variable = { fcb_heartbeat = 1 }
 		}
 		log = "FCB | First daily tick. Self-check OK."

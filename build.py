@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 
+from agency import agency_code
 from clause import db, parse
 from engine import (
     ELIGIBLE,
@@ -25,7 +26,7 @@ GAME = Path(os.environ["HOI4_GAME"]).expanduser() if os.environ.get("HOI4_GAME")
 SLUG = "fra_cabinet_1936"
 DIST = HERE / "release"
 TITLE = "France Cabinet 1936 - 法国内政托管"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 
 
 def descriptor(external=False):
@@ -63,16 +64,19 @@ def build(root=GAME, dest=DIST):
     tr, fx = focus_code(focus, shared)
     rs, rfx = science_code(tech)
     bt, be = construction_code()
+    at, ae, am = agency_code()
     cat, dec, loc, langs = panel()
     files = {
         "descriptor.mod": descriptor(),
         "common/on_actions/fcb_daily.txt": daily(),
         "common/scripted_triggers/fcb_context.txt": seq(
-            block("fcb_eligible", ELIGIBLE), block("fcb_route_ok", ROUTE_GUARD), bt
+            block("fcb_eligible", ELIGIBLE), block("fcb_route_ok", ROUTE_GUARD), bt, at
         ),
         "common/scripted_triggers/fcb_focus.txt": tr,
         "common/scripted_triggers/fcb_research.txt": rs,
         "common/scripted_effects/fcb_core.txt": core(),
+        "common/scripted_effects/fcb_agency.txt": ae,
+        "common/dynamic_modifiers/fcb_agency.txt": am,
         "common/scripted_effects/fcb_focus.txt": fx,
         "common/scripted_effects/fcb_research.txt": rfx,
         "common/scripted_effects/fcb_politics.txt": politics_code(),

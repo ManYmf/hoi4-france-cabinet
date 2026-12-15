@@ -1,4 +1,196 @@
 defined_text = {
+	name = GetFcbAgencyJob
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 1 }
+		}
+		localization_key = fcb_agency_create
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 2 }
+		}
+		localization_key = upgrade_army_department
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 3 }
+		}
+		localization_key = upgrade_airforce_department
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 4 }
+		}
+		localization_key = upgrade_economy_civilian
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 5 }
+		}
+		localization_key = upgrade_naval_department
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 6 }
+		}
+		localization_key = upgrade_passive_defense
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 7 }
+		}
+		localization_key = upgrade_form_department
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 8 }
+		}
+		localization_key = upgrade_decryption_boost
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 9 }
+		}
+		localization_key = upgrade_crypto_strength
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 10 }
+		}
+		localization_key = upgrade_training_centers
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 11 }
+		}
+		localization_key = upgrade_interrogation_techniques
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 12 }
+		}
+		localization_key = upgrade_invisible_ink
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 13 }
+		}
+		localization_key = upgrade_blueprint_stealing
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 14 }
+		}
+		localization_key = upgrade_diplo_training
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 15 }
+		}
+		localization_key = upgrade_anti_partisan
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 16 }
+		}
+		localization_key = upgrade_commando_training
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 17 }
+		}
+		localization_key = upgrade_portable_radios
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 18 }
+		}
+		localization_key = upgrade_psycho_warfare
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 19 }
+		}
+		localization_key = upgrade_plastic_explosives
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 20 }
+		}
+		localization_key = upgrade_suicide_pills
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 21 }
+		}
+		localization_key = upgrade_decryption_boost_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work = 22 }
+		}
+		localization_key = upgrade_crypto_strength_2
+	}
+	text = {
+		localization_key = fcb_none
+	}
+}
+defined_text = {
+	name = GetFcbAgency
+	text = {
+		trigger = {
+			NOT = { has_dlc = "La Resistance" }
+		}
+		localization_key = fcb_agency_state_0
+	}
+	text = {
+		trigger = {
+			has_country_flag = fcb_agency_error
+		}
+		localization_key = fcb_agency_state_1
+	}
+	text = {
+		trigger = {
+			has_country_flag = fcb_agency_external
+		}
+		localization_key = fcb_agency_state_2
+	}
+	text = {
+		trigger = {
+			NOT = { has_country_flag = fcb_agency_on }
+		}
+		localization_key = fcb_agency_state_3
+	}
+	text = {
+		trigger = {
+			has_dynamic_modifier = fcb_agency_workers
+		}
+		localization_key = fcb_agency_state_4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_agency_work > 0 }
+		}
+		localization_key = fcb_agency_state_5
+	}
+	text = {
+		trigger = {
+			has_intelligence_agency = no
+		}
+		localization_key = fcb_agency_state_6
+	}
+	text = {
+		trigger = {
+			fcb_agency_needed = no
+		}
+		localization_key = fcb_agency_state_7
+	}
+	text = {
+		localization_key = fcb_agency_idle
+	}
+}
+defined_text = {
 	name = GetFcbSummary
 	text = {
 		trigger = {
@@ -2346,6 +2538,8 @@ defined_text = {
 				has_country_flag = fcb_policy_error
 				has_country_flag = fcb_focus_error
 				has_country_flag = fcb_science_error
+				has_country_flag = fcb_agency_error
+				has_country_flag = fcb_recruit_error
 			}
 		}
 		localization_key = fcb_state_0

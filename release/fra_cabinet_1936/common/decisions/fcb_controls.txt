@@ -17,6 +17,12 @@ fcb_cabinet = {
 				fcb_init = yes
 				set_country_flag = fcb_running
 				log = "FCB | Cabinet started"
+				if = {
+					limit = {
+						has_dlc = "La Resistance"
+					}
+					fcb_agency_enable = yes
+				}
 			}
 			custom_effect_tooltip = fcb_start_desc
 		}
@@ -88,6 +94,7 @@ fcb_cabinet = {
 		}
 		complete_effect = {
 			hidden_effect = {
+				fcb_agency_release = yes
 				clr_country_flag = fcb_running
 				clr_country_flag = fcb_expanded
 				log = "FCB | Cabinet paused"
@@ -135,6 +142,156 @@ fcb_cabinet = {
 				clr_country_flag = fcb_expanded
 			}
 			custom_effect_tooltip = fcb_fold_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_enable_agency = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 94
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			NOT = { has_country_flag = fcb_agency_on }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				fcb_agency_enable = yes
+			}
+			custom_effect_tooltip = fcb_enable_agency_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_disable_agency = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 94
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_agency_on
+				fcb_agency_release = yes
+			}
+			custom_effect_tooltip = fcb_disable_agency_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_set_agency_deep = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 93
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+			NOT = { has_country_flag = fcb_agency_deep }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_agency_deep
+			}
+			custom_effect_tooltip = fcb_set_agency_deep_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_unset_agency_deep = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 93
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+			has_country_flag = fcb_agency_deep
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_agency_deep
+				if = {
+					limit = {
+						fcb_agency_needed = no
+					}
+					fcb_agency_reset = yes
+				}
+			}
+			custom_effect_tooltip = fcb_unset_agency_deep_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_disable_recruit = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 92
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+			NOT = { has_country_flag = fcb_off_recruit }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_recruit
+			}
+			custom_effect_tooltip = fcb_disable_recruit_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_enable_recruit = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 92
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+			has_country_flag = fcb_off_recruit
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_recruit
+				clr_country_flag = fcb_recruit_error
+			}
+			custom_effect_tooltip = fcb_enable_recruit_desc
 		}
 		ai_will_do = { factor = 0 }
 	}

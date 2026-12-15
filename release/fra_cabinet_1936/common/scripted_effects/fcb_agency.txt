@@ -1,0 +1,813 @@
+fcb_agency_release = {
+	if = {
+		limit = {
+			has_dynamic_modifier = fcb_agency_workers
+		}
+		remove_dynamic_modifier = { modifier = fcb_agency_workers }
+	}
+}
+fcb_agency_reset = {
+	fcb_agency_release = yes
+	set_variable = { fcb_agency_work = 0 }
+	set_variable = { fcb_agency_days = 0 }
+	set_variable = { fcb_agency_cost = 0 }
+	set_variable = { fcb_agency_duration = 0 }
+	set_variable = { fcb_agency_at_start = 0 }
+}
+fcb_agency_enable = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_agency_initialized }
+		}
+		set_country_flag = fcb_agency_initialized
+		fcb_agency_reset = yes
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_agency_work > 0 }
+			fcb_agency_valid = no
+		}
+		fcb_agency_reset = yes
+	}
+	clr_country_flag = fcb_agency_external
+	clr_country_flag = fcb_agency_error
+	set_country_flag = fcb_agency_on
+}
+fcb_agency_finish = {
+	fcb_agency_release = yes
+	clr_country_flag = fcb_agency_confirmed
+	if = {
+		limit = {
+			check_variable = { fcb_agency_work = 1 }
+		}
+		create_intelligence_agency = yes
+		if = {
+			limit = {
+				has_intelligence_agency = yes
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency created"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 2 }
+		}
+		upgrade_intelligence_agency = upgrade_army_department
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_army_department
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_army_department"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 3 }
+		}
+		upgrade_intelligence_agency = upgrade_airforce_department
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_airforce_department
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_airforce_department"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 4 }
+		}
+		upgrade_intelligence_agency = upgrade_economy_civilian
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_economy_civilian
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_economy_civilian"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 5 }
+		}
+		upgrade_intelligence_agency = upgrade_naval_department
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_naval_department
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_naval_department"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 6 }
+		}
+		upgrade_intelligence_agency = upgrade_passive_defense
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_passive_defense"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 7 }
+		}
+		upgrade_intelligence_agency = upgrade_form_department
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_form_department
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_form_department"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 8 }
+		}
+		upgrade_intelligence_agency = upgrade_decryption_boost
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_decryption_boost"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 9 }
+		}
+		upgrade_intelligence_agency = upgrade_crypto_strength
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_crypto_strength"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 10 }
+		}
+		upgrade_intelligence_agency = upgrade_training_centers
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_training_centers
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_training_centers"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 11 }
+		}
+		upgrade_intelligence_agency = upgrade_interrogation_techniques
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_interrogation_techniques
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_interrogation_techniques"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 12 }
+		}
+		upgrade_intelligence_agency = upgrade_invisible_ink
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_invisible_ink
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_invisible_ink"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 13 }
+		}
+		upgrade_intelligence_agency = upgrade_blueprint_stealing
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_blueprint_stealing
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_blueprint_stealing"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 14 }
+		}
+		upgrade_intelligence_agency = upgrade_diplo_training
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_diplo_training
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_diplo_training"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 15 }
+		}
+		upgrade_intelligence_agency = upgrade_anti_partisan
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_anti_partisan"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 16 }
+		}
+		upgrade_intelligence_agency = upgrade_commando_training
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_commando_training
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_commando_training"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 17 }
+		}
+		upgrade_intelligence_agency = upgrade_portable_radios
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_portable_radios
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_portable_radios"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 18 }
+		}
+		upgrade_intelligence_agency = upgrade_psycho_warfare
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_psycho_warfare
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_psycho_warfare"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 19 }
+		}
+		upgrade_intelligence_agency = upgrade_plastic_explosives
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_plastic_explosives
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_plastic_explosives"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 20 }
+		}
+		upgrade_intelligence_agency = upgrade_suicide_pills
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+				has_done_agency_upgrade = upgrade_suicide_pills
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_suicide_pills"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 21 }
+		}
+		upgrade_intelligence_agency = upgrade_decryption_boost_2
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_decryption_boost_2"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_agency_work = 22 }
+		}
+		upgrade_intelligence_agency = upgrade_crypto_strength_2
+		if = {
+			limit = {
+				agency_upgrade_number > fcb_agency_at_start
+			}
+			set_country_flag = fcb_agency_confirmed
+			log = "FCB | Agency upgrade upgrade_crypto_strength_2"
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = fcb_agency_confirmed
+		}
+		clr_country_flag = fcb_agency_confirmed
+		fcb_agency_reset = yes
+	}
+	else = {
+		clr_country_flag = fcb_agency_on
+		set_country_flag = fcb_agency_error
+		fcb_agency_reset = yes
+		log = "FCB | Agency effect not confirmed. Module paused."
+	}
+}
+fcb_agency_advance = {
+	if = {
+		limit = {
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		add_to_variable = { fcb_agency_days = 1 }
+		if = {
+			limit = {
+				check_variable = { var = fcb_agency_days value = fcb_agency_duration compare = greater_than_or_equals }
+			}
+			fcb_agency_finish = yes
+		}
+		else = {
+			add_dynamic_modifier = { modifier = fcb_agency_workers days = 3 }
+		}
+	}
+	else = {
+		fcb_agency_release = yes
+	}
+}
+fcb_agency_reserve = {
+	set_temp_variable = { fcb_agency_left = num_of_civilian_factories_available_for_projects }
+	subtract_from_temp_variable = { fcb_agency_left = fcb_agency_cost }
+	if = {
+		limit = {
+			check_variable = { fcb_agency_left > 4 }
+		}
+		set_temp_variable = { fcb_agency_expected_use = modifier@civilian_factory_use }
+		add_to_temp_variable = { fcb_agency_expected_use = fcb_agency_cost }
+		add_dynamic_modifier = { modifier = fcb_agency_workers days = 3 }
+		if = {
+			limit = {
+				OR = {
+					NOT = { has_dynamic_modifier = fcb_agency_workers }
+					NOT = { check_variable = { fcb_agency_expected_use = modifier@civilian_factory_use } }
+				}
+			}
+			clr_country_flag = fcb_agency_on
+			set_country_flag = fcb_agency_error
+			fcb_agency_reset = yes
+			log = "FCB | Agency effect not confirmed. Module paused."
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = fcb_agency_workers
+				NOT = { num_of_civilian_factories_available_for_projects > 4 }
+			}
+			fcb_agency_release = yes
+		}
+	}
+}
+fcb_agency_manage = {
+	if = {
+		limit = {
+			check_variable = { fcb_agency_work > 0 }
+			fcb_agency_valid = no
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = fcb_agency_workers
+			}
+			set_country_flag = fcb_agency_external
+			clr_country_flag = fcb_agency_on
+			log = "FCB | External agency change. Module paused."
+		}
+		fcb_agency_reset = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = fcb_agency_on
+			has_dynamic_modifier = fcb_agency_workers
+		}
+		fcb_agency_advance = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = fcb_agency_on
+		}
+		if = {
+			limit = {
+				fcb_agency_needed = yes
+			}
+			if = {
+				limit = {
+					check_variable = { fcb_agency_work = 0 }
+				}
+				if = {
+					limit = {
+						has_intelligence_agency = no
+					}
+					set_variable = { fcb_agency_work = 1 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 30 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_army_department }
+					}
+					set_variable = { fcb_agency_work = 2 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_airforce_department }
+					}
+					set_variable = { fcb_agency_work = 3 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_economy_civilian }
+					}
+					set_variable = { fcb_agency_work = 4 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_naval_department }
+					}
+					set_variable = { fcb_agency_work = 5 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_passive_defense }
+					}
+					set_variable = { fcb_agency_work = 6 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_form_department }
+					}
+					set_variable = { fcb_agency_work = 7 }
+					set_variable = { fcb_agency_cost = 8 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_decryption_boost }
+						has_done_agency_upgrade = upgrade_form_department
+					}
+					set_variable = { fcb_agency_work = 8 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_crypto_strength }
+						has_done_agency_upgrade = upgrade_form_department
+					}
+					set_variable = { fcb_agency_work = 9 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_training_centers }
+					}
+					set_variable = { fcb_agency_work = 10 }
+					set_variable = { fcb_agency_cost = 10 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_interrogation_techniques }
+					}
+					set_variable = { fcb_agency_work = 11 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_invisible_ink }
+					}
+					set_variable = { fcb_agency_work = 12 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_blueprint_stealing }
+					}
+					set_variable = { fcb_agency_work = 13 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_diplo_training }
+					}
+					set_variable = { fcb_agency_work = 14 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_anti_partisan }
+					}
+					set_variable = { fcb_agency_work = 15 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_commando_training }
+					}
+					set_variable = { fcb_agency_work = 16 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_portable_radios }
+						has_tech = radio
+					}
+					set_variable = { fcb_agency_work = 17 }
+					set_variable = { fcb_agency_cost = 8 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_psycho_warfare }
+					}
+					set_variable = { fcb_agency_work = 18 }
+					set_variable = { fcb_agency_cost = 8 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_plastic_explosives }
+					}
+					set_variable = { fcb_agency_work = 19 }
+					set_variable = { fcb_agency_cost = 8 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_suicide_pills }
+					}
+					set_variable = { fcb_agency_work = 20 }
+					set_variable = { fcb_agency_cost = 5 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_decryption_boost_2 }
+						has_done_agency_upgrade = upgrade_decryption_boost
+						has_tech = mechanical_computing
+					}
+					set_variable = { fcb_agency_work = 21 }
+					set_variable = { fcb_agency_cost = 10 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+				else_if = {
+					limit = {
+						has_intelligence_agency = yes
+						NOT = { has_done_agency_upgrade = upgrade_crypto_strength_2 }
+						has_done_agency_upgrade = upgrade_crypto_strength
+						has_tech = mechanical_computing
+					}
+					set_variable = { fcb_agency_work = 22 }
+					set_variable = { fcb_agency_cost = 15 }
+					set_variable = { fcb_agency_days = 0 }
+					set_variable = { fcb_agency_at_start = agency_upgrade_number }
+					set_variable = { fcb_agency_duration = 1 }
+					add_to_variable = { fcb_agency_duration = modifier@agency_upgrade_time }
+					multiply_variable = { fcb_agency_duration = 30 }
+					clamp_variable = { var = fcb_agency_duration min = 1 max = 365 }
+				}
+			}
+			if = {
+				limit = {
+					check_variable = { fcb_agency_work > 0 }
+					NOT = { has_dynamic_modifier = fcb_agency_workers }
+				}
+				fcb_agency_reserve = yes
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = { fcb_agency_work > 0 }
+				}
+				fcb_agency_reset = yes
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = fcb_agency_on
+				NOT = { has_country_flag = fcb_off_recruit }
+			}
+			fcb_agency_recruit = yes
+		}
+	}
+}
+fcb_agency_recruit = {
+	if = {
+		limit = {
+			has_intelligence_agency = yes
+			num_free_operative_slots > 0
+			num_of_operatives < 2
+			num_of_operatives < num_operative_slots
+			NOT = { has_country_flag = fcb_agency_recruit_delay }
+		}
+		set_temp_variable = { fcb_agents_before = num_of_operatives }
+		create_operative_leader = { bypass_recruitment = yes nationalities = { FRA } }
+		if = {
+			limit = {
+				num_of_operatives > fcb_agents_before
+			}
+			set_country_flag = { flag = fcb_agency_recruit_delay value = 1 days = 30 }
+			log = "FCB | Operative recruited into an available slot"
+		}
+		else = {
+			set_country_flag = fcb_off_recruit
+			set_country_flag = fcb_recruit_error
+			log = "FCB | Recruitment not confirmed. Automatic recruitment paused."
+		}
+	}
+}
+fcb_agency_day = {
+	if = {
+		limit = {
+			has_dlc = "La Resistance"
+		}
+		fcb_agency_manage = yes
+	}
+	else = {
+		fcb_agency_release = yes
+		clr_country_flag = fcb_agency_on
+	}
+}

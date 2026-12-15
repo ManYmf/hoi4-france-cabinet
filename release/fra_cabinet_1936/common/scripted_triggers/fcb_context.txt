@@ -110,3 +110,151 @@ fcb_build_here = {
 	can_construct_building = arms_factory
 	fcb_queued_in_state = no
 }
+fcb_agency_needed = {
+	OR = {
+		has_intelligence_agency = no
+		agency_upgrade_number < 5
+		has_country_flag = fcb_agency_deep
+	}
+}
+fcb_agency_valid = {
+	OR = {
+		AND = {
+			check_variable = { fcb_agency_work = 1 }
+			has_intelligence_agency = no
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 2 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_army_department }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 3 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_airforce_department }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 4 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_economy_civilian }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 5 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_naval_department }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 6 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_passive_defense }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 7 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_form_department }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 8 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_decryption_boost }
+			has_done_agency_upgrade = upgrade_form_department
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 9 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_crypto_strength }
+			has_done_agency_upgrade = upgrade_form_department
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 10 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_training_centers }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 11 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_interrogation_techniques }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 12 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_invisible_ink }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 13 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_blueprint_stealing }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 14 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_diplo_training }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 15 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_anti_partisan }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 16 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_commando_training }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 17 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_portable_radios }
+			has_tech = radio
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 18 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_psycho_warfare }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 19 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_plastic_explosives }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 20 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_suicide_pills }
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 21 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_decryption_boost_2 }
+			has_done_agency_upgrade = upgrade_decryption_boost
+			has_tech = mechanical_computing
+			agency_upgrade_number = fcb_agency_at_start
+		}
+		AND = {
+			check_variable = { fcb_agency_work = 22 }
+			has_intelligence_agency = yes
+			NOT = { has_done_agency_upgrade = upgrade_crypto_strength_2 }
+			has_done_agency_upgrade = upgrade_crypto_strength
+			has_tech = mechanical_computing
+			agency_upgrade_number = fcb_agency_at_start
+		}
+	}
+}

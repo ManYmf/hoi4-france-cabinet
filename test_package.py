@@ -36,6 +36,8 @@ EXPECTED_RELEASE_FILES = frozenset(
         f"{MOD_ID}/common/scripted_effects/fcb_focus.txt",
         f"{MOD_ID}/common/scripted_effects/fcb_economy.txt",
         f"{MOD_ID}/common/scripted_effects/fcb_core.txt",
+        f"{MOD_ID}/common/scripted_effects/fcb_agency.txt",
+        f"{MOD_ID}/common/dynamic_modifiers/fcb_agency.txt",
         f"{MOD_ID}/localisation/english/fcb_l_english.yml",
         f"{MOD_ID}/localisation/simp_chinese/fcb_l_simp_chinese.yml",
     }
@@ -50,6 +52,7 @@ EXPECTED_OUTER_MOD_PATH = b'path="mod/fra_cabinet_1936"'
 UTF8_BOM = b"\xef\xbb\xbf"
 SENTINEL_BYTES = b"PK\x03\x04existing-install-target-must-remain-untouched"
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
+DESCRIPTOR_VERSION_RE = re.compile(rb'\bversion\s*=\s*"([^"]+)"')
 
 
 def release_file_names(root: Path) -> set[str]:
@@ -86,10 +89,10 @@ class PackContractTests(unittest.TestCase):
             pack(self.source_copy, self.output, LICENSE_PATH)
         self.assertEqual(self.output.read_bytes(), before)
 
-    def test_project_release_fixture_has_sixteen_expected_files(self) -> None:
+    def test_project_release_fixture_has_eighteen_expected_files(self) -> None:
         self.assertTrue(RELEASE_DIR.is_dir())
         self.assertTrue(LICENSE_PATH.is_file())
-        self.assertEqual(len(EXPECTED_RELEASE_FILES), 16)
+        self.assertEqual(len(EXPECTED_RELEASE_FILES), 18)
         self.assertEqual(
             release_file_names(RELEASE_DIR),
             set(EXPECTED_RELEASE_FILES),
@@ -114,7 +117,7 @@ class PackContractTests(unittest.TestCase):
             self.assertIsNone(archive.testzip())
             names = archive.namelist()
 
-            self.assertEqual(len(names), 17)
+            self.assertEqual(len(names), 19)
             self.assertEqual(len(names), len(set(names)))
             self.assertEqual(set(names), set(EXPECTED_ZIP_ENTRIES))
 
@@ -174,6 +177,8 @@ class PackContractTests(unittest.TestCase):
             OUTER_MOD,
             f"{MOD_ID}/descriptor.mod",
             f"{MOD_ID}/common/scripted_effects/fcb_core.txt",
+            f"{MOD_ID}/common/scripted_effects/fcb_agency.txt",
+            f"{MOD_ID}/common/dynamic_modifiers/fcb_agency.txt",
             f"{MOD_ID}/localisation/english/fcb_l_english.yml",
         )
 
@@ -196,6 +201,35 @@ class PackContractTests(unittest.TestCase):
         wrong_path = b'path="mod/not_fra_cabinet_1936"'
         mod_file.write_bytes(original.replace(EXPECTED_OUTER_MOD_PATH, wrong_path, 1))
         self.assertNotEqual(mod_file.read_bytes(), original)
+
+        self._write_existing_output()
+        self._assert_rejected_preserving_output()
+
+    def test_mismatched_descriptor_version_is_rejected_and_preserves_existing_output(
+        self,
+    ) -> None:
+        descriptor = self.source_copy / MOD_ID / "descriptor.mod"
+        original = descriptor.read_bytes()
+        match = DESCRIPTOR_VERSION_RE.search(original)
+        self.assertIsNotNone(match)
+        current_version = match.group(1).decode("utf-8")
+
+        components = current_version.split(".")
+        for index in range(len(components) - 1, -1, -1):
+            if components[index].isdigit():
+                components[index] = str(int(components[index]) + 1)
+                break
+        else:
+            components.append("1")
+        mismatched_version = ".".join(components)
+        self.assertNotEqual(mismatched_version, current_version)
+
+        descriptor.write_bytes(
+            original[: match.start(1)]
+            + mismatched_version.encode("utf-8")
+            + original[match.end(1) :]
+        )
+        self.assertNotEqual(descriptor.read_bytes(), original)
 
         self._write_existing_output()
         self._assert_rejected_preserving_output()

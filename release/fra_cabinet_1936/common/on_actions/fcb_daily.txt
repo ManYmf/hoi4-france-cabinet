@@ -12,6 +12,7 @@ on_actions = {
 					fcb_run_day = yes
 				}
 				else = {
+					fcb_agency_release = yes
 					clr_country_flag = fcb_running
 					log = "FCB | Automatic stop. Country no longer eligible."
 				}
