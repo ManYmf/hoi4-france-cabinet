@@ -1,0 +1,78 @@
+fcb_init = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_initialized }
+		}
+		set_country_flag = fcb_initialized
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+		set_variable = { fcb_spent_days = 0 }
+		set_variable = { fcb_fcount = 0 }
+		set_variable = { fcb_rcount = 0 }
+		set_variable = { fcb_labs = 0 }
+		set_variable = { fcb_orders = 0 }
+		set_variable = { fcb_lines = 0 }
+		set_variable = { fcb_batch = 0 }
+		set_variable = { fcb_paid = 0 }
+		set_variable = { fcb_flight = 0 }
+		set_variable = { fcb_heartbeat = 0 }
+		set_variable = { fcb_manual_labs = 0 }
+		set_variable = { fcb_current_status = 0 }
+		set_variable = { fcb_last_action = 0 }
+		set_variable = { fcb_task1 = 0 }
+		set_variable = { fcb_task2 = 0 }
+		set_variable = { fcb_task3 = 0 }
+		set_variable = { fcb_task4 = 0 }
+		set_variable = { fcb_task5 = 0 }
+		set_variable = { fcb_demand = num_of_military_factories }
+		if = {
+			limit = {
+				date < 1936.2.1
+				num_of_military_factories > 7
+				num_of_military_factories < 9
+			}
+			set_variable = { fcb_demand = 6 }
+		}
+	}
+}
+fcb_run_day = {
+	add_to_variable = { fcb_heartbeat = 1 }
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_focus }
+			fcb_route_ok = yes
+		}
+		fcb_focus_day = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_science }
+		}
+		fcb_research_day = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_politics }
+		}
+		fcb_politics_day = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_build }
+			NOT = { has_country_flag = fcb_construction_cooldown }
+		}
+		fcb_construction_day = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_lines }
+		}
+		fcb_production_day = yes
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_heartbeat = 1 }
+		}
+		log = "FCB | First daily tick. Self-check OK."
+	}
+}

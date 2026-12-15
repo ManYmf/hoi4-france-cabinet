@@ -1,0 +1,1037 @@
+fcb_manual_focus = {
+	OR = {
+		AND = {
+			NOT = { has_completed_focus = FRA_devalue_the_franc }
+			focus_progress = { focus = FRA_devalue_the_franc progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_autoroutes }
+			focus_progress = { focus = FRA_autoroutes progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invest_in_the_metropole }
+			focus_progress = { focus = FRA_invest_in_the_metropole progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_metropolitan_france }
+			focus_progress = { focus = FRA_metropolitan_france progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_industrial_expansion }
+			focus_progress = { focus = FRA_industrial_expansion progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_military_factories }
+			focus_progress = { focus = FRA_military_factories progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_algerie_france }
+			focus_progress = { focus = FRA_algerie_france progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invest_in_the_colonies }
+			focus_progress = { focus = FRA_invest_in_the_colonies progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invest_in_west_africa }
+			focus_progress = { focus = FRA_invest_in_west_africa progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invest_in_indochina }
+			focus_progress = { focus = FRA_invest_in_indochina progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invest_in_syria }
+			focus_progress = { focus = FRA_invest_in_syria progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_colonial_industry }
+			focus_progress = { focus = FRA_colonial_industry progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_extra_research_slot }
+			focus_progress = { focus = FRA_extra_research_slot progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_extra_research_slot_2 }
+			focus_progress = { focus = FRA_extra_research_slot_2 progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_global_integration }
+			focus_progress = { focus = FRA_global_integration progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_begin_rearmament }
+			focus_progress = { focus = FRA_begin_rearmament progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_defensive_focus }
+			focus_progress = { focus = FRA_defensive_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_firepower_kills }
+			focus_progress = { focus = FRA_firepower_kills progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_methodical_battle }
+			focus_progress = { focus = FRA_methodical_battle progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_fortification_focus }
+			focus_progress = { focus = FRA_fortification_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_alpine_forts }
+			focus_progress = { focus = FRA_alpine_forts progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_extend_the_maginot_line }
+			focus_progress = { focus = FRA_extend_the_maginot_line progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_infantry_focus }
+			focus_progress = { focus = FRA_infantry_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_artillery_focus }
+			focus_progress = { focus = FRA_artillery_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_heavy_armor_focus }
+			focus_progress = { focus = FRA_heavy_armor_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_division_cuirassee }
+			focus_progress = { focus = FRA_division_cuirassee progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_infantry_tanks }
+			focus_progress = { focus = FRA_infantry_tanks progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_special_forces }
+			focus_progress = { focus = FRA_special_forces progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_fusiliers_marine }
+			focus_progress = { focus = FRA_fusiliers_marine progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_aggressive_focus }
+			focus_progress = { focus = FRA_aggressive_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_battle_of_maneuver }
+			focus_progress = { focus = FRA_battle_of_maneuver progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_motorized_focus }
+			focus_progress = { focus = FRA_motorized_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_mechanized_focus }
+			focus_progress = { focus = FRA_mechanized_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_light_medium_armor }
+			focus_progress = { focus = FRA_light_medium_armor progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_air_dominance }
+			focus_progress = { focus = FRA_air_dominance progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_cas_focus }
+			focus_progress = { focus = FRA_cas_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_air_ground_cooperation }
+			focus_progress = { focus = FRA_air_ground_cooperation progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_flying_artillery }
+			focus_progress = { focus = FRA_flying_artillery progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_army_reform }
+			focus_progress = { focus = FRA_army_reform progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_form_the_popular_front }
+			focus_progress = { focus = FRA_form_the_popular_front progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invite_communist_ministers }
+			focus_progress = { focus = FRA_invite_communist_ministers progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_strengthen_the_unions }
+			focus_progress = { focus = FRA_strengthen_the_unions progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_celebrate_the_commune }
+			focus_progress = { focus = FRA_celebrate_the_commune progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_womens_suffrage }
+			focus_progress = { focus = FRA_womens_suffrage progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_legal_equality }
+			focus_progress = { focus = FRA_legal_equality progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_industrial_collectivization }
+			focus_progress = { focus = FRA_industrial_collectivization progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_agricultural_collectivization }
+			focus_progress = { focus = FRA_agricultural_collectivization progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_force_the_issue }
+			focus_progress = { focus = FRA_force_the_issue progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_reconciliation }
+			focus_progress = { focus = FRA_reconciliation progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_constitutional_convention }
+			focus_progress = { focus = FRA_constitutional_convention progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_anti_fascist_coalition }
+			focus_progress = { focus = FRA_anti_fascist_coalition progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invite_anti_fascist_emigrants }
+			focus_progress = { focus = FRA_invite_anti_fascist_emigrants progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_reconnect_to_the_balkans }
+			focus_progress = { focus = FRA_reconnect_to_the_balkans progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_pre_empt_the_fascist_attack }
+			focus_progress = { focus = FRA_pre_empt_the_fascist_attack progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_loyalty_to_moscow }
+			focus_progress = { focus = FRA_loyalty_to_moscow progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_league_of_french_bolshevist_volunteers }
+			focus_progress = { focus = FRA_league_of_french_bolshevist_volunteers progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_host_the_german_exiles }
+			focus_progress = { focus = FRA_host_the_german_exiles progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_revolution_to_the_utmost }
+			focus_progress = { focus = FRA_revolution_to_the_utmost progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_destroy_the_counter_revolution }
+			focus_progress = { focus = FRA_destroy_the_counter_revolution progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_revolutionary_zeal }
+			focus_progress = { focus = FRA_revolutionary_zeal progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_loyalty_to_the_cause }
+			focus_progress = { focus = FRA_loyalty_to_the_cause progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_carry_the_revolution_north }
+			focus_progress = { focus = FRA_carry_the_revolution_north progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_carry_the_revolution_west }
+			focus_progress = { focus = FRA_carry_the_revolution_west progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_carry_the_revolution_east }
+			focus_progress = { focus = FRA_carry_the_revolution_east progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_carry_the_revolution_south }
+			focus_progress = { focus = FRA_carry_the_revolution_south progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_egalite_liberte_solidarite }
+			focus_progress = { focus = FRA_egalite_liberte_solidarite progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_reform_the_labour_laws }
+			focus_progress = { focus = FRA_reform_the_labour_laws progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_nationalize_key_industry }
+			focus_progress = { focus = FRA_nationalize_key_industry progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_reorganize_the_aviation_industry }
+			focus_progress = { focus = FRA_reorganize_the_aviation_industry progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_form_the_state_arsenals }
+			focus_progress = { focus = FRA_form_the_state_arsenals progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_general_work_council }
+			focus_progress = { focus = FRA_general_work_council progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_dirigisme }
+			focus_progress = { focus = FRA_dirigisme progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_national_champions }
+			focus_progress = { focus = FRA_national_champions progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_ban_the_leagues }
+			focus_progress = { focus = FRA_ban_the_leagues progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_the_blum_viollette_proposal }
+			focus_progress = { focus = FRA_the_blum_viollette_proposal progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_expand_the_citizenship }
+			focus_progress = { focus = FRA_expand_the_citizenship progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_france_undividable }
+			focus_progress = { focus = FRA_france_undividable progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_french_union }
+			focus_progress = { focus = FRA_french_union progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_encourage_immigration }
+			focus_progress = { focus = FRA_encourage_immigration progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_review_foreign_policy }
+			focus_progress = { focus = FRA_review_foreign_policy progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_intervention_in_spain }
+			focus_progress = { focus = FRA_intervention_in_spain progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_support_the_finns }
+			focus_progress = { focus = FRA_support_the_finns progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_confirm_eastern_commitments }
+			focus_progress = { focus = FRA_confirm_eastern_commitments progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_strengthen_the_little_entente }
+			focus_progress = { focus = FRA_strengthen_the_little_entente progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invite_yugoslavia }
+			focus_progress = { focus = FRA_invite_yugoslavia progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invite_romania }
+			focus_progress = { focus = FRA_invite_romania progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invest_in_our_weaker_allies }
+			focus_progress = { focus = FRA_invest_in_our_weaker_allies progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_coordinate_rearmament }
+			focus_progress = { focus = FRA_coordinate_rearmament progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_foreign_guest_workers }
+			focus_progress = { focus = FRA_foreign_guest_workers progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_join_the_ententes }
+			focus_progress = { focus = FRA_join_the_ententes progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_revive_the_franco_polish_alliance }
+			focus_progress = { focus = FRA_revive_the_franco_polish_alliance progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_buy_time }
+			focus_progress = { focus = FRA_buy_time progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_strengthen_government_support }
+			focus_progress = { focus = FRA_strengthen_government_support progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_defensive_strategems }
+			focus_progress = { focus = FRA_defensive_strategems progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_go_with_britain }
+			focus_progress = { focus = FRA_go_with_britain progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_arms_purchases_in_the_us }
+			focus_progress = { focus = FRA_arms_purchases_in_the_us progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_france_leads }
+			focus_progress = { focus = FRA_france_leads progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_concessions_to_italy }
+			focus_progress = { focus = FRA_concessions_to_italy progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_ratify_the_stresa_front }
+			focus_progress = { focus = FRA_ratify_the_stresa_front progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_franco_soviet_treaty }
+			focus_progress = { focus = FRA_franco_soviet_treaty progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_leftist_rhetoric }
+			focus_progress = { focus = FRA_leftist_rhetoric progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_national_mobilization }
+			focus_progress = { focus = FRA_national_mobilization progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_join_comintern }
+			focus_progress = { focus = FRA_join_comintern progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_humanite_unie }
+			focus_progress = { focus = FRA_humanite_unie progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_revive_the_national_bloc }
+			focus_progress = { focus = FRA_revive_the_national_bloc progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_laissez_faire }
+			focus_progress = { focus = FRA_laissez_faire progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_protect_the_rights_of_man }
+			focus_progress = { focus = FRA_protect_the_rights_of_man progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_freedom_front }
+			focus_progress = { focus = FRA_freedom_front progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_stimulate_the_dynamic_market }
+			focus_progress = { focus = FRA_stimulate_the_dynamic_market progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_agricultural_protectionism }
+			focus_progress = { focus = FRA_agricultural_protectionism progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_economic_devolution }
+			focus_progress = { focus = FRA_economic_devolution progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_promote_entrepeneurship }
+			focus_progress = { focus = FRA_promote_entrepeneurship progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_ban_communism }
+			focus_progress = { focus = FRA_ban_communism progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_utilize_the_leagues }
+			focus_progress = { focus = FRA_utilize_the_leagues progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_national_regeneration }
+			focus_progress = { focus = FRA_national_regeneration progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_destroy_decadence }
+			focus_progress = { focus = FRA_destroy_decadence progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_integralism }
+			focus_progress = { focus = FRA_integralism progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_work }
+			focus_progress = { focus = FRA_work progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_family }
+			focus_progress = { focus = FRA_family progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_fatherland }
+			focus_progress = { focus = FRA_fatherland progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_political_unity }
+			focus_progress = { focus = FRA_political_unity progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_diplomatic_freedom }
+			focus_progress = { focus = FRA_diplomatic_freedom progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_latin_entente }
+			focus_progress = { focus = FRA_latin_entente progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_reach_out_to_spain }
+			focus_progress = { focus = FRA_reach_out_to_spain progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_invite_portugal }
+			focus_progress = { focus = FRA_invite_portugal progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_compensate_italy }
+			focus_progress = { focus = FRA_compensate_italy progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_intervention_in_greece }
+			focus_progress = { focus = FRA_intervention_in_greece progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_the_congress_of_paris }
+			focus_progress = { focus = FRA_the_congress_of_paris progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_the_natural_borders_of_france }
+			focus_progress = { focus = FRA_the_natural_borders_of_france progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_towards_a_new_europe }
+			focus_progress = { focus = FRA_towards_a_new_europe progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_establish_spheres_of_influence }
+			focus_progress = { focus = FRA_establish_spheres_of_influence progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_split_belgium }
+			focus_progress = { focus = FRA_split_belgium progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_align_belgium }
+			focus_progress = { focus = FRA_align_belgium progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_grow_the_empire }
+			focus_progress = { focus = FRA_grow_the_empire progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_bring_home_quebec }
+			focus_progress = { focus = FRA_bring_home_quebec progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_expand_to_the_suez }
+			focus_progress = { focus = FRA_expand_to_the_suez progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_dominate_the_middle_east }
+			focus_progress = { focus = FRA_dominate_the_middle_east progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_right_wing_rhetoric }
+			focus_progress = { focus = FRA_right_wing_rhetoric progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_army_of_aggression }
+			focus_progress = { focus = FRA_army_of_aggression progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_france_first }
+			focus_progress = { focus = FRA_france_first progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_woo_italy }
+			focus_progress = { focus = FRA_woo_italy progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_dismantle_the_democracies }
+			focus_progress = { focus = FRA_dismantle_the_democracies progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_join_germany }
+			focus_progress = { focus = FRA_join_germany progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_the_council_of_rambouillet }
+			focus_progress = { focus = FRA_the_council_of_rambouillet progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_revise_the_constitution }
+			focus_progress = { focus = FRA_revise_the_constitution progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_repeal_the_law_of_exile }
+			focus_progress = { focus = FRA_repeal_the_law_of_exile progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_orleanist_restoration }
+			focus_progress = { focus = FRA_orleanist_restoration progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_guarantee_the_constitution }
+			focus_progress = { focus = FRA_guarantee_the_constitution progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_the_first_citizen_of_the_state }
+			focus_progress = { focus = FRA_the_first_citizen_of_the_state progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_counter_action }
+			focus_progress = { focus = FRA_counter_action progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_no_further_humiliations }
+			focus_progress = { focus = FRA_no_further_humiliations progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_slum_clearing }
+			focus_progress = { focus = FRA_slum_clearing progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_public_welfare }
+			focus_progress = { focus = FRA_public_welfare progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_the_legitimate_heir }
+			focus_progress = { focus = FRA_the_legitimate_heir progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_secure_the_crown_of_spain }
+			focus_progress = { focus = FRA_secure_the_crown_of_spain progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_unite_the_crowns }
+			focus_progress = { focus = FRA_unite_the_crowns progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_two_countries_two_crowns }
+			focus_progress = { focus = FRA_two_countries_two_crowns progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_proclaim_the_third_empire }
+			focus_progress = { focus = FRA_proclaim_the_third_empire progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_avenge_waterloo }
+			focus_progress = { focus = FRA_avenge_waterloo progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_reorganize_the_dutch }
+			focus_progress = { focus = FRA_reorganize_the_dutch progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_retribution_for_sedan }
+			focus_progress = { focus = FRA_retribution_for_sedan progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_disunite_germany }
+			focus_progress = { focus = FRA_disunite_germany progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_return_to_borodino }
+			focus_progress = { focus = FRA_return_to_borodino progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_je_suis_la_deluge }
+			focus_progress = { focus = FRA_je_suis_la_deluge progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_naval_rearmament }
+			focus_progress = { focus = FRA_naval_rearmament progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_colonial_naval_bases }
+			focus_progress = { focus = FRA_colonial_naval_bases progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_develop_colonial_dockyards }
+			focus_progress = { focus = FRA_develop_colonial_dockyards progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_the_old_school }
+			focus_progress = { focus = FRA_the_old_school progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_capital_ship_focus }
+			focus_progress = { focus = FRA_capital_ship_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_carrier_focus }
+			focus_progress = { focus = FRA_carrier_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_carrier_planes }
+			focus_progress = { focus = FRA_carrier_planes progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_rush_the_richelieus }
+			focus_progress = { focus = FRA_rush_the_richelieus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_prioritize_the_joffre }
+			focus_progress = { focus = FRA_prioritize_the_joffre progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_the_young_school }
+			focus_progress = { focus = FRA_the_young_school progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_undersea_combat }
+			focus_progress = { focus = FRA_undersea_combat progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_surface_combat }
+			focus_progress = { focus = FRA_surface_combat progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_improved_screen_ships }
+			focus_progress = { focus = FRA_improved_screen_ships progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_naval_doctrine }
+			focus_progress = { focus = FRA_naval_doctrine progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_air_focus }
+			focus_progress = { focus = FRA_air_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_fighter_focus }
+			focus_progress = { focus = FRA_fighter_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_heavy_fighter_focus }
+			focus_progress = { focus = FRA_heavy_fighter_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_bomber_focus }
+			focus_progress = { focus = FRA_bomber_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_air_doctrine }
+			focus_progress = { focus = FRA_air_doctrine progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_heavy_bomber_focus }
+			focus_progress = { focus = FRA_heavy_bomber_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = FRA_naval_bomber_focus }
+			focus_progress = { focus = FRA_naval_bomber_focus progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_abdacom }
+			focus_progress = { focus = ABDA_abdacom progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_fortress_singapore }
+			focus_progress = { focus = ABDA_fortress_singapore progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_corps_expeditionnaire }
+			focus_progress = { focus = ABDA_corps_expeditionnaire progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_maintain_strategic_flexibility }
+			focus_progress = { focus = ABDA_maintain_strategic_flexibility progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_the_malay_barrier }
+			focus_progress = { focus = ABDA_the_malay_barrier progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_develop_naval_infrastructure }
+			focus_progress = { focus = ABDA_develop_naval_infrastructure progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_unified_naval_command }
+			focus_progress = { focus = ABDA_unified_naval_command progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_ship_a_day_sinking_quotas }
+			focus_progress = { focus = ABDA_ship_a_day_sinking_quotas progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_naval_procurement }
+			focus_progress = { focus = ABDA_naval_procurement progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_keep_trade_open }
+			focus_progress = { focus = ABDA_keep_trade_open progress > 0 }
+		}
+		AND = {
+			NOT = { has_completed_focus = ABDA_expand_the_command }
+			focus_progress = { focus = ABDA_expand_the_command progress > 0 }
+		}
+	}
+}
+fcb_ready_1 = {
+	NOT = { has_completed_focus = FRA_form_the_popular_front }
+	NOT = { has_completed_focus = FRA_revive_the_national_bloc }
+}
+fcb_ready_2 = {
+	NOT = { has_completed_focus = FRA_reform_the_labour_laws }
+	has_completed_focus = FRA_form_the_popular_front
+}
+fcb_ready_3 = {
+	NOT = { has_completed_focus = FRA_review_foreign_policy }
+	OR = {
+		has_completed_focus = FRA_reform_the_labour_laws
+		has_completed_focus = FRA_protect_the_rights_of_man
+	}
+	NOT = { has_completed_focus = FRA_invite_communist_ministers } NOT = { has_completed_focus = FRA_utilize_the_leagues }
+}
+fcb_ready_4 = {
+	NOT = { has_completed_focus = FRA_buy_time }
+	has_completed_focus = FRA_review_foreign_policy
+	NOT = { has_completed_focus = FRA_confirm_eastern_commitments }
+}
+fcb_ready_5 = {
+	NOT = { has_completed_focus = FRA_strengthen_government_support }
+	OR = {
+		has_completed_focus = FRA_strengthen_the_little_entente
+		has_completed_focus = FRA_buy_time
+	}
+}
+fcb_ready_6 = {
+	NOT = { has_completed_focus = FRA_begin_rearmament }
+	has_war_support > 0.12
+}
+fcb_ready_7 = {
+	NOT = { has_completed_focus = FRA_nationalize_key_industry }
+	has_completed_focus = FRA_reform_the_labour_laws
+	has_idea = FRA_inefficient_economy_2
+}
+fcb_ready_8 = {
+	NOT = { has_completed_focus = FRA_form_the_state_arsenals }
+	has_completed_focus = FRA_nationalize_key_industry
+}
+fcb_ready_9 = {
+	NOT = { has_completed_focus = FRA_reorganize_the_aviation_industry }
+	has_completed_focus = FRA_nationalize_key_industry
+}
+fcb_ready_10 = {
+	NOT = { has_completed_focus = FRA_general_work_council }
+	has_completed_focus = FRA_reorganize_the_aviation_industry
+	has_completed_focus = FRA_form_the_state_arsenals
+	OR = { has_idea = FRA_inefficient_economy_1 has_idea = FRA_inefficient_economy_2 }
+}
+fcb_ready_11 = {
+	NOT = { has_completed_focus = FRA_national_champions }
+	has_completed_focus = FRA_general_work_council
+}
+fcb_ready_12 = {
+	NOT = { has_completed_focus = FRA_defensive_strategems }
+	has_completed_focus = FRA_strengthen_government_support
+	has_country_flag = FRA_strengthen_government_support_focus_flag NOT = { has_idea = FRA_strengthen_government_support_focus }
+}
+fcb_ready_13 = {
+	NOT = { has_completed_focus = FRA_go_with_britain }
+	has_completed_focus = FRA_buy_time
+	NOT = { has_completed_focus = FRA_france_leads }
+	NOT = { has_country_flag = fcb_no_uk }
+	is_in_faction = no
+	ENG = { exists = yes has_government = democratic }
+	NOT = { has_war_with = ENG }
+}
+fcb_ready_14 = {
+	NOT = { has_completed_focus = FRA_devalue_the_franc }
+}
+fcb_ready_15 = {
+	NOT = { has_completed_focus = FRA_invest_in_the_metropole }
+	has_completed_focus = FRA_devalue_the_franc
+}
+fcb_ready_16 = {
+	NOT = { has_completed_focus = FRA_defensive_focus }
+	has_completed_focus = FRA_begin_rearmament
+	NOT = { has_completed_focus = FRA_aggressive_focus }
+}
+fcb_ready_17 = {
+	NOT = { has_completed_focus = FRA_methodical_battle }
+	has_completed_focus = FRA_defensive_focus
+	NOT = { has_completed_focus = FRA_firepower_kills }
+}
+fcb_ready_18 = {
+	NOT = { has_completed_focus = FRA_fortification_focus }
+	has_completed_focus = FRA_methodical_battle
+}
+fcb_ready_19 = {
+	NOT = { has_completed_focus = FRA_alpine_forts }
+	has_completed_focus = FRA_fortification_focus
+	735 = { is_controlled_by = ROOT }
+}
+fcb_ready_20 = {
+	NOT = { has_completed_focus = FRA_extend_the_maginot_line }
+	has_completed_focus = FRA_alpine_forts
+	has_idea = FRA_protected_by_the_maginot_line
+	18 = { is_controlled_by = ROOT }
+	29 = { is_controlled_by = ROOT }
+	785 = { is_controlled_by = ROOT }
+}
+fcb_ready_21 = {
+	NOT = { has_completed_focus = FRA_army_reform }
+	OR = {
+		has_completed_focus = FRA_light_medium_armor
+		has_completed_focus = FRA_heavy_armor_focus
+		has_completed_focus = FRA_extend_the_maginot_line
+		has_completed_focus = FRA_flying_artillery
+	}
+	NOT = { has_idea = FRA_disjointed_government }
+}
+fcb_ready_22 = {
+	NOT = { has_completed_focus = FRA_metropolitan_france }
+	has_completed_focus = FRA_invest_in_the_metropole
+	any_owned_state = { is_core_of = ROOT free_building_slots = { building = industrial_complex size > 1 include_locked = yes } }
+}
+fcb_ready_23 = {
+	NOT = { has_completed_focus = FRA_industrial_expansion }
+	OR = {
+		has_completed_focus = FRA_metropolitan_france
+		has_completed_focus = FRA_algerie_france
+	}
+}
+fcb_ready_24 = {
+	NOT = { has_completed_focus = FRA_military_factories }
+	OR = {
+		has_completed_focus = FRA_industrial_expansion
+		has_completed_focus = FRA_colonial_industry
+	}
+}
+fcb_ready_25 = {
+	NOT = { has_completed_focus = FRA_extra_research_slot }
+	has_completed_focus = FRA_industrial_expansion
+	amount_research_slots < 5 OR = { amount_research_slots < 4 num_of_factories > 75 }
+}
+fcb_ready_26 = {
+	NOT = { has_completed_focus = FRA_dirigisme }
+	has_completed_focus = FRA_general_work_council
+}
+fcb_valid_work = {
+	OR = {
+		AND = {
+			check_variable = { fcb_work = 1 }
+			fcb_ready_1 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 2 }
+			fcb_ready_2 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 3 }
+			fcb_ready_3 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 4 }
+			fcb_ready_4 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 5 }
+			fcb_ready_5 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 6 }
+			fcb_ready_6 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 7 }
+			fcb_ready_7 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 8 }
+			fcb_ready_8 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 9 }
+			fcb_ready_9 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 10 }
+			fcb_ready_10 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 11 }
+			fcb_ready_11 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 12 }
+			fcb_ready_12 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 13 }
+			fcb_ready_13 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 14 }
+			fcb_ready_14 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 15 }
+			fcb_ready_15 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 16 }
+			fcb_ready_16 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 17 }
+			fcb_ready_17 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 18 }
+			fcb_ready_18 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 19 }
+			fcb_ready_19 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 20 }
+			fcb_ready_20 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 21 }
+			fcb_ready_21 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 22 }
+			fcb_ready_22 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 23 }
+			fcb_ready_23 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 24 }
+			fcb_ready_24 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 25 }
+			fcb_ready_25 = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 26 }
+			fcb_ready_26 = yes
+		}
+	}
+}

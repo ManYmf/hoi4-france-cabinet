@@ -1,0 +1,2009 @@
+fcb_construction_day = {
+	set_temp_variable = { fcb_busy = 0 }
+	if = {
+		limit = {
+			15 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			27 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			24 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			30 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			20 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			16 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			17 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			18 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			785 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			29 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			28 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			19 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			31 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			22 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			23 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			25 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			26 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			14 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			33 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			806 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			21 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			851 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_busy < 3 }
+			check_variable = { fcb_orders < 80 }
+			num_of_civilian_factories > 0
+		}
+		fcb_place_order = yes
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_orders > 2 }
+		}
+		set_country_flag = { flag = fcb_construction_cooldown value = 1 days = 7 }
+	}
+}
+fcb_place_order = {
+	if = {
+		limit = {
+			15 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		15 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 15"
+	}
+	else_if = {
+		limit = {
+			27 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		27 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 27"
+	}
+	else_if = {
+		limit = {
+			24 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		24 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 24"
+	}
+	else_if = {
+		limit = {
+			30 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		30 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 30"
+	}
+	else_if = {
+		limit = {
+			20 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		20 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 20"
+	}
+	else_if = {
+		limit = {
+			16 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		16 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 16"
+	}
+	else_if = {
+		limit = {
+			17 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		17 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 17"
+	}
+	else_if = {
+		limit = {
+			18 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		18 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 18"
+	}
+	else_if = {
+		limit = {
+			785 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		785 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 785"
+	}
+	else_if = {
+		limit = {
+			29 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		29 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 29"
+	}
+	else_if = {
+		limit = {
+			28 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		28 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 28"
+	}
+	else_if = {
+		limit = {
+			19 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		19 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 19"
+	}
+	else_if = {
+		limit = {
+			31 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		31 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 31"
+	}
+	else_if = {
+		limit = {
+			22 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		22 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 22"
+	}
+	else_if = {
+		limit = {
+			23 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		23 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 23"
+	}
+	else_if = {
+		limit = {
+			25 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		25 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 25"
+	}
+	else_if = {
+		limit = {
+			26 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		26 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 26"
+	}
+	else_if = {
+		limit = {
+			14 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		14 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 14"
+	}
+	else_if = {
+		limit = {
+			33 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		33 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 33"
+	}
+	else_if = {
+		limit = {
+			806 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		806 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 806"
+	}
+	else_if = {
+		limit = {
+			21 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		21 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 21"
+	}
+	else_if = {
+		limit = {
+			851 = {
+				fcb_build_here = yes
+				infrastructure > 3
+			}
+		}
+		851 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 851"
+	}
+	else_if = {
+		limit = {
+			15 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		15 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 15"
+	}
+	else_if = {
+		limit = {
+			27 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		27 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 27"
+	}
+	else_if = {
+		limit = {
+			24 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		24 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 24"
+	}
+	else_if = {
+		limit = {
+			30 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		30 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 30"
+	}
+	else_if = {
+		limit = {
+			20 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		20 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 20"
+	}
+	else_if = {
+		limit = {
+			16 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		16 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 16"
+	}
+	else_if = {
+		limit = {
+			17 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		17 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 17"
+	}
+	else_if = {
+		limit = {
+			18 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		18 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 18"
+	}
+	else_if = {
+		limit = {
+			785 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		785 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 785"
+	}
+	else_if = {
+		limit = {
+			29 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		29 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 29"
+	}
+	else_if = {
+		limit = {
+			28 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		28 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 28"
+	}
+	else_if = {
+		limit = {
+			19 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		19 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 19"
+	}
+	else_if = {
+		limit = {
+			31 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		31 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 31"
+	}
+	else_if = {
+		limit = {
+			22 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		22 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 22"
+	}
+	else_if = {
+		limit = {
+			23 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		23 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 23"
+	}
+	else_if = {
+		limit = {
+			25 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		25 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 25"
+	}
+	else_if = {
+		limit = {
+			26 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		26 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 26"
+	}
+	else_if = {
+		limit = {
+			14 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		14 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 14"
+	}
+	else_if = {
+		limit = {
+			33 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		33 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 33"
+	}
+	else_if = {
+		limit = {
+			806 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		806 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 806"
+	}
+	else_if = {
+		limit = {
+			21 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		21 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 21"
+	}
+	else_if = {
+		limit = {
+			851 = {
+				fcb_build_here = yes
+				infrastructure > 2
+			}
+		}
+		851 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 851"
+	}
+	else_if = {
+		limit = {
+			15 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		15 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 15"
+	}
+	else_if = {
+		limit = {
+			27 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		27 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 27"
+	}
+	else_if = {
+		limit = {
+			24 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		24 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 24"
+	}
+	else_if = {
+		limit = {
+			30 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		30 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 30"
+	}
+	else_if = {
+		limit = {
+			20 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		20 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 20"
+	}
+	else_if = {
+		limit = {
+			16 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		16 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 16"
+	}
+	else_if = {
+		limit = {
+			17 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		17 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 17"
+	}
+	else_if = {
+		limit = {
+			18 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		18 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 18"
+	}
+	else_if = {
+		limit = {
+			785 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		785 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 785"
+	}
+	else_if = {
+		limit = {
+			29 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		29 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 29"
+	}
+	else_if = {
+		limit = {
+			28 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		28 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 28"
+	}
+	else_if = {
+		limit = {
+			19 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		19 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 19"
+	}
+	else_if = {
+		limit = {
+			31 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		31 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 31"
+	}
+	else_if = {
+		limit = {
+			22 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		22 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 22"
+	}
+	else_if = {
+		limit = {
+			23 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		23 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 23"
+	}
+	else_if = {
+		limit = {
+			25 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		25 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 25"
+	}
+	else_if = {
+		limit = {
+			26 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		26 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 26"
+	}
+	else_if = {
+		limit = {
+			14 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		14 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 14"
+	}
+	else_if = {
+		limit = {
+			33 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		33 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 33"
+	}
+	else_if = {
+		limit = {
+			806 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		806 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 806"
+	}
+	else_if = {
+		limit = {
+			21 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		21 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 21"
+	}
+	else_if = {
+		limit = {
+			851 = {
+				fcb_build_here = yes
+				infrastructure > 0
+			}
+		}
+		851 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		add_to_variable = { fcb_orders = 1 }
+		log = "FCB | Queue one MIL | state 851"
+	}
+}
+fcb_production_day = {
+	if = {
+		limit = {
+			check_variable = { fcb_batch < 20 }
+			num_of_military_factories > fcb_demand
+			num_of_available_military_factories > 0
+			NOT = { has_country_flag = fcb_production_cooldown }
+		}
+		if = {
+			limit = {
+				check_variable = { fcb_batch = 0 }
+			}
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_3 creator = "FRA" }
+					requested_factories = 2
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 2 }
+				log = "FCB | New production request | infantry_equipment_3 x2"
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_2 creator = "FRA" }
+					requested_factories = 2
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 2 }
+				log = "FCB | New production request | infantry_equipment_2 x2"
+			}
+			else_if = {
+				limit = {
+					has_tech = infantry_weapons1
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_1 creator = "FRA" }
+					requested_factories = 2
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 2 }
+				log = "FCB | New production request | infantry_equipment_1 x2"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 1 }
+			}
+			if = {
+				limit = {
+					has_tech = antiair5
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_3 creator = "FRA" }
+					requested_factories = 2
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 2 }
+				log = "FCB | New production request | anti_air_equipment_3 x2"
+			}
+			else_if = {
+				limit = {
+					has_tech = antiair2
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_2 creator = "FRA" }
+					requested_factories = 2
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 2 }
+				log = "FCB | New production request | anti_air_equipment_2 x2"
+			}
+			else_if = {
+				limit = {
+					has_tech = interwar_antiair
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_1 creator = "FRA" }
+					requested_factories = 2
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 2 }
+				log = "FCB | New production request | anti_air_equipment_1 x2"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 2 }
+			}
+			if = {
+				limit = {
+					has_tech = tech_support
+				}
+				add_equipment_production = {
+					equipment = { type = support_equipment_1 creator = "FRA" }
+					requested_factories = 2
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 2 }
+				log = "FCB | New production request | support_equipment_1 x2"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 3 }
+			}
+			if = {
+				limit = {
+					has_tech = artillery4
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_3 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | artillery_equipment_3 x3"
+			}
+			else_if = {
+				limit = {
+					has_tech = artillery1
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_2 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | artillery_equipment_2 x3"
+			}
+			else_if = {
+				limit = {
+					has_tech = gw_artillery
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_1 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | artillery_equipment_1 x3"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 4 }
+			}
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_3 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_3 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_2 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_2 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = infantry_weapons1
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_1 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_1 x5"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 5 }
+			}
+			if = {
+				limit = {
+					has_tech = motorised_infantry
+				}
+				add_equipment_production = {
+					equipment = { type = motorized_equipment_1 creator = "FRA" }
+					requested_factories = 2
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 2 }
+				log = "FCB | New production request | motorized_equipment_1 x2"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 6 }
+			}
+			if = {
+				limit = {
+					has_tech = wartime_train
+				}
+				add_equipment_production = {
+					equipment = { type = train_equipment_2 creator = "FRA" }
+					requested_factories = 1
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 1 }
+				log = "FCB | New production request | train_equipment_2 x1"
+			}
+			else_if = {
+				limit = {
+					has_tech = basic_train
+				}
+				add_equipment_production = {
+					equipment = { type = train_equipment_1 creator = "FRA" }
+					requested_factories = 1
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 1 }
+				log = "FCB | New production request | train_equipment_1 x1"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 7 }
+			}
+			if = {
+				limit = {
+					has_tech = iw_small_airframe
+					has_dlc = "By Blood Alone"
+				}
+				add_equipment_production = {
+					equipment = { type = small_plane_airframe_0 creator = "FRA" version_name = "D.510" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | small_plane_airframe_0 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = early_fighter
+					NOT = { has_dlc = "By Blood Alone" }
+				}
+				add_equipment_production = {
+					equipment = { type = fighter_equipment_0 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | fighter_equipment_0 x5"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 8 }
+			}
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_3 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_3 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_2 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_2 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = infantry_weapons1
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_1 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_1 x5"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 9 }
+			}
+			if = {
+				limit = {
+					has_tech = tech_support
+				}
+				add_equipment_production = {
+					equipment = { type = support_equipment_1 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | support_equipment_1 x3"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 10 }
+			}
+			if = {
+				limit = {
+					has_tech = antiair5
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_3 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | anti_air_equipment_3 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = antiair2
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_2 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | anti_air_equipment_2 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = interwar_antiair
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_1 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | anti_air_equipment_1 x4"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 11 }
+			}
+			if = {
+				limit = {
+					has_tech = artillery4
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_3 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_3 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = artillery1
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_2 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_2 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = gw_artillery
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_1 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_1 x4"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 12 }
+			}
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_3 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_3 x6"
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_2 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_2 x6"
+			}
+			else_if = {
+				limit = {
+					has_tech = infantry_weapons1
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_1 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_1 x6"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 13 }
+			}
+			if = {
+				limit = {
+					has_tech = motorised_infantry
+				}
+				add_equipment_production = {
+					equipment = { type = motorized_equipment_1 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | motorized_equipment_1 x3"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 14 }
+			}
+			if = {
+				limit = {
+					has_tech = iw_small_airframe
+					has_dlc = "By Blood Alone"
+				}
+				add_equipment_production = {
+					equipment = { type = small_plane_airframe_0 creator = "FRA" version_name = "D.510" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | small_plane_airframe_0 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = early_fighter
+					NOT = { has_dlc = "By Blood Alone" }
+				}
+				add_equipment_production = {
+					equipment = { type = fighter_equipment_0 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | fighter_equipment_0 x5"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 15 }
+			}
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_3 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_3 x6"
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_2 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_2 x6"
+			}
+			else_if = {
+				limit = {
+					has_tech = infantry_weapons1
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_1 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_1 x6"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 16 }
+			}
+			if = {
+				limit = {
+					has_tech = tech_support
+				}
+				add_equipment_production = {
+					equipment = { type = support_equipment_1 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | support_equipment_1 x3"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 17 }
+			}
+			if = {
+				limit = {
+					has_tech = artillery4
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_3 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_3 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = artillery1
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_2 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_2 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = gw_artillery
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_1 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_1 x4"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 18 }
+			}
+			if = {
+				limit = {
+					has_tech = antiair5
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_3 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | anti_air_equipment_3 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = antiair2
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_2 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | anti_air_equipment_2 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = interwar_antiair
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_1 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | anti_air_equipment_1 x4"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 19 }
+			}
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_3 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_3 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_2 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_2 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = infantry_weapons1
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_1 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_1 x5"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_batch > 19 }
+			num_of_military_factories > fcb_demand
+			num_of_available_military_factories > 0
+			NOT = { has_country_flag = fcb_production_cooldown }
+		}
+		if = {
+			limit = {
+				check_variable = { fcb_batch = 20 }
+			}
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_3 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_3 x6"
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_2 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_2 x6"
+			}
+			else_if = {
+				limit = {
+					has_tech = infantry_weapons1
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_1 creator = "FRA" }
+					requested_factories = 6
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 6 }
+				log = "FCB | New production request | infantry_equipment_1 x6"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 21 }
+			}
+			if = {
+				limit = {
+					has_tech = tech_support
+				}
+				add_equipment_production = {
+					equipment = { type = support_equipment_1 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | support_equipment_1 x3"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 22 }
+			}
+			if = {
+				limit = {
+					has_tech = artillery4
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_3 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_3 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = artillery1
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_2 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_2 x4"
+			}
+			else_if = {
+				limit = {
+					has_tech = gw_artillery
+				}
+				add_equipment_production = {
+					equipment = { type = artillery_equipment_1 creator = "FRA" }
+					requested_factories = 4
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 4 }
+				log = "FCB | New production request | artillery_equipment_1 x4"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 23 }
+			}
+			if = {
+				limit = {
+					has_tech = antiair5
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_3 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | anti_air_equipment_3 x3"
+			}
+			else_if = {
+				limit = {
+					has_tech = antiair2
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_2 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | anti_air_equipment_2 x3"
+			}
+			else_if = {
+				limit = {
+					has_tech = interwar_antiair
+				}
+				add_equipment_production = {
+					equipment = { type = anti_air_equipment_1 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | anti_air_equipment_1 x3"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 24 }
+			}
+			if = {
+				limit = {
+					has_tech = motorised_infantry
+				}
+				add_equipment_production = {
+					equipment = { type = motorized_equipment_1 creator = "FRA" }
+					requested_factories = 3
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 3 }
+				log = "FCB | New production request | motorized_equipment_1 x3"
+			}
+			add_to_variable = { fcb_batch = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 25 }
+			}
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_3 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_3 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_2 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_2 x5"
+			}
+			else_if = {
+				limit = {
+					has_tech = infantry_weapons1
+				}
+				add_equipment_production = {
+					equipment = { type = infantry_equipment_1 creator = "FRA" }
+					requested_factories = 5
+				}
+				add_to_variable = { fcb_lines = 1 }
+				add_to_variable = { fcb_demand = 5 }
+				log = "FCB | New production request | infantry_equipment_1 x5"
+			}
+			set_variable = { fcb_batch = 20 }
+		}
+		set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+	}
+}

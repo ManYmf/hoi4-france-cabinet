@@ -1,0 +1,487 @@
+fcb_can_study_1 = {
+	NOT = { has_tech = basic_machine_tools }
+	NOT = { is_researching_technology = basic_machine_tools }
+	can_research = basic_machine_tools
+}
+fcb_can_study_2 = {
+	NOT = { has_tech = construction1 }
+	NOT = { is_researching_technology = construction1 }
+	can_research = construction1
+}
+fcb_can_study_3 = {
+	NOT = { has_tech = electronic_mechanical_engineering }
+	NOT = { is_researching_technology = electronic_mechanical_engineering }
+	can_research = electronic_mechanical_engineering
+}
+fcb_can_study_4 = {
+	NOT = { has_tech = improved_machine_tools }
+	NOT = { is_researching_technology = improved_machine_tools }
+	date > 1936.12.31
+	has_tech = basic_machine_tools
+	can_research = improved_machine_tools
+}
+fcb_can_study_5 = {
+	NOT = { has_tech = advanced_machine_tools }
+	NOT = { is_researching_technology = advanced_machine_tools }
+	date > 1938.12.31
+	has_tech = improved_machine_tools
+	can_research = advanced_machine_tools
+}
+fcb_can_study_6 = {
+	NOT = { has_tech = assembly_line_production }
+	NOT = { is_researching_technology = assembly_line_production }
+	date > 1940.12.31
+	has_tech = advanced_machine_tools
+	can_research = assembly_line_production
+}
+fcb_can_study_7 = {
+	NOT = { has_tech = streamlined_line }
+	NOT = { is_researching_technology = streamlined_line }
+	date > 1942.12.31
+	has_tech = assembly_line_production
+	NOT = { has_tech = flexible_line }
+	NOT = { is_researching_technology = flexible_line }
+	can_research = streamlined_line
+}
+fcb_can_study_8 = {
+	NOT = { has_tech = concentrated_industry }
+	NOT = { is_researching_technology = concentrated_industry }
+	has_tech = basic_machine_tools
+	NOT = { has_tech = dispersed_industry }
+	NOT = { is_researching_technology = dispersed_industry }
+	can_research = concentrated_industry
+}
+fcb_can_study_9 = {
+	NOT = { has_tech = concentrated_industry2 }
+	NOT = { is_researching_technology = concentrated_industry2 }
+	date > 1936.12.31
+	has_tech = concentrated_industry
+	can_research = concentrated_industry2
+}
+fcb_can_study_10 = {
+	NOT = { has_tech = concentrated_industry3 }
+	NOT = { is_researching_technology = concentrated_industry3 }
+	date > 1938.12.31
+	has_tech = concentrated_industry2
+	can_research = concentrated_industry3
+}
+fcb_can_study_11 = {
+	NOT = { has_tech = concentrated_industry4 }
+	NOT = { is_researching_technology = concentrated_industry4 }
+	date > 1940.12.31
+	has_tech = concentrated_industry3
+	can_research = concentrated_industry4
+}
+fcb_can_study_12 = {
+	NOT = { has_tech = concentrated_industry5 }
+	NOT = { is_researching_technology = concentrated_industry5 }
+	date > 1942.12.31
+	has_tech = concentrated_industry4
+	can_research = concentrated_industry5
+}
+fcb_can_study_13 = {
+	NOT = { has_tech = dispersed_industry2 }
+	NOT = { is_researching_technology = dispersed_industry2 }
+	date > 1936.12.31
+	has_tech = dispersed_industry
+	can_research = dispersed_industry2
+}
+fcb_can_study_14 = {
+	NOT = { has_tech = dispersed_industry3 }
+	NOT = { is_researching_technology = dispersed_industry3 }
+	date > 1938.12.31
+	has_tech = dispersed_industry2
+	can_research = dispersed_industry3
+}
+fcb_can_study_15 = {
+	NOT = { has_tech = dispersed_industry4 }
+	NOT = { is_researching_technology = dispersed_industry4 }
+	date > 1940.12.31
+	has_tech = dispersed_industry3
+	can_research = dispersed_industry4
+}
+fcb_can_study_16 = {
+	NOT = { has_tech = dispersed_industry5 }
+	NOT = { is_researching_technology = dispersed_industry5 }
+	date > 1942.12.31
+	has_tech = dispersed_industry4
+	can_research = dispersed_industry5
+}
+fcb_can_study_17 = {
+	NOT = { has_tech = construction2 }
+	NOT = { is_researching_technology = construction2 }
+	date > 1936.12.31
+	has_tech = construction1
+	can_research = construction2
+}
+fcb_can_study_18 = {
+	NOT = { has_tech = construction3 }
+	NOT = { is_researching_technology = construction3 }
+	date > 1938.12.31
+	has_tech = construction2
+	can_research = construction3
+}
+fcb_can_study_19 = {
+	NOT = { has_tech = construction4 }
+	NOT = { is_researching_technology = construction4 }
+	date > 1940.12.31
+	has_tech = construction3
+	can_research = construction4
+}
+fcb_can_study_20 = {
+	NOT = { has_tech = construction5 }
+	NOT = { is_researching_technology = construction5 }
+	date > 1942.12.31
+	has_tech = construction4
+	can_research = construction5
+}
+fcb_can_study_21 = {
+	NOT = { has_tech = infantry_weapons2 }
+	NOT = { is_researching_technology = infantry_weapons2 }
+	date > 1937.12.31
+	has_tech = infantry_weapons1
+	can_research = infantry_weapons2
+}
+fcb_can_study_22 = {
+	NOT = { has_tech = improved_infantry_weapons }
+	NOT = { is_researching_technology = improved_infantry_weapons }
+	date > 1938.12.31
+	has_tech = infantry_weapons2
+	can_research = improved_infantry_weapons
+}
+fcb_can_study_23 = {
+	NOT = { has_tech = improved_infantry_weapons_2 }
+	NOT = { is_researching_technology = improved_infantry_weapons_2 }
+	date > 1939.12.31
+	has_tech = improved_infantry_weapons
+	can_research = improved_infantry_weapons_2
+}
+fcb_can_study_24 = {
+	NOT = { has_tech = advanced_infantry_weapons }
+	NOT = { is_researching_technology = advanced_infantry_weapons }
+	date > 1941.12.31
+	has_tech = improved_infantry_weapons_2
+	can_research = advanced_infantry_weapons
+}
+fcb_can_study_25 = {
+	NOT = { has_tech = tech_engineers2 }
+	NOT = { is_researching_technology = tech_engineers2 }
+	date > 1938.12.31
+	has_tech = tech_engineers
+	can_research = tech_engineers2
+}
+fcb_can_study_26 = {
+	NOT = { has_tech = tech_engineers3 }
+	NOT = { is_researching_technology = tech_engineers3 }
+	date > 1941.12.31
+	has_tech = tech_engineers2
+	can_research = tech_engineers3
+}
+fcb_can_study_27 = {
+	NOT = { has_tech = support_weapons2 }
+	NOT = { is_researching_technology = support_weapons2 }
+	date > 1937.12.31
+	has_tech = support_weapons
+	can_research = support_weapons2
+}
+fcb_can_study_28 = {
+	NOT = { has_tech = support_weapons3 }
+	NOT = { is_researching_technology = support_weapons3 }
+	date > 1939.12.31
+	has_tech = support_weapons2
+	can_research = support_weapons3
+}
+fcb_can_study_29 = {
+	NOT = { has_tech = support_weapons4 }
+	NOT = { is_researching_technology = support_weapons4 }
+	date > 1941.12.31
+	has_tech = support_weapons3
+	can_research = support_weapons4
+}
+fcb_can_study_30 = {
+	NOT = { has_tech = artillery1 }
+	NOT = { is_researching_technology = artillery1 }
+	date > 1938.12.31
+	has_tech = interwar_artillery
+	can_research = artillery1
+}
+fcb_can_study_31 = {
+	NOT = { has_tech = artillery2 }
+	NOT = { is_researching_technology = artillery2 }
+	date > 1939.12.31
+	has_tech = artillery1
+	can_research = artillery2
+}
+fcb_can_study_32 = {
+	NOT = { has_tech = artillery3 }
+	NOT = { is_researching_technology = artillery3 }
+	date > 1940.12.31
+	has_tech = artillery2
+	can_research = artillery3
+}
+fcb_can_study_33 = {
+	NOT = { has_tech = artillery4 }
+	NOT = { is_researching_technology = artillery4 }
+	date > 1941.12.31
+	has_tech = artillery3
+	can_research = artillery4
+}
+fcb_can_study_34 = {
+	NOT = { has_tech = antiair1 }
+	NOT = { is_researching_technology = antiair1 }
+	date > 1938.12.31
+	has_tech = interwar_antiair
+	can_research = antiair1
+}
+fcb_can_study_35 = {
+	NOT = { has_tech = antiair2 }
+	NOT = { is_researching_technology = antiair2 }
+	date > 1939.12.31
+	has_tech = antiair1
+	can_research = antiair2
+}
+fcb_can_study_36 = {
+	NOT = { has_tech = antiair3 }
+	NOT = { is_researching_technology = antiair3 }
+	date > 1940.12.31
+	has_tech = antiair2
+	can_research = antiair3
+}
+fcb_can_study_37 = {
+	NOT = { has_tech = antiair4 }
+	NOT = { is_researching_technology = antiair4 }
+	date > 1941.12.31
+	has_tech = antiair3
+	can_research = antiair4
+}
+fcb_can_study_38 = {
+	NOT = { has_tech = mechanical_computing }
+	NOT = { is_researching_technology = mechanical_computing }
+	has_tech = electronic_mechanical_engineering
+	can_research = mechanical_computing
+}
+fcb_can_study_39 = {
+	NOT = { has_tech = computing_machine }
+	NOT = { is_researching_technology = computing_machine }
+	date > 1937.12.31
+	has_tech = mechanical_computing
+	can_research = computing_machine
+}
+fcb_can_study_40 = {
+	NOT = { has_tech = improved_computing_machine }
+	NOT = { is_researching_technology = improved_computing_machine }
+	date > 1939.12.31
+	has_tech = computing_machine
+	can_research = improved_computing_machine
+}
+fcb_can_study_41 = {
+	NOT = { has_tech = advanced_computing_machine }
+	NOT = { is_researching_technology = advanced_computing_machine }
+	date > 1941.12.31
+	has_tech = improved_computing_machine
+	can_research = advanced_computing_machine
+}
+fcb_can_study_42 = {
+	NOT = { has_tech = radio }
+	NOT = { is_researching_technology = radio }
+	has_tech = electronic_mechanical_engineering
+	can_research = radio
+}
+fcb_can_study_43 = {
+	NOT = { has_tech = interwar_artillery }
+	NOT = { is_researching_technology = interwar_artillery }
+	has_tech = gw_artillery
+	can_research = interwar_artillery
+}
+fcb_can_study_44 = {
+	NOT = { has_tech = support_weapons }
+	NOT = { is_researching_technology = support_weapons }
+	can_research = support_weapons
+}
+fcb_can_study_45 = {
+	NOT = { has_tech = tech_logistics_company }
+	NOT = { is_researching_technology = tech_logistics_company }
+	has_tech = tech_support
+	has_tech = motorised_infantry
+	can_research = tech_logistics_company
+}
+fcb_can_study_46 = {
+	NOT = { has_tech = tech_logistics_company2 }
+	NOT = { is_researching_technology = tech_logistics_company2 }
+	date > 1938.12.31
+	has_tech = tech_logistics_company
+	can_research = tech_logistics_company2
+}
+fcb_can_study_47 = {
+	NOT = { has_tech = tech_logistics_company3 }
+	NOT = { is_researching_technology = tech_logistics_company3 }
+	date > 1941.12.31
+	has_tech = tech_logistics_company2
+	can_research = tech_logistics_company3
+}
+fcb_can_study_48 = {
+	NOT = { has_tech = tech_recon2 }
+	NOT = { is_researching_technology = tech_recon2 }
+	date > 1938.12.31
+	has_tech = tech_recon
+	can_research = tech_recon2
+}
+fcb_can_study_49 = {
+	NOT = { has_tech = tech_recon3 }
+	NOT = { is_researching_technology = tech_recon3 }
+	date > 1941.12.31
+	has_tech = tech_recon2
+	can_research = tech_recon3
+}
+fcb_can_study_50 = {
+	NOT = { has_tech = wartime_train }
+	NOT = { is_researching_technology = wartime_train }
+	date > 1938.12.31
+	has_tech = basic_train
+	can_research = wartime_train
+}
+fcb_can_study_51 = {
+	NOT = { has_tech = improved_equipment_conversion }
+	NOT = { is_researching_technology = improved_equipment_conversion }
+	date > 1936.12.31
+	has_tech = improved_machine_tools
+	can_research = improved_equipment_conversion
+}
+fcb_can_study_52 = {
+	NOT = { has_tech = advanced_equipment_conversion }
+	NOT = { is_researching_technology = advanced_equipment_conversion }
+	date > 1938.12.31
+	has_tech = improved_equipment_conversion
+	can_research = advanced_equipment_conversion
+}
+fcb_can_study_53 = {
+	NOT = { has_tech = interwar_antitank }
+	NOT = { is_researching_technology = interwar_antitank }
+	has_tech = gw_artillery
+	can_research = interwar_antitank
+}
+fcb_can_study_54 = {
+	NOT = { has_tech = antitank1 }
+	NOT = { is_researching_technology = antitank1 }
+	date > 1938.12.31
+	has_tech = interwar_antitank
+	can_research = antitank1
+}
+fcb_can_study_55 = {
+	NOT = { has_tech = antitank2 }
+	NOT = { is_researching_technology = antitank2 }
+	date > 1939.12.31
+	has_tech = antitank1
+	can_research = antitank2
+}
+fcb_can_study_56 = {
+	NOT = { has_tech = antitank3 }
+	NOT = { is_researching_technology = antitank3 }
+	date > 1940.12.31
+	has_tech = antitank2
+	can_research = antitank3
+}
+fcb_can_study_57 = {
+	NOT = { has_tech = antitank4 }
+	NOT = { is_researching_technology = antitank4 }
+	date > 1941.12.31
+	has_tech = antitank3
+	can_research = antitank4
+}
+fcb_can_study_58 = {
+	NOT = { has_tech = improved_radio }
+	NOT = { is_researching_technology = improved_radio }
+	date > 1937.12.31
+	has_tech = radio
+	can_research = improved_radio
+}
+fcb_can_study_59 = {
+	NOT = { has_tech = advanced_radio }
+	NOT = { is_researching_technology = advanced_radio }
+	date > 1940.12.31
+	has_tech = improved_radio
+	can_research = advanced_radio
+}
+fcb_can_study_60 = {
+	NOT = { has_tech = tech_signal_company }
+	NOT = { is_researching_technology = tech_signal_company }
+	has_tech = tech_support
+	has_tech = radio
+	has_tech = motorised_infantry
+	can_research = tech_signal_company
+}
+fcb_can_study_61 = {
+	NOT = { has_tech = tech_signal_company2 }
+	NOT = { is_researching_technology = tech_signal_company2 }
+	date > 1938.12.31
+	has_tech = tech_signal_company
+	can_research = tech_signal_company2
+}
+fcb_can_study_62 = {
+	NOT = { has_tech = tech_signal_company3 }
+	NOT = { is_researching_technology = tech_signal_company3 }
+	date > 1941.12.31
+	has_tech = tech_signal_company2
+	can_research = tech_signal_company3
+}
+fcb_can_study_63 = {
+	NOT = { has_tech = excavation1 }
+	NOT = { is_researching_technology = excavation1 }
+	has_tech = construction1
+	can_research = excavation1
+}
+fcb_can_study_64 = {
+	NOT = { has_tech = excavation2 }
+	NOT = { is_researching_technology = excavation2 }
+	date > 1936.12.31
+	has_tech = construction2
+	can_research = excavation2
+}
+fcb_can_study_65 = {
+	NOT = { has_tech = excavation3 }
+	NOT = { is_researching_technology = excavation3 }
+	date > 1938.12.31
+	has_tech = construction3
+	can_research = excavation3
+}
+fcb_can_study_66 = {
+	NOT = { has_tech = excavation4 }
+	NOT = { is_researching_technology = excavation4 }
+	date > 1940.12.31
+	has_tech = construction4
+	can_research = excavation4
+}
+fcb_can_study_67 = {
+	NOT = { has_tech = excavation5 }
+	NOT = { is_researching_technology = excavation5 }
+	date > 1942.12.31
+	has_tech = construction5
+	can_research = excavation5
+}
+fcb_can_study_68 = {
+	NOT = { has_tech = tech_maintenance_company }
+	NOT = { is_researching_technology = tech_maintenance_company }
+	has_tech = tech_support
+	can_research = tech_maintenance_company
+}
+fcb_can_study_69 = {
+	NOT = { has_tech = tech_maintenance_company2 }
+	NOT = { is_researching_technology = tech_maintenance_company2 }
+	date > 1938.12.31
+	has_tech = tech_maintenance_company
+	can_research = tech_maintenance_company2
+}
+fcb_can_study_70 = {
+	NOT = { has_tech = tech_field_hospital }
+	NOT = { is_researching_technology = tech_field_hospital }
+	has_tech = tech_support
+	has_tech = motorised_infantry
+	can_research = tech_field_hospital
+}
+fcb_can_study_71 = {
+	NOT = { has_tech = tech_field_hospital2 }
+	NOT = { is_researching_technology = tech_field_hospital2 }
+	date > 1938.12.31
+	has_tech = tech_field_hospital
+	can_research = tech_field_hospital2
+}

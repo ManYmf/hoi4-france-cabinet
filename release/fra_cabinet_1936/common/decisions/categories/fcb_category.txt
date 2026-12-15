@@ -1,0 +1,11 @@
+fcb_cabinet = {
+	icon = generic_political_actions
+	priority = 100
+	allowed = { original_tag = FRA }
+	visible = {
+		original_tag = FRA
+		tag = FRA
+		is_ai = no
+		has_focus_tree = french_focus
+	}
+}

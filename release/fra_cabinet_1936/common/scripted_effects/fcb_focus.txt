@@ -1,0 +1,910 @@
+fcb_choose_normal = {
+	if = {
+		limit = {
+			fcb_ready_1 = yes
+		}
+		set_variable = { fcb_work = 1 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_2 = yes
+		}
+		set_variable = { fcb_work = 2 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_3 = yes
+		}
+		set_variable = { fcb_work = 3 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_4 = yes
+		}
+		set_variable = { fcb_work = 4 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_5 = yes
+		}
+		set_variable = { fcb_work = 5 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_6 = yes
+		}
+		set_variable = { fcb_work = 6 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_7 = yes
+		}
+		set_variable = { fcb_work = 7 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_8 = yes
+		}
+		set_variable = { fcb_work = 8 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_9 = yes
+		}
+		set_variable = { fcb_work = 9 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_10 = yes
+		}
+		set_variable = { fcb_work = 10 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_11 = yes
+		}
+		set_variable = { fcb_work = 11 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_12 = yes
+		}
+		set_variable = { fcb_work = 12 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_13 = yes
+		}
+		set_variable = { fcb_work = 13 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_14 = yes
+		}
+		set_variable = { fcb_work = 14 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_15 = yes
+		}
+		set_variable = { fcb_work = 15 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_16 = yes
+		}
+		set_variable = { fcb_work = 16 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_17 = yes
+		}
+		set_variable = { fcb_work = 17 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_18 = yes
+		}
+		set_variable = { fcb_work = 18 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_19 = yes
+		}
+		set_variable = { fcb_work = 19 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_20 = yes
+		}
+		set_variable = { fcb_work = 20 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_21 = yes
+		}
+		set_variable = { fcb_work = 21 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_22 = yes
+		}
+		set_variable = { fcb_work = 22 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_23 = yes
+		}
+		set_variable = { fcb_work = 23 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_24 = yes
+		}
+		set_variable = { fcb_work = 24 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_25 = yes
+		}
+		set_variable = { fcb_work = 25 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_26 = yes
+		}
+		set_variable = { fcb_work = 26 }
+	}
+}
+fcb_choose_fast = {
+	if = {
+		limit = {
+			fcb_ready_1 = yes
+		}
+		set_variable = { fcb_work = 1 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_2 = yes
+		}
+		set_variable = { fcb_work = 2 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_3 = yes
+		}
+		set_variable = { fcb_work = 3 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_4 = yes
+		}
+		set_variable = { fcb_work = 4 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_5 = yes
+		}
+		set_variable = { fcb_work = 5 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_6 = yes
+		}
+		set_variable = { fcb_work = 6 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_7 = yes
+		}
+		set_variable = { fcb_work = 7 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_8 = yes
+		}
+		set_variable = { fcb_work = 8 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_9 = yes
+		}
+		set_variable = { fcb_work = 9 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_10 = yes
+		}
+		set_variable = { fcb_work = 10 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_11 = yes
+		}
+		set_variable = { fcb_work = 11 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_12 = yes
+		}
+		set_variable = { fcb_work = 12 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_13 = yes
+		}
+		set_variable = { fcb_work = 13 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_16 = yes
+		}
+		set_variable = { fcb_work = 16 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_17 = yes
+		}
+		set_variable = { fcb_work = 17 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_18 = yes
+		}
+		set_variable = { fcb_work = 18 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_19 = yes
+		}
+		set_variable = { fcb_work = 19 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_20 = yes
+		}
+		set_variable = { fcb_work = 20 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_21 = yes
+		}
+		set_variable = { fcb_work = 21 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_14 = yes
+		}
+		set_variable = { fcb_work = 14 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_15 = yes
+		}
+		set_variable = { fcb_work = 15 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_22 = yes
+		}
+		set_variable = { fcb_work = 22 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_23 = yes
+		}
+		set_variable = { fcb_work = 23 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_24 = yes
+		}
+		set_variable = { fcb_work = 24 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_25 = yes
+		}
+		set_variable = { fcb_work = 25 }
+	}
+	else_if = {
+		limit = {
+			fcb_ready_26 = yes
+		}
+		set_variable = { fcb_work = 26 }
+	}
+}
+fcb_finish_focus = {
+	if = {
+		limit = {
+			check_variable = { fcb_work = 1 }
+		}
+		complete_national_focus = FRA_form_the_popular_front
+		if = {
+			limit = {
+				has_completed_focus = FRA_form_the_popular_front
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_form_the_popular_front"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_form_the_popular_front"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 2 }
+		}
+		complete_national_focus = FRA_reform_the_labour_laws
+		if = {
+			limit = {
+				has_completed_focus = FRA_reform_the_labour_laws
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_reform_the_labour_laws"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_reform_the_labour_laws"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 3 }
+		}
+		complete_national_focus = FRA_review_foreign_policy
+		if = {
+			limit = {
+				has_completed_focus = FRA_review_foreign_policy
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_review_foreign_policy"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_review_foreign_policy"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 4 }
+		}
+		complete_national_focus = FRA_buy_time
+		if = {
+			limit = {
+				has_completed_focus = FRA_buy_time
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_buy_time"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_buy_time"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 5 }
+		}
+		complete_national_focus = FRA_strengthen_government_support
+		if = {
+			limit = {
+				has_completed_focus = FRA_strengthen_government_support
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_strengthen_government_support"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_strengthen_government_support"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 6 }
+		}
+		complete_national_focus = FRA_begin_rearmament
+		if = {
+			limit = {
+				has_completed_focus = FRA_begin_rearmament
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_begin_rearmament"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_begin_rearmament"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 7 }
+		}
+		complete_national_focus = FRA_nationalize_key_industry
+		if = {
+			limit = {
+				has_completed_focus = FRA_nationalize_key_industry
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_nationalize_key_industry"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_nationalize_key_industry"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 8 }
+		}
+		complete_national_focus = FRA_form_the_state_arsenals
+		if = {
+			limit = {
+				has_completed_focus = FRA_form_the_state_arsenals
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_form_the_state_arsenals"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_form_the_state_arsenals"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 9 }
+		}
+		complete_national_focus = FRA_reorganize_the_aviation_industry
+		if = {
+			limit = {
+				has_completed_focus = FRA_reorganize_the_aviation_industry
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_reorganize_the_aviation_industry"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_reorganize_the_aviation_industry"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 10 }
+		}
+		complete_national_focus = FRA_general_work_council
+		if = {
+			limit = {
+				has_completed_focus = FRA_general_work_council
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_general_work_council"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_general_work_council"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 11 }
+		}
+		complete_national_focus = FRA_national_champions
+		if = {
+			limit = {
+				has_completed_focus = FRA_national_champions
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_national_champions"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_national_champions"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 12 }
+		}
+		complete_national_focus = FRA_defensive_strategems
+		if = {
+			limit = {
+				has_completed_focus = FRA_defensive_strategems
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_defensive_strategems"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_defensive_strategems"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 13 }
+		}
+		complete_national_focus = FRA_go_with_britain
+		if = {
+			limit = {
+				has_completed_focus = FRA_go_with_britain
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_go_with_britain"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_go_with_britain"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 14 }
+		}
+		complete_national_focus = FRA_devalue_the_franc
+		if = {
+			limit = {
+				has_completed_focus = FRA_devalue_the_franc
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_devalue_the_franc"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_devalue_the_franc"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 15 }
+		}
+		complete_national_focus = FRA_invest_in_the_metropole
+		if = {
+			limit = {
+				has_completed_focus = FRA_invest_in_the_metropole
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_invest_in_the_metropole"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_invest_in_the_metropole"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 16 }
+		}
+		complete_national_focus = FRA_defensive_focus
+		if = {
+			limit = {
+				has_completed_focus = FRA_defensive_focus
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_defensive_focus"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_defensive_focus"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 17 }
+		}
+		complete_national_focus = FRA_methodical_battle
+		if = {
+			limit = {
+				has_completed_focus = FRA_methodical_battle
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_methodical_battle"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_methodical_battle"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 18 }
+		}
+		complete_national_focus = FRA_fortification_focus
+		if = {
+			limit = {
+				has_completed_focus = FRA_fortification_focus
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_fortification_focus"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_fortification_focus"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 19 }
+		}
+		complete_national_focus = FRA_alpine_forts
+		if = {
+			limit = {
+				has_completed_focus = FRA_alpine_forts
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_alpine_forts"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_alpine_forts"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 20 }
+		}
+		complete_national_focus = FRA_extend_the_maginot_line
+		if = {
+			limit = {
+				has_completed_focus = FRA_extend_the_maginot_line
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_extend_the_maginot_line"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_extend_the_maginot_line"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 21 }
+		}
+		complete_national_focus = FRA_army_reform
+		if = {
+			limit = {
+				has_completed_focus = FRA_army_reform
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_army_reform"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_army_reform"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 22 }
+		}
+		complete_national_focus = FRA_metropolitan_france
+		if = {
+			limit = {
+				has_completed_focus = FRA_metropolitan_france
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_metropolitan_france"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_metropolitan_france"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 23 }
+		}
+		complete_national_focus = FRA_industrial_expansion
+		if = {
+			limit = {
+				has_completed_focus = FRA_industrial_expansion
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_industrial_expansion"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_industrial_expansion"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 24 }
+		}
+		complete_national_focus = FRA_military_factories
+		if = {
+			limit = {
+				has_completed_focus = FRA_military_factories
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_military_factories"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_military_factories"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 25 }
+		}
+		complete_national_focus = FRA_extra_research_slot
+		if = {
+			limit = {
+				has_completed_focus = FRA_extra_research_slot
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_extra_research_slot"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_extra_research_slot"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 26 }
+		}
+		complete_national_focus = FRA_dirigisme
+		if = {
+			limit = {
+				has_completed_focus = FRA_dirigisme
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "FCB | Focus completed FRA_dirigisme"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "FCB | Focus was not granted. Module stopped: FRA_dirigisme"
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+}
+fcb_advance_focus = {
+	if = {
+		limit = {
+			check_variable = { fcb_work > 0 }
+			fcb_valid_work = no
+		}
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_work = 0 }
+		}
+		if = {
+			limit = {
+				has_country_flag = fcb_fast
+			}
+			fcb_choose_fast = yes
+		}
+		else = {
+			fcb_choose_normal = yes
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_work > 0 }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_political_power > 0.999
+					political_power_daily > 0.999
+				}
+			}
+			if = {
+				limit = {
+					has_political_power < 1
+				}
+				set_variable = { fcb_current_status = 5 }
+			}
+			else = {
+				set_variable = { fcb_current_status = 1 }
+			}
+			add_political_power = -1
+			add_to_variable = { fcb_spent_days = 1 }
+			add_to_variable = { fcb_days = 1 }
+			if = {
+				limit = {
+					check_variable = { fcb_days > 69 }
+				}
+				fcb_finish_focus = yes
+			}
+		}
+		else = {
+			set_variable = { fcb_current_status = 2 }
+		}
+	}
+	else = {
+		set_variable = { fcb_current_status = 3 }
+	}
+}
+fcb_focus_day = {
+	if = {
+		limit = {
+			fcb_manual_focus = yes
+		}
+		set_variable = { fcb_current_status = 4 }
+	}
+	else = {
+		fcb_advance_focus = yes
+	}
+}

@@ -1,0 +1,509 @@
+fcb_cabinet = {
+	fcb_start = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 110
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			NOT = { has_country_flag = fcb_initialized }
+		}
+		available = {
+			fcb_eligible = yes
+			fcb_route_ok = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				fcb_init = yes
+				set_country_flag = fcb_running
+				log = "FCB | Cabinet started"
+			}
+			custom_effect_tooltip = fcb_start_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_light = {
+		icon = generic_industry
+		cost = 0
+		priority = 109
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			NOT = { has_country_flag = fcb_initialized }
+		}
+		available = {
+			fcb_eligible = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				fcb_init = yes
+				set_country_flag = fcb_running
+				log = "FCB | Cabinet started"
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_off_focus
+			}
+			custom_effect_tooltip = fcb_light_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_resume = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 108
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_initialized
+			NOT = { has_country_flag = fcb_running }
+		}
+		available = {
+			fcb_eligible = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						num_of_military_factories > fcb_demand
+					}
+					set_variable = { fcb_demand = num_of_military_factories }
+				}
+				set_country_flag = fcb_running
+				log = "FCB | Cabinet resumed"
+			}
+			custom_effect_tooltip = fcb_resume_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_pause = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 108
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_running
+				clr_country_flag = fcb_expanded
+				log = "FCB | Cabinet paused"
+			}
+			custom_effect_tooltip = fcb_pause_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_expand = {
+		icon = generic_construction
+		cost = 0
+		priority = 107
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			NOT = { has_country_flag = fcb_expanded }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_expanded
+			}
+			custom_effect_tooltip = fcb_expand_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_fold = {
+		icon = generic_construction
+		cost = 0
+		priority = 107
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_expanded
+			}
+			custom_effect_tooltip = fcb_fold_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_disable_focus = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 99
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_focus }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_focus
+			}
+			custom_effect_tooltip = fcb_disable_focus_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_enable_focus = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 99
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_focus
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_focus
+				clr_country_flag = fcb_focus_error
+			}
+			custom_effect_tooltip = fcb_enable_focus_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_disable_science = {
+		icon = generic_research
+		cost = 0
+		priority = 98
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_science }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_science
+				set_variable = { fcb_labs = 0 }
+				set_variable = { fcb_manual_labs = 0 }
+				set_variable = { fcb_task1 = 0 }
+				set_variable = { fcb_task2 = 0 }
+				set_variable = { fcb_task3 = 0 }
+				set_variable = { fcb_task4 = 0 }
+				set_variable = { fcb_task5 = 0 }
+			}
+			custom_effect_tooltip = fcb_disable_science_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_enable_science = {
+		icon = generic_research
+		cost = 0
+		priority = 98
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_science
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_science
+				clr_country_flag = fcb_science_error
+			}
+			custom_effect_tooltip = fcb_enable_science_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_disable_politics = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 97
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_politics }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_politics
+			}
+			custom_effect_tooltip = fcb_disable_politics_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_enable_politics = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 97
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_politics
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_politics
+				clr_country_flag = fcb_policy_error
+			}
+			custom_effect_tooltip = fcb_enable_politics_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_disable_build = {
+		icon = generic_construction
+		cost = 0
+		priority = 96
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_build }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_build
+			}
+			custom_effect_tooltip = fcb_disable_build_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_enable_build = {
+		icon = generic_construction
+		cost = 0
+		priority = 96
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_build
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_build
+			}
+			custom_effect_tooltip = fcb_enable_build_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_disable_lines = {
+		icon = generic_industry
+		cost = 0
+		priority = 95
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_lines }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_lines
+			}
+			custom_effect_tooltip = fcb_disable_lines_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_enable_lines = {
+		icon = generic_industry
+		cost = 0
+		priority = 95
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_lines
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_lines
+				if = {
+					limit = {
+						num_of_military_factories > fcb_demand
+					}
+					set_variable = { fcb_demand = num_of_military_factories }
+				}
+			}
+			custom_effect_tooltip = fcb_enable_lines_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_set_reserve = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 90
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_reserve }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_reserve
+			}
+			custom_effect_tooltip = fcb_set_reserve_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_unset_reserve = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 90
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_reserve
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_reserve
+			}
+			custom_effect_tooltip = fcb_unset_reserve_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_set_fast = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 89
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_fast }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_fast
+			}
+			custom_effect_tooltip = fcb_set_fast_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_unset_fast = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 89
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_fast
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_fast
+			}
+			custom_effect_tooltip = fcb_unset_fast_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_set_no_uk = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 88
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_no_uk }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_no_uk
+			}
+			custom_effect_tooltip = fcb_set_no_uk_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	fcb_unset_no_uk = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 88
+		fire_only_once = no
+		allowed = { original_tag = FRA }
+		visible = {
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_no_uk
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_no_uk
+			}
+			custom_effect_tooltip = fcb_unset_no_uk_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

@@ -1,0 +1,2661 @@
+fcb_count_slots = {
+	set_temp_variable = { fcb_free = amount_research_slots }
+	if = { limit = { is_researching_technology = CAS1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = CAS2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = CAS3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = aa_cannon_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = aa_cannon_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = aa_cannon_3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = aa_hmg } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = aa_lmg } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_battleship } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_carrier } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_computing_machine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_decryption } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_depth_charges } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_destroyer } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_dp_light_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_encryption } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_equipment_conversion } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_fire_control_system } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_heavy_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_heavy_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_heavy_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_heavy_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_infantry_weapons } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_infantry_weapons2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_large_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_light_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_light_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_light_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_light_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_machine_tools } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_medium_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_medium_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_medium_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_naval_mines } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_oil_processing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_radio } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_rubber_processing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_ship_hull_carrier } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_ship_hull_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_ship_hull_heavy } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_ship_hull_light } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_ship_hull_submarine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_ship_torpedo_launcher } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_small_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_sonar } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_special_forces } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = advanced_submarine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = aerial_hangars } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = air_torpedoe_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = air_torpedoe_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = air_torpedoe_3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = aircraft_construction } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = airdrop_mines } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = airdrop_mines_bba } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = airsweep_mines } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = airsweep_mines_bba } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = amphibious_drive } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = amphibious_mechanized_infantry } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = amphibious_mechanized_infantry_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = amphibious_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = amphibious_tank_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = amphibious_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antiair1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antiair2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antiair3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antiair4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antiair5 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antitank1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antitank2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antitank3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antitank4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = antitank5 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armor_piercing_bombs } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armor_tech_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armor_tech_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armor_tech_3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armor_tech_4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armored_car1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armored_car2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armored_car3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = armored_train } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = artillery1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = artillery2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = artillery3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = artillery4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = artillery5 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = assembly_line_production } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = atomic_research } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_battlecruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_battleship } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_carrier } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_cruiser_armor_scheme } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_decryption } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_depth_charges } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_destroyer } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_dp_light_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_encryption } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_fire_control_system } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_fortification_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_heavy_armor_scheme } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_heavy_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_heavy_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_heavy_shell } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_heavy_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_heavy_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_large_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_light_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_light_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_light_shell } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_light_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_light_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_machine_tools } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_medium_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_medium_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_medium_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_naval_mines } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_ship_hull_carrier } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_ship_hull_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_ship_hull_heavy } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_ship_hull_light } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_ship_hull_submarine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_small_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_submarine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_submarine_snorkel } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_torpedo } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = basic_train } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = bba_early_transport_plane } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = bba_improved_transport_plane } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = bba_strategic_airlifter } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = cavity_magnatron } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = centimetric_radar } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = coastal_fort_tech_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = coastal_fort_tech_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = computing_machine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = concentrated_industry } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = concentrated_industry2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = concentrated_industry3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = concentrated_industry4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = concentrated_industry5 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = construction1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = construction2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = construction3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = construction4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = construction5 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = damage_control_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = damage_control_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = damage_control_3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = degaussing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = dispersed_industry } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = dispersed_industry2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = dispersed_industry3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = dispersed_industry4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = dispersed_industry5 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_battlecruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_battleship } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_bomber } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_bombs } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_carrier } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_destroyer } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_fighter } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_heavy_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_light_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_ship_hull_carrier } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_ship_hull_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_ship_hull_heavy } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_ship_hull_light } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_ship_hull_submarine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_submarine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = early_transport_plane } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = electronic_mechanical_engineering } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = elite_forces } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = engine_tech_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = engine_tech_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = engine_tech_3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = engine_tech_4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = engines_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = engines_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = engines_3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = engines_4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = excavation1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = excavation2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = excavation3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = excavation4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = excavation5 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = experimental_rockets } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = extreme_environment_training } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fighter1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fighter2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fighter3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fire_control_methods_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fire_control_methods_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fire_control_methods_3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = flexible_line } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fuel_refining } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fuel_refining2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fuel_refining3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fuel_refining4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fuel_refining5 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = fuel_silos } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = gw_artillery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = gwtank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = gwtank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = heavy_battleship2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = heavy_bombs } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = heavy_fighter1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = heavy_fighter2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = heavy_fighter3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = homing_torpedo } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_battleship } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_carrier } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_computing_machine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_decryption } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_depth_charges } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_destroyer } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_dp_light_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_encryption } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_equipment_conversion } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_fire_control_system } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_heavy_armor_scheme } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_heavy_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_heavy_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_heavy_shell } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_heavy_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_heavy_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_infantry_weapons } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_infantry_weapons_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_large_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_light_battery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_light_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_light_shell } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_light_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_light_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_machine_tools } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_medium_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_medium_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_medium_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_naval_mines } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_oil_processing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_radio } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_rubber_processing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_ship_hull_carrier } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_ship_hull_cruiser } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_ship_hull_heavy } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_ship_hull_light } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_ship_hull_submarine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_ship_torpedo_launcher } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_small_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_sonar } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_special_forces } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_submarine } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_submarine_mine_laying } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_submarine_snorkel } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = improved_transport_plane } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = infantry_at } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = infantry_at2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = infantry_weapons } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = infantry_weapons1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = infantry_weapons2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = interwar_antiair } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = interwar_antitank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = interwar_artillery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = iw_large_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = iw_medium_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = iw_small_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = jet_fighter1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = jet_fighter2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = jet_strategic_bomber1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = jet_tactical_bomber1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = jet_tactical_bomber2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = land_fort_tech_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = land_fort_tech_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = landing_craft } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = magnetic_detonator } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = main_battle_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = main_battle_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = marines } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = marines2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = marines3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = mechanical_computing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = mechanised_infantry } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = mechanised_infantry2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = mechanised_infantry3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = miniature_fighters } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = modern_depth_charges } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = modern_large_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = modern_medium_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = modern_oil_processing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = modern_rubber_processing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = modern_ship_torpedo_launcher } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = modern_small_airframe } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = modern_sonar } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = monopulse_radar } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = motorised_infantry } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = mtg_landing_craft } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = mtg_tank_landing_craft } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = mtg_transport } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = naval_bomber1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = naval_bomber2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = naval_bomber3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = night_vision } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = night_vision2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = oil_processing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = paratroopers } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = paratroopers2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = paratroopers3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = phased_array } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = photo_reconnaisance } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = radio } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = railway_gun } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = range_improvements } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = rangers_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = rangers_tech2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = rangers_tech3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = reinforced_wings_mothership } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = rocket_artillery } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = rocket_artillery2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = rocket_artillery3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = rocket_artillery4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = rubber_processing } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = scout_plane1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = scout_plane2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = smoke_generator } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sonar } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_advance_sabot_shells } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_aip_engine_advanced_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_aip_engine_improved_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_advanced_flamethrower_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_engineer_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_lc_high_impact_obliterator_cannon_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_lc_naval_engine_conversion_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_lc_specialized_field_manuals_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_lc_transmission_improvements_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_lc_weapon_fire_control_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_maintenance_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_motorized_military_police_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_armored_signal_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_artillery_purpose_built_gun_motor_carriages_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_artillery_rocket_assisted_projectiles_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_centrifugal_jet_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_helicopter_artillery_observers_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_helicopter_med_evac_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_helicopter_transport_pods_tech } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_ice_composite_runawayas } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_improved_repair_ship } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_improved_support_ship } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_multi_product_supply_ships } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_refined_pykrete } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_rockets_dual_chamber_rocket_engine_1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_rockets_dual_chamber_rocket_engine_2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_rockets_improved_guidance } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_rockets_improved_rocket_bomber } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_rockets_rocket_bomber } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_shock_hardening_techniques } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_standard_tenshioned_replenishment_alongside_method } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = sp_variable_time_fuze_shells } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = strategic_airlifter } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = strategic_bomber1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = strategic_bomber2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = strategic_bomber3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = streamlined_line } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = submarine_mine_laying } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = super_heavy_tank } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = super_heavy_tank_chassis } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = support_weapons } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = support_weapons2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = support_weapons3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = support_weapons4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = survivability_studies } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = survival_training } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = synth_oil_experiments } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tactical_bomber1 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tactical_bomber2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tactical_bomber3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tank_landing_craft } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_engineers } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_engineers2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_engineers3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_engineers4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_field_hospital } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_field_hospital2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_field_hospital3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_field_hospital4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_logistics_company } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_logistics_company2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_logistics_company3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_logistics_company4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_maintenance_company } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_maintenance_company2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_maintenance_company3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_maintenance_company4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_military_police } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_military_police2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_military_police3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_military_police4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_mountaineers } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_mountaineers2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_mountaineers3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_recon } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_recon2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_recon3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_recon4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_signal_company } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_signal_company2 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_signal_company3 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_signal_company4 } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_special_forces } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_support } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = tech_trucks } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = transport } subtract_from_temp_variable = { fcb_free = 1 } }
+	if = { limit = { is_researching_technology = wartime_train } subtract_from_temp_variable = { fcb_free = 1 } }
+	set_variable = { fcb_manual_labs = amount_research_slots }
+	subtract_from_variable = { fcb_manual_labs = fcb_free }
+}
+fcb_remember_tech = {
+	if = {
+		limit = {
+			check_variable = { fcb_labs = 1 }
+		}
+		set_variable = { fcb_task1 = fcb_choice }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_labs = 2 }
+		}
+		set_variable = { fcb_task2 = fcb_choice }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_labs = 3 }
+		}
+		set_variable = { fcb_task3 = fcb_choice }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_labs = 4 }
+		}
+		set_variable = { fcb_task4 = fcb_choice }
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_labs = 5 }
+		}
+		set_variable = { fcb_task5 = fcb_choice }
+	}
+}
+fcb_research_day = {
+	fcb_count_slots = yes
+	set_variable = { fcb_labs = 0 }
+	set_variable = { fcb_task1 = 0 }
+	set_variable = { fcb_task2 = 0 }
+	set_variable = { fcb_task3 = 0 }
+	set_variable = { fcb_task4 = 0 }
+	set_variable = { fcb_task5 = 0 }
+	set_temp_variable = { fcb_rate = 1 }
+	add_to_temp_variable = { fcb_rate = modifier@research_speed_factor }
+	clamp_temp_variable = { var = fcb_rate min = 0.1 max = 2 }
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_1 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 1 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t1 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t1 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { basic_machine_tools = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = basic_machine_tools
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t1 = 0 }
+				log = "FCB | Technology completed basic_machine_tools"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: basic_machine_tools"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_2 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 2 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t2 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t2 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { construction1 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = construction1
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t2 = 0 }
+				log = "FCB | Technology completed construction1"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: construction1"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_3 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 3 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t3 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t3 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { electronic_mechanical_engineering = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = electronic_mechanical_engineering
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t3 = 0 }
+				log = "FCB | Technology completed electronic_mechanical_engineering"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: electronic_mechanical_engineering"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_4 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 4 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t4 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t4 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { improved_machine_tools = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = improved_machine_tools
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t4 = 0 }
+				log = "FCB | Technology completed improved_machine_tools"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: improved_machine_tools"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_5 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 5 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t5 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t5 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { advanced_machine_tools = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = advanced_machine_tools
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t5 = 0 }
+				log = "FCB | Technology completed advanced_machine_tools"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: advanced_machine_tools"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_6 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 6 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t6 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t6 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { assembly_line_production = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = assembly_line_production
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t6 = 0 }
+				log = "FCB | Technology completed assembly_line_production"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: assembly_line_production"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_7 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 7 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t7 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t7 value = 275 compare = greater_than_or_equals }
+			}
+			set_technology = { streamlined_line = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = streamlined_line
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t7 = 0 }
+				log = "FCB | Technology completed streamlined_line"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: streamlined_line"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_8 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 8 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t8 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t8 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { concentrated_industry = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = concentrated_industry
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t8 = 0 }
+				log = "FCB | Technology completed concentrated_industry"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: concentrated_industry"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_9 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 9 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t9 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t9 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { concentrated_industry2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = concentrated_industry2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t9 = 0 }
+				log = "FCB | Technology completed concentrated_industry2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: concentrated_industry2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_10 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 10 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t10 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t10 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { concentrated_industry3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = concentrated_industry3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t10 = 0 }
+				log = "FCB | Technology completed concentrated_industry3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: concentrated_industry3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_11 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 11 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t11 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t11 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { concentrated_industry4 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = concentrated_industry4
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t11 = 0 }
+				log = "FCB | Technology completed concentrated_industry4"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: concentrated_industry4"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_12 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 12 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t12 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t12 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { concentrated_industry5 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = concentrated_industry5
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t12 = 0 }
+				log = "FCB | Technology completed concentrated_industry5"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: concentrated_industry5"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_13 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 13 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t13 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t13 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { dispersed_industry2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = dispersed_industry2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t13 = 0 }
+				log = "FCB | Technology completed dispersed_industry2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: dispersed_industry2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_14 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 14 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t14 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t14 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { dispersed_industry3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = dispersed_industry3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t14 = 0 }
+				log = "FCB | Technology completed dispersed_industry3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: dispersed_industry3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_15 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 15 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t15 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t15 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { dispersed_industry4 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = dispersed_industry4
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t15 = 0 }
+				log = "FCB | Technology completed dispersed_industry4"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: dispersed_industry4"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_16 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 16 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t16 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t16 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { dispersed_industry5 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = dispersed_industry5
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t16 = 0 }
+				log = "FCB | Technology completed dispersed_industry5"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: dispersed_industry5"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_17 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 17 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t17 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t17 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { construction2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = construction2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t17 = 0 }
+				log = "FCB | Technology completed construction2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: construction2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_18 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 18 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t18 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t18 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { construction3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = construction3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t18 = 0 }
+				log = "FCB | Technology completed construction3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: construction3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_19 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 19 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t19 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t19 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { construction4 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = construction4
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t19 = 0 }
+				log = "FCB | Technology completed construction4"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: construction4"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_20 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 20 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t20 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t20 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { construction5 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = construction5
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t20 = 0 }
+				log = "FCB | Technology completed construction5"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: construction5"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_21 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 21 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t21 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t21 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { infantry_weapons2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = infantry_weapons2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t21 = 0 }
+				log = "FCB | Technology completed infantry_weapons2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: infantry_weapons2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_22 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 22 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t22 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t22 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { improved_infantry_weapons = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = improved_infantry_weapons
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t22 = 0 }
+				log = "FCB | Technology completed improved_infantry_weapons"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: improved_infantry_weapons"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_23 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 23 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t23 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t23 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { improved_infantry_weapons_2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = improved_infantry_weapons_2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t23 = 0 }
+				log = "FCB | Technology completed improved_infantry_weapons_2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: improved_infantry_weapons_2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_24 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 24 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t24 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t24 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { advanced_infantry_weapons = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = advanced_infantry_weapons
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t24 = 0 }
+				log = "FCB | Technology completed advanced_infantry_weapons"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: advanced_infantry_weapons"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_25 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 25 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t25 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t25 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_engineers2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_engineers2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t25 = 0 }
+				log = "FCB | Technology completed tech_engineers2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_engineers2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_26 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 26 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t26 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t26 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_engineers3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_engineers3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t26 = 0 }
+				log = "FCB | Technology completed tech_engineers3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_engineers3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_27 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 27 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t27 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t27 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { support_weapons2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = support_weapons2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t27 = 0 }
+				log = "FCB | Technology completed support_weapons2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: support_weapons2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_28 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 28 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t28 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t28 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { support_weapons3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = support_weapons3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t28 = 0 }
+				log = "FCB | Technology completed support_weapons3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: support_weapons3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_29 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 29 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t29 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t29 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { support_weapons4 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = support_weapons4
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t29 = 0 }
+				log = "FCB | Technology completed support_weapons4"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: support_weapons4"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_30 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 30 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t30 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t30 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { artillery1 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = artillery1
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t30 = 0 }
+				log = "FCB | Technology completed artillery1"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: artillery1"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_31 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 31 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t31 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t31 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { artillery2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = artillery2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t31 = 0 }
+				log = "FCB | Technology completed artillery2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: artillery2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_32 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 32 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t32 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t32 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { artillery3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = artillery3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t32 = 0 }
+				log = "FCB | Technology completed artillery3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: artillery3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_33 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 33 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t33 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t33 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { artillery4 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = artillery4
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t33 = 0 }
+				log = "FCB | Technology completed artillery4"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: artillery4"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_34 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 34 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t34 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t34 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { antiair1 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = antiair1
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t34 = 0 }
+				log = "FCB | Technology completed antiair1"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: antiair1"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_35 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 35 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t35 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t35 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { antiair2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = antiair2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t35 = 0 }
+				log = "FCB | Technology completed antiair2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: antiair2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_36 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 36 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t36 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t36 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { antiair3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = antiair3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t36 = 0 }
+				log = "FCB | Technology completed antiair3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: antiair3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_37 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 37 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t37 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t37 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { antiair4 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = antiair4
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t37 = 0 }
+				log = "FCB | Technology completed antiair4"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: antiair4"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_38 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 38 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t38 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t38 value = 275 compare = greater_than_or_equals }
+			}
+			set_technology = { mechanical_computing = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = mechanical_computing
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t38 = 0 }
+				log = "FCB | Technology completed mechanical_computing"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: mechanical_computing"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_39 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 39 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t39 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t39 value = 275 compare = greater_than_or_equals }
+			}
+			set_technology = { computing_machine = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = computing_machine
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t39 = 0 }
+				log = "FCB | Technology completed computing_machine"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: computing_machine"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_40 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 40 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t40 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t40 value = 275 compare = greater_than_or_equals }
+			}
+			set_technology = { improved_computing_machine = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = improved_computing_machine
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t40 = 0 }
+				log = "FCB | Technology completed improved_computing_machine"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: improved_computing_machine"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_41 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 41 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t41 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t41 value = 275 compare = greater_than_or_equals }
+			}
+			set_technology = { advanced_computing_machine = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = advanced_computing_machine
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t41 = 0 }
+				log = "FCB | Technology completed advanced_computing_machine"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: advanced_computing_machine"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_42 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 42 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t42 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t42 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { radio = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = radio
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t42 = 0 }
+				log = "FCB | Technology completed radio"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: radio"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_43 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 43 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t43 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t43 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { interwar_artillery = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = interwar_artillery
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t43 = 0 }
+				log = "FCB | Technology completed interwar_artillery"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: interwar_artillery"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_44 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 44 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t44 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t44 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { support_weapons = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = support_weapons
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t44 = 0 }
+				log = "FCB | Technology completed support_weapons"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: support_weapons"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_45 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 45 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t45 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t45 value = 137.5 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_logistics_company = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_logistics_company
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t45 = 0 }
+				log = "FCB | Technology completed tech_logistics_company"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_logistics_company"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_46 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 46 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t46 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t46 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_logistics_company2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_logistics_company2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t46 = 0 }
+				log = "FCB | Technology completed tech_logistics_company2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_logistics_company2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_47 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 47 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t47 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t47 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_logistics_company3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_logistics_company3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t47 = 0 }
+				log = "FCB | Technology completed tech_logistics_company3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_logistics_company3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_48 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 48 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t48 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t48 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_recon2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_recon2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t48 = 0 }
+				log = "FCB | Technology completed tech_recon2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_recon2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_49 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 49 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t49 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t49 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_recon3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_recon3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t49 = 0 }
+				log = "FCB | Technology completed tech_recon3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_recon3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_50 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 50 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t50 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t50 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { wartime_train = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = wartime_train
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t50 = 0 }
+				log = "FCB | Technology completed wartime_train"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: wartime_train"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_51 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 51 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t51 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t51 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { improved_equipment_conversion = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = improved_equipment_conversion
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t51 = 0 }
+				log = "FCB | Technology completed improved_equipment_conversion"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: improved_equipment_conversion"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_52 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 52 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t52 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t52 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { advanced_equipment_conversion = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = advanced_equipment_conversion
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t52 = 0 }
+				log = "FCB | Technology completed advanced_equipment_conversion"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: advanced_equipment_conversion"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_53 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 53 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t53 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t53 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { interwar_antitank = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = interwar_antitank
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t53 = 0 }
+				log = "FCB | Technology completed interwar_antitank"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: interwar_antitank"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_54 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 54 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t54 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t54 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { antitank1 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = antitank1
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t54 = 0 }
+				log = "FCB | Technology completed antitank1"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: antitank1"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_55 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 55 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t55 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t55 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { antitank2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = antitank2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t55 = 0 }
+				log = "FCB | Technology completed antitank2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: antitank2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_56 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 56 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t56 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t56 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { antitank3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = antitank3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t56 = 0 }
+				log = "FCB | Technology completed antitank3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: antitank3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_57 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 57 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t57 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t57 value = 110 compare = greater_than_or_equals }
+			}
+			set_technology = { antitank4 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = antitank4
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t57 = 0 }
+				log = "FCB | Technology completed antitank4"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: antitank4"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_58 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 58 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t58 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t58 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { improved_radio = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = improved_radio
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t58 = 0 }
+				log = "FCB | Technology completed improved_radio"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: improved_radio"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_59 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 59 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t59 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t59 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { advanced_radio = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = advanced_radio
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t59 = 0 }
+				log = "FCB | Technology completed advanced_radio"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: advanced_radio"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_60 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 60 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t60 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t60 value = 137.5 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_signal_company = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_signal_company
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t60 = 0 }
+				log = "FCB | Technology completed tech_signal_company"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_signal_company"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_61 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 61 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t61 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t61 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_signal_company2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_signal_company2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t61 = 0 }
+				log = "FCB | Technology completed tech_signal_company2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_signal_company2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_62 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 62 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t62 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t62 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_signal_company3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_signal_company3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t62 = 0 }
+				log = "FCB | Technology completed tech_signal_company3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_signal_company3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_63 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 63 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t63 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t63 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { excavation1 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = excavation1
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t63 = 0 }
+				log = "FCB | Technology completed excavation1"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: excavation1"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_64 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 64 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t64 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t64 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { excavation2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = excavation2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t64 = 0 }
+				log = "FCB | Technology completed excavation2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: excavation2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_65 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 65 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t65 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t65 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { excavation3 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = excavation3
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t65 = 0 }
+				log = "FCB | Technology completed excavation3"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: excavation3"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_66 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 66 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t66 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t66 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { excavation4 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = excavation4
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t66 = 0 }
+				log = "FCB | Technology completed excavation4"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: excavation4"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_67 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 67 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t67 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t67 value = 220 compare = greater_than_or_equals }
+			}
+			set_technology = { excavation5 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = excavation5
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t67 = 0 }
+				log = "FCB | Technology completed excavation5"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: excavation5"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_68 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 68 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t68 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t68 value = 137.5 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_maintenance_company = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_maintenance_company
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t68 = 0 }
+				log = "FCB | Technology completed tech_maintenance_company"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_maintenance_company"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_69 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 69 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t69 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t69 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_maintenance_company2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_maintenance_company2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t69 = 0 }
+				log = "FCB | Technology completed tech_maintenance_company2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_maintenance_company2"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_70 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 70 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t70 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t70 value = 137.5 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_field_hospital = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_field_hospital
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t70 = 0 }
+				log = "FCB | Technology completed tech_field_hospital"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_field_hospital"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_free > 0 }
+			fcb_can_study_71 = yes
+		}
+		subtract_from_temp_variable = { fcb_free = 1 }
+		add_to_variable = { fcb_labs = 1 }
+		set_temp_variable = { fcb_choice = 71 }
+		fcb_remember_tech = yes
+		add_to_variable = { fcb_t71 = fcb_rate }
+		if = {
+			limit = {
+				check_variable = { var = fcb_t71 value = 165 compare = greater_than_or_equals }
+			}
+			set_technology = { tech_field_hospital2 = 1 popup = no }
+			if = {
+				limit = {
+					has_tech = tech_field_hospital2
+				}
+				add_to_variable = { fcb_rcount = 1 }
+				set_variable = { fcb_t71 = 0 }
+				log = "FCB | Technology completed tech_field_hospital2"
+			}
+			else = {
+				set_country_flag = fcb_off_science
+				set_country_flag = fcb_science_error
+				set_temp_variable = { fcb_free = 0 }
+				log = "FCB | Technology could not be granted. Module stopped: tech_field_hospital2"
+			}
+		}
+	}
+}

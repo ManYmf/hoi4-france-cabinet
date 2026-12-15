@@ -1,0 +1,2398 @@
+defined_text = {
+	name = GetFcbSummary
+	text = {
+		trigger = {
+			has_country_flag = fcb_running
+		}
+		localization_key = fcb_running_summary
+	}
+	text = {
+		trigger = {
+			has_country_flag = fcb_initialized
+		}
+		localization_key = fcb_idle
+	}
+	text = {
+		localization_key = fcb_intro
+	}
+}
+defined_text = {
+	name = GetFcbFocus
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 1 }
+		}
+		localization_key = FRA_form_the_popular_front
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 2 }
+		}
+		localization_key = FRA_reform_the_labour_laws
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 3 }
+		}
+		localization_key = FRA_review_foreign_policy
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 4 }
+		}
+		localization_key = FRA_buy_time
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 5 }
+		}
+		localization_key = FRA_strengthen_government_support
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 6 }
+		}
+		localization_key = FRA_begin_rearmament
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 7 }
+		}
+		localization_key = FRA_nationalize_key_industry
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 8 }
+		}
+		localization_key = FRA_form_the_state_arsenals
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 9 }
+		}
+		localization_key = FRA_reorganize_the_aviation_industry
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 10 }
+		}
+		localization_key = FRA_general_work_council
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 11 }
+		}
+		localization_key = FRA_national_champions
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 12 }
+		}
+		localization_key = FRA_defensive_strategems
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 13 }
+		}
+		localization_key = FRA_go_with_britain
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 14 }
+		}
+		localization_key = FRA_devalue_the_franc
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 15 }
+		}
+		localization_key = FRA_invest_in_the_metropole
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 16 }
+		}
+		localization_key = FRA_defensive_focus
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 17 }
+		}
+		localization_key = FRA_methodical_battle
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 18 }
+		}
+		localization_key = FRA_fortification_focus
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 19 }
+		}
+		localization_key = FRA_alpine_forts
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 20 }
+		}
+		localization_key = FRA_extend_the_maginot_line
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 21 }
+		}
+		localization_key = FRA_army_reform
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 22 }
+		}
+		localization_key = FRA_metropolitan_france
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 23 }
+		}
+		localization_key = FRA_industrial_expansion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 24 }
+		}
+		localization_key = FRA_military_factories
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 25 }
+		}
+		localization_key = FRA_extra_research_slot
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_work = 26 }
+		}
+		localization_key = FRA_dirigisme
+	}
+	text = {
+		localization_key = fcb_none
+	}
+}
+defined_text = {
+	name = GetFcbLab1
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 1 }
+		}
+		localization_key = basic_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 2 }
+		}
+		localization_key = construction1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 3 }
+		}
+		localization_key = electronic_mechanical_engineering
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 4 }
+		}
+		localization_key = improved_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 5 }
+		}
+		localization_key = advanced_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 6 }
+		}
+		localization_key = assembly_line_production
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 7 }
+		}
+		localization_key = streamlined_line
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 8 }
+		}
+		localization_key = concentrated_industry
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 9 }
+		}
+		localization_key = concentrated_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 10 }
+		}
+		localization_key = concentrated_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 11 }
+		}
+		localization_key = concentrated_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 12 }
+		}
+		localization_key = concentrated_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 13 }
+		}
+		localization_key = dispersed_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 14 }
+		}
+		localization_key = dispersed_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 15 }
+		}
+		localization_key = dispersed_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 16 }
+		}
+		localization_key = dispersed_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 17 }
+		}
+		localization_key = construction2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 18 }
+		}
+		localization_key = construction3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 19 }
+		}
+		localization_key = construction4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 20 }
+		}
+		localization_key = construction5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 21 }
+		}
+		localization_key = infantry_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 22 }
+		}
+		localization_key = infantry_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 23 }
+		}
+		localization_key = improved_infantry_weapons_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 24 }
+		}
+		localization_key = infantry_equipment_3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 25 }
+		}
+		localization_key = tech_engineers2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 26 }
+		}
+		localization_key = tech_engineers3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 27 }
+		}
+		localization_key = support_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 28 }
+		}
+		localization_key = support_weapons3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 29 }
+		}
+		localization_key = support_weapons4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 30 }
+		}
+		localization_key = artillery1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 31 }
+		}
+		localization_key = artillery2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 32 }
+		}
+		localization_key = artillery3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 33 }
+		}
+		localization_key = artillery4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 34 }
+		}
+		localization_key = antiair1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 35 }
+		}
+		localization_key = antiair2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 36 }
+		}
+		localization_key = antiair3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 37 }
+		}
+		localization_key = antiair4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 38 }
+		}
+		localization_key = mechanical_computing
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 39 }
+		}
+		localization_key = computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 40 }
+		}
+		localization_key = improved_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 41 }
+		}
+		localization_key = advanced_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 42 }
+		}
+		localization_key = radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 43 }
+		}
+		localization_key = interwar_artillery
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 44 }
+		}
+		localization_key = support_weapons
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 45 }
+		}
+		localization_key = tech_logistics_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 46 }
+		}
+		localization_key = tech_logistics_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 47 }
+		}
+		localization_key = tech_logistics_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 48 }
+		}
+		localization_key = tech_recon2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 49 }
+		}
+		localization_key = tech_recon3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 50 }
+		}
+		localization_key = train_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 51 }
+		}
+		localization_key = improved_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 52 }
+		}
+		localization_key = advanced_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 53 }
+		}
+		localization_key = interwar_antitank
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 54 }
+		}
+		localization_key = antitank1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 55 }
+		}
+		localization_key = antitank2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 56 }
+		}
+		localization_key = antitank3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 57 }
+		}
+		localization_key = antitank4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 58 }
+		}
+		localization_key = improved_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 59 }
+		}
+		localization_key = advanced_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 60 }
+		}
+		localization_key = tech_signal_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 61 }
+		}
+		localization_key = tech_signal_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 62 }
+		}
+		localization_key = tech_signal_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 63 }
+		}
+		localization_key = excavation1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 64 }
+		}
+		localization_key = excavation2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 65 }
+		}
+		localization_key = excavation3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 66 }
+		}
+		localization_key = excavation4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 67 }
+		}
+		localization_key = excavation5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 68 }
+		}
+		localization_key = tech_maintenance_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 69 }
+		}
+		localization_key = tech_maintenance_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 70 }
+		}
+		localization_key = tech_field_hospital
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task1 = 71 }
+		}
+		localization_key = tech_field_hospital2
+	}
+	text = {
+		localization_key = fcb_none
+	}
+}
+defined_text = {
+	name = GetFcbLab2
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 1 }
+		}
+		localization_key = basic_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 2 }
+		}
+		localization_key = construction1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 3 }
+		}
+		localization_key = electronic_mechanical_engineering
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 4 }
+		}
+		localization_key = improved_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 5 }
+		}
+		localization_key = advanced_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 6 }
+		}
+		localization_key = assembly_line_production
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 7 }
+		}
+		localization_key = streamlined_line
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 8 }
+		}
+		localization_key = concentrated_industry
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 9 }
+		}
+		localization_key = concentrated_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 10 }
+		}
+		localization_key = concentrated_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 11 }
+		}
+		localization_key = concentrated_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 12 }
+		}
+		localization_key = concentrated_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 13 }
+		}
+		localization_key = dispersed_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 14 }
+		}
+		localization_key = dispersed_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 15 }
+		}
+		localization_key = dispersed_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 16 }
+		}
+		localization_key = dispersed_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 17 }
+		}
+		localization_key = construction2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 18 }
+		}
+		localization_key = construction3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 19 }
+		}
+		localization_key = construction4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 20 }
+		}
+		localization_key = construction5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 21 }
+		}
+		localization_key = infantry_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 22 }
+		}
+		localization_key = infantry_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 23 }
+		}
+		localization_key = improved_infantry_weapons_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 24 }
+		}
+		localization_key = infantry_equipment_3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 25 }
+		}
+		localization_key = tech_engineers2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 26 }
+		}
+		localization_key = tech_engineers3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 27 }
+		}
+		localization_key = support_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 28 }
+		}
+		localization_key = support_weapons3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 29 }
+		}
+		localization_key = support_weapons4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 30 }
+		}
+		localization_key = artillery1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 31 }
+		}
+		localization_key = artillery2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 32 }
+		}
+		localization_key = artillery3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 33 }
+		}
+		localization_key = artillery4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 34 }
+		}
+		localization_key = antiair1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 35 }
+		}
+		localization_key = antiair2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 36 }
+		}
+		localization_key = antiair3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 37 }
+		}
+		localization_key = antiair4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 38 }
+		}
+		localization_key = mechanical_computing
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 39 }
+		}
+		localization_key = computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 40 }
+		}
+		localization_key = improved_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 41 }
+		}
+		localization_key = advanced_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 42 }
+		}
+		localization_key = radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 43 }
+		}
+		localization_key = interwar_artillery
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 44 }
+		}
+		localization_key = support_weapons
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 45 }
+		}
+		localization_key = tech_logistics_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 46 }
+		}
+		localization_key = tech_logistics_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 47 }
+		}
+		localization_key = tech_logistics_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 48 }
+		}
+		localization_key = tech_recon2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 49 }
+		}
+		localization_key = tech_recon3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 50 }
+		}
+		localization_key = train_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 51 }
+		}
+		localization_key = improved_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 52 }
+		}
+		localization_key = advanced_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 53 }
+		}
+		localization_key = interwar_antitank
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 54 }
+		}
+		localization_key = antitank1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 55 }
+		}
+		localization_key = antitank2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 56 }
+		}
+		localization_key = antitank3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 57 }
+		}
+		localization_key = antitank4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 58 }
+		}
+		localization_key = improved_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 59 }
+		}
+		localization_key = advanced_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 60 }
+		}
+		localization_key = tech_signal_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 61 }
+		}
+		localization_key = tech_signal_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 62 }
+		}
+		localization_key = tech_signal_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 63 }
+		}
+		localization_key = excavation1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 64 }
+		}
+		localization_key = excavation2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 65 }
+		}
+		localization_key = excavation3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 66 }
+		}
+		localization_key = excavation4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 67 }
+		}
+		localization_key = excavation5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 68 }
+		}
+		localization_key = tech_maintenance_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 69 }
+		}
+		localization_key = tech_maintenance_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 70 }
+		}
+		localization_key = tech_field_hospital
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task2 = 71 }
+		}
+		localization_key = tech_field_hospital2
+	}
+	text = {
+		localization_key = fcb_none
+	}
+}
+defined_text = {
+	name = GetFcbLab3
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 1 }
+		}
+		localization_key = basic_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 2 }
+		}
+		localization_key = construction1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 3 }
+		}
+		localization_key = electronic_mechanical_engineering
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 4 }
+		}
+		localization_key = improved_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 5 }
+		}
+		localization_key = advanced_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 6 }
+		}
+		localization_key = assembly_line_production
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 7 }
+		}
+		localization_key = streamlined_line
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 8 }
+		}
+		localization_key = concentrated_industry
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 9 }
+		}
+		localization_key = concentrated_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 10 }
+		}
+		localization_key = concentrated_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 11 }
+		}
+		localization_key = concentrated_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 12 }
+		}
+		localization_key = concentrated_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 13 }
+		}
+		localization_key = dispersed_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 14 }
+		}
+		localization_key = dispersed_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 15 }
+		}
+		localization_key = dispersed_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 16 }
+		}
+		localization_key = dispersed_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 17 }
+		}
+		localization_key = construction2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 18 }
+		}
+		localization_key = construction3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 19 }
+		}
+		localization_key = construction4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 20 }
+		}
+		localization_key = construction5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 21 }
+		}
+		localization_key = infantry_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 22 }
+		}
+		localization_key = infantry_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 23 }
+		}
+		localization_key = improved_infantry_weapons_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 24 }
+		}
+		localization_key = infantry_equipment_3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 25 }
+		}
+		localization_key = tech_engineers2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 26 }
+		}
+		localization_key = tech_engineers3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 27 }
+		}
+		localization_key = support_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 28 }
+		}
+		localization_key = support_weapons3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 29 }
+		}
+		localization_key = support_weapons4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 30 }
+		}
+		localization_key = artillery1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 31 }
+		}
+		localization_key = artillery2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 32 }
+		}
+		localization_key = artillery3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 33 }
+		}
+		localization_key = artillery4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 34 }
+		}
+		localization_key = antiair1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 35 }
+		}
+		localization_key = antiair2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 36 }
+		}
+		localization_key = antiair3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 37 }
+		}
+		localization_key = antiair4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 38 }
+		}
+		localization_key = mechanical_computing
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 39 }
+		}
+		localization_key = computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 40 }
+		}
+		localization_key = improved_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 41 }
+		}
+		localization_key = advanced_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 42 }
+		}
+		localization_key = radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 43 }
+		}
+		localization_key = interwar_artillery
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 44 }
+		}
+		localization_key = support_weapons
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 45 }
+		}
+		localization_key = tech_logistics_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 46 }
+		}
+		localization_key = tech_logistics_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 47 }
+		}
+		localization_key = tech_logistics_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 48 }
+		}
+		localization_key = tech_recon2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 49 }
+		}
+		localization_key = tech_recon3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 50 }
+		}
+		localization_key = train_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 51 }
+		}
+		localization_key = improved_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 52 }
+		}
+		localization_key = advanced_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 53 }
+		}
+		localization_key = interwar_antitank
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 54 }
+		}
+		localization_key = antitank1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 55 }
+		}
+		localization_key = antitank2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 56 }
+		}
+		localization_key = antitank3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 57 }
+		}
+		localization_key = antitank4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 58 }
+		}
+		localization_key = improved_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 59 }
+		}
+		localization_key = advanced_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 60 }
+		}
+		localization_key = tech_signal_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 61 }
+		}
+		localization_key = tech_signal_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 62 }
+		}
+		localization_key = tech_signal_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 63 }
+		}
+		localization_key = excavation1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 64 }
+		}
+		localization_key = excavation2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 65 }
+		}
+		localization_key = excavation3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 66 }
+		}
+		localization_key = excavation4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 67 }
+		}
+		localization_key = excavation5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 68 }
+		}
+		localization_key = tech_maintenance_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 69 }
+		}
+		localization_key = tech_maintenance_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 70 }
+		}
+		localization_key = tech_field_hospital
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task3 = 71 }
+		}
+		localization_key = tech_field_hospital2
+	}
+	text = {
+		localization_key = fcb_none
+	}
+}
+defined_text = {
+	name = GetFcbLab4
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 1 }
+		}
+		localization_key = basic_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 2 }
+		}
+		localization_key = construction1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 3 }
+		}
+		localization_key = electronic_mechanical_engineering
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 4 }
+		}
+		localization_key = improved_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 5 }
+		}
+		localization_key = advanced_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 6 }
+		}
+		localization_key = assembly_line_production
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 7 }
+		}
+		localization_key = streamlined_line
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 8 }
+		}
+		localization_key = concentrated_industry
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 9 }
+		}
+		localization_key = concentrated_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 10 }
+		}
+		localization_key = concentrated_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 11 }
+		}
+		localization_key = concentrated_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 12 }
+		}
+		localization_key = concentrated_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 13 }
+		}
+		localization_key = dispersed_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 14 }
+		}
+		localization_key = dispersed_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 15 }
+		}
+		localization_key = dispersed_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 16 }
+		}
+		localization_key = dispersed_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 17 }
+		}
+		localization_key = construction2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 18 }
+		}
+		localization_key = construction3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 19 }
+		}
+		localization_key = construction4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 20 }
+		}
+		localization_key = construction5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 21 }
+		}
+		localization_key = infantry_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 22 }
+		}
+		localization_key = infantry_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 23 }
+		}
+		localization_key = improved_infantry_weapons_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 24 }
+		}
+		localization_key = infantry_equipment_3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 25 }
+		}
+		localization_key = tech_engineers2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 26 }
+		}
+		localization_key = tech_engineers3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 27 }
+		}
+		localization_key = support_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 28 }
+		}
+		localization_key = support_weapons3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 29 }
+		}
+		localization_key = support_weapons4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 30 }
+		}
+		localization_key = artillery1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 31 }
+		}
+		localization_key = artillery2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 32 }
+		}
+		localization_key = artillery3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 33 }
+		}
+		localization_key = artillery4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 34 }
+		}
+		localization_key = antiair1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 35 }
+		}
+		localization_key = antiair2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 36 }
+		}
+		localization_key = antiair3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 37 }
+		}
+		localization_key = antiair4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 38 }
+		}
+		localization_key = mechanical_computing
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 39 }
+		}
+		localization_key = computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 40 }
+		}
+		localization_key = improved_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 41 }
+		}
+		localization_key = advanced_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 42 }
+		}
+		localization_key = radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 43 }
+		}
+		localization_key = interwar_artillery
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 44 }
+		}
+		localization_key = support_weapons
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 45 }
+		}
+		localization_key = tech_logistics_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 46 }
+		}
+		localization_key = tech_logistics_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 47 }
+		}
+		localization_key = tech_logistics_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 48 }
+		}
+		localization_key = tech_recon2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 49 }
+		}
+		localization_key = tech_recon3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 50 }
+		}
+		localization_key = train_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 51 }
+		}
+		localization_key = improved_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 52 }
+		}
+		localization_key = advanced_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 53 }
+		}
+		localization_key = interwar_antitank
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 54 }
+		}
+		localization_key = antitank1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 55 }
+		}
+		localization_key = antitank2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 56 }
+		}
+		localization_key = antitank3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 57 }
+		}
+		localization_key = antitank4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 58 }
+		}
+		localization_key = improved_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 59 }
+		}
+		localization_key = advanced_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 60 }
+		}
+		localization_key = tech_signal_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 61 }
+		}
+		localization_key = tech_signal_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 62 }
+		}
+		localization_key = tech_signal_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 63 }
+		}
+		localization_key = excavation1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 64 }
+		}
+		localization_key = excavation2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 65 }
+		}
+		localization_key = excavation3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 66 }
+		}
+		localization_key = excavation4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 67 }
+		}
+		localization_key = excavation5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 68 }
+		}
+		localization_key = tech_maintenance_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 69 }
+		}
+		localization_key = tech_maintenance_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 70 }
+		}
+		localization_key = tech_field_hospital
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task4 = 71 }
+		}
+		localization_key = tech_field_hospital2
+	}
+	text = {
+		localization_key = fcb_none
+	}
+}
+defined_text = {
+	name = GetFcbLab5
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 1 }
+		}
+		localization_key = basic_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 2 }
+		}
+		localization_key = construction1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 3 }
+		}
+		localization_key = electronic_mechanical_engineering
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 4 }
+		}
+		localization_key = improved_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 5 }
+		}
+		localization_key = advanced_machine_tools
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 6 }
+		}
+		localization_key = assembly_line_production
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 7 }
+		}
+		localization_key = streamlined_line
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 8 }
+		}
+		localization_key = concentrated_industry
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 9 }
+		}
+		localization_key = concentrated_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 10 }
+		}
+		localization_key = concentrated_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 11 }
+		}
+		localization_key = concentrated_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 12 }
+		}
+		localization_key = concentrated_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 13 }
+		}
+		localization_key = dispersed_industry2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 14 }
+		}
+		localization_key = dispersed_industry3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 15 }
+		}
+		localization_key = dispersed_industry4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 16 }
+		}
+		localization_key = dispersed_industry5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 17 }
+		}
+		localization_key = construction2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 18 }
+		}
+		localization_key = construction3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 19 }
+		}
+		localization_key = construction4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 20 }
+		}
+		localization_key = construction5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 21 }
+		}
+		localization_key = infantry_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 22 }
+		}
+		localization_key = infantry_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 23 }
+		}
+		localization_key = improved_infantry_weapons_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 24 }
+		}
+		localization_key = infantry_equipment_3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 25 }
+		}
+		localization_key = tech_engineers2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 26 }
+		}
+		localization_key = tech_engineers3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 27 }
+		}
+		localization_key = support_weapons2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 28 }
+		}
+		localization_key = support_weapons3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 29 }
+		}
+		localization_key = support_weapons4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 30 }
+		}
+		localization_key = artillery1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 31 }
+		}
+		localization_key = artillery2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 32 }
+		}
+		localization_key = artillery3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 33 }
+		}
+		localization_key = artillery4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 34 }
+		}
+		localization_key = antiair1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 35 }
+		}
+		localization_key = antiair2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 36 }
+		}
+		localization_key = antiair3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 37 }
+		}
+		localization_key = antiair4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 38 }
+		}
+		localization_key = mechanical_computing
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 39 }
+		}
+		localization_key = computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 40 }
+		}
+		localization_key = improved_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 41 }
+		}
+		localization_key = advanced_computing_machine
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 42 }
+		}
+		localization_key = radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 43 }
+		}
+		localization_key = interwar_artillery
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 44 }
+		}
+		localization_key = support_weapons
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 45 }
+		}
+		localization_key = tech_logistics_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 46 }
+		}
+		localization_key = tech_logistics_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 47 }
+		}
+		localization_key = tech_logistics_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 48 }
+		}
+		localization_key = tech_recon2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 49 }
+		}
+		localization_key = tech_recon3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 50 }
+		}
+		localization_key = train_equipment_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 51 }
+		}
+		localization_key = improved_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 52 }
+		}
+		localization_key = advanced_equipment_conversion
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 53 }
+		}
+		localization_key = interwar_antitank
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 54 }
+		}
+		localization_key = antitank1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 55 }
+		}
+		localization_key = antitank2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 56 }
+		}
+		localization_key = antitank3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 57 }
+		}
+		localization_key = antitank4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 58 }
+		}
+		localization_key = improved_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 59 }
+		}
+		localization_key = advanced_radio
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 60 }
+		}
+		localization_key = tech_signal_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 61 }
+		}
+		localization_key = tech_signal_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 62 }
+		}
+		localization_key = tech_signal_company3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 63 }
+		}
+		localization_key = excavation1
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 64 }
+		}
+		localization_key = excavation2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 65 }
+		}
+		localization_key = excavation3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 66 }
+		}
+		localization_key = excavation4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 67 }
+		}
+		localization_key = excavation5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 68 }
+		}
+		localization_key = tech_maintenance_company
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 69 }
+		}
+		localization_key = tech_maintenance_company2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 70 }
+		}
+		localization_key = tech_field_hospital
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_task5 = 71 }
+		}
+		localization_key = tech_field_hospital2
+	}
+	text = {
+		localization_key = fcb_none
+	}
+}
+defined_text = {
+	name = GetFcbStatus
+	text = {
+		trigger = {
+			OR = {
+				has_country_flag = fcb_policy_error
+				has_country_flag = fcb_focus_error
+				has_country_flag = fcb_science_error
+			}
+		}
+		localization_key = fcb_state_0
+	}
+	text = {
+		trigger = {
+			has_country_flag = fcb_off_focus
+		}
+		localization_key = fcb_state_1
+	}
+	text = {
+		trigger = {
+			fcb_route_ok = no
+		}
+		localization_key = fcb_state_2
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_current_status = 4 }
+		}
+		localization_key = fcb_state_3
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_current_status = 2 }
+		}
+		localization_key = fcb_state_4
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_current_status = 3 }
+		}
+		localization_key = fcb_state_5
+	}
+	text = {
+		trigger = {
+			check_variable = { fcb_current_status = 5 }
+		}
+		localization_key = fcb_state_6
+	}
+	text = {
+		trigger = {
+			has_country_flag = fcb_fast
+		}
+		localization_key = fcb_state_7
+	}
+	text = {
+		localization_key = fcb_normal
+	}
+}

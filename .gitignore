@@ -1,0 +1,28 @@
+# Local Python environments and editor metadata
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.ruff_cache/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts and private game/launcher data
+dist/
+*.zip
+*.tmp
+*.log
+*.sqlite*
+*.db
+*.bak
+*.hoi4
+logs/
+evidence/
+save games/
+dlc_load.json
+settings.txt
+pdx_settings.txt

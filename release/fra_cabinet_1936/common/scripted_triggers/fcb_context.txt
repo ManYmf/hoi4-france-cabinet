@@ -1,0 +1,112 @@
+fcb_eligible = {
+	tag = FRA
+	original_tag = FRA
+	is_ai = no
+	has_government = democratic
+	has_focus_tree = french_focus
+	has_capitulated = no
+	has_civil_war = no
+	is_subject = no
+	is_government_in_exile = no
+}
+fcb_route_ok = {
+	NOT = { has_completed_focus = FRA_revive_the_national_bloc }
+	NOT = { has_completed_focus = FRA_invite_communist_ministers }
+	NOT = { has_completed_focus = FRA_utilize_the_leagues }
+	NOT = { has_completed_focus = FRA_confirm_eastern_commitments }
+	NOT = { has_completed_focus = FRA_aggressive_focus }
+	NOT = { has_completed_focus = FRA_firepower_kills }
+	NOT = { has_completed_focus = FRA_france_leads }
+}
+fcb_queued_in_state = {
+	OR = {
+		AND = {
+			free_building_slots = { building = arms_factory size > 0 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 0 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 1 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 1 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 2 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 2 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 3 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 3 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 4 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 4 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 5 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 5 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 6 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 6 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 7 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 7 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 8 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 8 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 9 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 9 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 10 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 10 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 11 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 11 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 12 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 12 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 13 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 13 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 14 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 14 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 15 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 15 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 16 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 16 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 17 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 17 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 18 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 18 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 19 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 19 include_constructions = yes } }
+		}
+	}
+}
+fcb_build_here = {
+	is_owned_by = ROOT
+	is_fully_controlled_by = ROOT
+	is_core_of = ROOT
+	free_building_slots = { building = arms_factory size > 0 include_constructions = yes }
+	can_construct_building = arms_factory
+	fcb_queued_in_state = no
+}

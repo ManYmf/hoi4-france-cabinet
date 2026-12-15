@@ -1,0 +1,21 @@
+on_actions = {
+	on_daily_FRA = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = fcb_running
+				}
+				if = {
+					limit = {
+						fcb_eligible = yes
+					}
+					fcb_run_day = yes
+				}
+				else = {
+					clr_country_flag = fcb_running
+					log = "FCB | Automatic stop. Country no longer eligible."
+				}
+			}
+		}
+	}
+}
