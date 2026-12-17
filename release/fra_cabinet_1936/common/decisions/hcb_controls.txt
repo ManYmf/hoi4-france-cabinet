@@ -1,0 +1,1100 @@
+hcb_cabinet = {
+	hcb_start = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 115
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			NOT = { has_country_flag = fcb_initialized }
+		}
+		available = {
+			hcb_eligible = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				hcb_start = yes
+			}
+			custom_effect_tooltip = hcb_start_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_domestic = {
+		icon = generic_industry
+		cost = 0
+		priority = 114
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			NOT = { has_country_flag = fcb_initialized }
+		}
+		available = {
+			hcb_eligible = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				hcb_start = yes
+				set_country_flag = fcb_off_foreign
+			}
+			custom_effect_tooltip = hcb_domestic_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_light = {
+		icon = generic_construction
+		cost = 0
+		priority = 113
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			NOT = { has_country_flag = fcb_initialized }
+		}
+		available = {
+			hcb_eligible = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				hcb_light = yes
+			}
+			custom_effect_tooltip = hcb_light_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_pause = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 111
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				hcb_pause = yes
+				clr_country_flag = fcb_expanded
+			}
+			custom_effect_tooltip = hcb_pause_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_resume = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 111
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_initialized
+			NOT = { has_country_flag = fcb_running }
+		}
+		available = {
+			hcb_eligible = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						num_of_military_factories > fcb_demand
+					}
+					set_variable = { fcb_demand = num_of_military_factories }
+				}
+				set_country_flag = fcb_running
+			}
+			custom_effect_tooltip = hcb_resume_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_expand = {
+		icon = generic_construction
+		cost = 0
+		priority = 110
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			NOT = { has_country_flag = fcb_expanded }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_expanded
+			}
+			custom_effect_tooltip = hcb_expand_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_fold = {
+		icon = generic_construction
+		cost = 0
+		priority = 110
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_expanded
+			}
+			custom_effect_tooltip = hcb_fold_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_focus = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 108
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_focus }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_focus
+				hcb_release_focus = yes
+			}
+			custom_effect_tooltip = hcb_disable_focus_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_focus = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 108
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_focus
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_focus
+				clr_country_flag = fcb_focus_error
+			}
+			custom_effect_tooltip = hcb_enable_focus_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_science = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 107
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_science }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_science
+				set_variable = { fcb_labs = 0 }
+				set_variable = { fcb_task1 = 0 }
+				set_variable = { fcb_task2 = 0 }
+				set_variable = { fcb_task3 = 0 }
+				set_variable = { fcb_task4 = 0 }
+				set_variable = { fcb_task5 = 0 }
+				set_variable = { fcb_task6 = 0 }
+				set_variable = { fcb_task7 = 0 }
+				set_variable = { fcb_task8 = 0 }
+			}
+			custom_effect_tooltip = hcb_disable_science_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_science = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 107
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_science
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_science
+				clr_country_flag = fcb_science_error
+			}
+			custom_effect_tooltip = hcb_enable_science_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_build = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 106
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_build }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_build
+			}
+			custom_effect_tooltip = hcb_disable_build_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_build = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 106
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_build
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_build
+			}
+			custom_effect_tooltip = hcb_enable_build_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_lines = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 105
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_lines }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_lines
+			}
+			custom_effect_tooltip = hcb_disable_lines_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_lines = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 105
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_lines
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						num_of_military_factories > fcb_demand
+					}
+					set_variable = { fcb_demand = num_of_military_factories }
+				}
+				clr_country_flag = fcb_off_lines
+			}
+			custom_effect_tooltip = hcb_enable_lines_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_docks = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 104
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_docks }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_docks
+				clr_country_flag = fcb_dock_pending
+				clr_country_flag = fcb_dock_review
+				clr_country_flag = fcb_dock_retry
+			}
+			custom_effect_tooltip = hcb_disable_docks_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_docks = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 104
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_docks
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_docks
+				clr_country_flag = fcb_dock_error
+				clr_country_flag = fcb_dock_review
+				clr_country_flag = fcb_dock_retry
+			}
+			custom_effect_tooltip = hcb_enable_docks_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_politics = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 103
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_politics }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_politics
+			}
+			custom_effect_tooltip = hcb_disable_politics_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_politics = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 103
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_politics
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_politics
+				clr_country_flag = fcb_policy_error
+			}
+			custom_effect_tooltip = hcb_enable_politics_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_foreign = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 102
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_foreign }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_foreign
+			}
+			custom_effect_tooltip = hcb_disable_foreign_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_foreign = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 102
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_foreign
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_foreign
+			}
+			custom_effect_tooltip = hcb_enable_foreign_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_contacts = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 101
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_contacts }
+			OR = { tag = CHI tag = PRC }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_contacts
+				hcb_end_contacts = yes
+			}
+			custom_effect_tooltip = hcb_disable_contacts_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_contacts = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 101
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_off_contacts
+			OR = { tag = CHI tag = PRC }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_contacts
+			}
+			custom_effect_tooltip = hcb_enable_contacts_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_reserve = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 100
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_reserve }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_reserve
+			}
+			custom_effect_tooltip = hcb_reserve_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_spend = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 100
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_country_flag = fcb_reserve
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_reserve
+			}
+			custom_effect_tooltip = hcb_spend_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_agency = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 94
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			NOT = { has_country_flag = fcb_agency_on }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				fcb_agency_enable = yes
+			}
+			custom_effect_tooltip = hcb_enable_agency_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_agency = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 94
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_agency_on
+				fcb_agency_release = yes
+			}
+			custom_effect_tooltip = hcb_disable_agency_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_set_agency_deep = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 93
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+			NOT = { has_country_flag = fcb_agency_deep }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_agency_deep
+			}
+			custom_effect_tooltip = hcb_set_agency_deep_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_unset_agency_deep = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 93
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+			has_country_flag = fcb_agency_deep
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_agency_deep
+				if = {
+					limit = {
+						fcb_agency_needed = no
+					}
+					fcb_agency_reset = yes
+				}
+			}
+			custom_effect_tooltip = hcb_unset_agency_deep_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_disable_recruit = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 92
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+			NOT = { has_country_flag = fcb_off_recruit }
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = fcb_off_recruit
+			}
+			custom_effect_tooltip = hcb_disable_recruit_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_enable_recruit = {
+		icon = generic_intelligence_operation
+		cost = 0
+		priority = 92
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			has_dlc = "La Resistance"
+			has_country_flag = fcb_agency_on
+			has_country_flag = fcb_off_recruit
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = fcb_off_recruit
+				clr_country_flag = fcb_recruit_error
+			}
+			custom_effect_tooltip = hcb_enable_recruit_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_roadmap = {
+		icon = generic_civil_support
+		cost = 0
+		priority = 109
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+		}
+		available = {
+			always = no
+		}
+		complete_effect = {
+			hidden_effect = {
+				hidden_effect = { }
+			}
+			custom_effect_tooltip = hcb_roadmap_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+	hcb_research_details = {
+		icon = generic_industry
+		cost = 0
+		priority = 90
+		fire_only_once = no
+		allowed = {
+			OR = {
+				original_tag = USA
+				original_tag = SOV
+				original_tag = CHI
+				original_tag = PRC
+				original_tag = JAP
+				original_tag = ENG
+			}
+		}
+		visible = {
+			hcb_player = yes
+			has_country_flag = fcb_running
+			has_country_flag = fcb_expanded
+			NOT = { has_country_flag = fcb_off_science }
+		}
+		available = {
+			always = no
+		}
+		complete_effect = {
+			hidden_effect = {
+				hidden_effect = { }
+			}
+			custom_effect_tooltip = hcb_research_details_desc
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

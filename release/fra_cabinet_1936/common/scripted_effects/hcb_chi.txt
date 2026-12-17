@@ -1,0 +1,6860 @@
+hcb_chi_select = {
+	if = {
+		limit = {
+			hcb_chi_9_path = yes
+			hcb_chi_9_skip = yes
+		}
+		unlock_national_focus = CHI_united_front
+		if = {
+			limit = {
+				has_completed_focus = CHI_united_front
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_united_front"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_10_path = yes
+			has_war_with = JAP
+			hcb_chi_10_skip = yes
+		}
+		unlock_national_focus = CHI_pick_a_fight_with_japan
+		if = {
+			limit = {
+				has_completed_focus = CHI_pick_a_fight_with_japan
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_pick_a_fight_with_japan"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_11_path = yes
+			has_war_with = JAP
+			hcb_chi_11_skip = yes
+		}
+		unlock_national_focus = CHI_war_of_resistance
+		if = {
+			limit = {
+				has_completed_focus = CHI_war_of_resistance
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_war_of_resistance"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_14_path = yes
+			date < 1938.6.1
+			hcb_chi_14_skip = yes
+		}
+		unlock_national_focus = CHI_mission_to_germany
+		if = {
+			limit = {
+				has_completed_focus = CHI_mission_to_germany
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_mission_to_germany"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_15_path = yes
+			hcb_chi_15_skip = yes
+		}
+		unlock_national_focus = CHI_mission_to_the_soviet_union
+		if = {
+			limit = {
+				has_completed_focus = CHI_mission_to_the_soviet_union
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_mission_to_the_soviet_union"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_16_path = yes
+			hcb_chi_16_skip = yes
+		}
+		unlock_national_focus = CHI_invite_soviet_advisers
+		if = {
+			limit = {
+				has_completed_focus = CHI_invite_soviet_advisers
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_invite_soviet_advisers"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_17_path = yes
+			hcb_chi_17_skip = yes
+		}
+		unlock_national_focus = CHI_the_soviet_volunteer_group
+		if = {
+			limit = {
+				has_completed_focus = CHI_the_soviet_volunteer_group
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_the_soviet_volunteer_group"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_42_path = yes
+			NOT = { date < 1941.1.1 }
+			hcb_chi_42_skip = yes
+		}
+		unlock_national_focus = CHI_invite_the_flying_tigers
+		if = {
+			limit = {
+				has_completed_focus = CHI_invite_the_flying_tigers
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_invite_the_flying_tigers"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_52_path = yes
+			hcb_chi_52_skip = yes
+		}
+		unlock_national_focus = CHI_rapprochement_with_soviet_union
+		if = {
+			limit = {
+				has_completed_focus = CHI_rapprochement_with_soviet_union
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_rapprochement_with_soviet_union"
+		}
+	}
+	if = {
+		limit = {
+			hcb_chi_60_path = yes
+			hcb_chi_60_skip = yes
+		}
+		unlock_national_focus = CHI_renegotiate_the_unequal_treaties
+		if = {
+			limit = {
+				has_completed_focus = CHI_renegotiate_the_unequal_treaties
+			}
+			add_to_variable = { fcb_skips = 1 }
+			log = "HCB | [ROOT.GetTag] | Bypassed CHI_renegotiate_the_unequal_treaties"
+		}
+	}
+	if = {
+		limit = {
+			has_war = yes
+		}
+		if = {
+			limit = {
+				hcb_chi_4_ready = yes
+			}
+			set_variable = { fcb_work = 4 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_military_affairs_commission"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_5_ready = yes
+			}
+			set_variable = { fcb_work = 5 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_army_reform"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_6_ready = yes
+			}
+			set_variable = { fcb_work = 6 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_three_principles_of_the_people"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_7_ready = yes
+			}
+			set_variable = { fcb_work = 7 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_nationalism"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_8_ready = yes
+			}
+			set_variable = { fcb_work = 8 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_foreign_threats"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_9_ready = yes
+			}
+			set_variable = { fcb_work = 9 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_united_front"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_10_ready = yes
+				has_war_with = JAP
+			}
+			set_variable = { fcb_work = 10 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_pick_a_fight_with_japan"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_11_ready = yes
+				has_war_with = JAP
+			}
+			set_variable = { fcb_work = 11 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_war_of_resistance"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_12_ready = yes
+			}
+			set_variable = { fcb_work = 12 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_industrial_evacuations"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_22_ready = yes
+			}
+			set_variable = { fcb_work = 22 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_financial_policy"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_23_ready = yes
+			}
+			set_variable = { fcb_work = 23 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_price_controls"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_13_ready = yes
+			}
+			set_variable = { fcb_work = 13 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_invite_foreign_investors"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_18_ready = yes
+			}
+			set_variable = { fcb_work = 18 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_british_cooperation"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_19_ready = yes
+			}
+			set_variable = { fcb_work = 19 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_burma_road"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_20_ready = yes
+			}
+			set_variable = { fcb_work = 20 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_mission_to_the_us"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_21_ready = yes
+			}
+			set_variable = { fcb_work = 21 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_hire_chennault"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_42_ready = yes
+				NOT = { date < 1941.1.1 }
+			}
+			set_variable = { fcb_work = 42 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_invite_the_flying_tigers"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_43_ready = yes
+				NOT = { date < 1941.12.1 }
+			}
+			set_variable = { fcb_work = 43 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_the_hump"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_work = 0 }
+		}
+		if = {
+			limit = {
+				hcb_chi_1_ready = yes
+			}
+			set_variable = { fcb_work = 1 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_unified_industrial_planning"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_2_ready = yes
+			}
+			set_variable = { fcb_work = 2 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_expand_the_academica_sinica"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_3_ready = yes
+			}
+			set_variable = { fcb_work = 3 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_rural_reconstruction_movement"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_4_ready = yes
+			}
+			set_variable = { fcb_work = 4 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_military_affairs_commission"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_5_ready = yes
+			}
+			set_variable = { fcb_work = 5 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_army_reform"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_6_ready = yes
+			}
+			set_variable = { fcb_work = 6 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_three_principles_of_the_people"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_7_ready = yes
+			}
+			set_variable = { fcb_work = 7 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_nationalism"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_8_ready = yes
+			}
+			set_variable = { fcb_work = 8 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_foreign_threats"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_9_ready = yes
+			}
+			set_variable = { fcb_work = 9 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_united_front"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_10_ready = yes
+				has_war_with = JAP
+			}
+			set_variable = { fcb_work = 10 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_pick_a_fight_with_japan"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_11_ready = yes
+				has_war_with = JAP
+			}
+			set_variable = { fcb_work = 11 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_war_of_resistance"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_12_ready = yes
+			}
+			set_variable = { fcb_work = 12 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_industrial_evacuations"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_13_ready = yes
+			}
+			set_variable = { fcb_work = 13 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_invite_foreign_investors"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_14_ready = yes
+				date < 1938.6.1
+			}
+			set_variable = { fcb_work = 14 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_mission_to_germany"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_15_ready = yes
+			}
+			set_variable = { fcb_work = 15 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_mission_to_the_soviet_union"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_16_ready = yes
+			}
+			set_variable = { fcb_work = 16 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_invite_soviet_advisers"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_17_ready = yes
+			}
+			set_variable = { fcb_work = 17 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_the_soviet_volunteer_group"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_18_ready = yes
+			}
+			set_variable = { fcb_work = 18 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_british_cooperation"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_19_ready = yes
+			}
+			set_variable = { fcb_work = 19 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_burma_road"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_20_ready = yes
+			}
+			set_variable = { fcb_work = 20 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_mission_to_the_us"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_21_ready = yes
+			}
+			set_variable = { fcb_work = 21 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_hire_chennault"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_22_ready = yes
+			}
+			set_variable = { fcb_work = 22 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_financial_policy"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_23_ready = yes
+			}
+			set_variable = { fcb_work = 23 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_price_controls"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_24_ready = yes
+			}
+			set_variable = { fcb_work = 24 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_reform_the_national_bank"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_25_ready = yes
+				NOT = { date < 1939.1.1 }
+			}
+			set_variable = { fcb_work = 25 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_democracy"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_26_ready = yes
+			}
+			set_variable = { fcb_work = 26 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_constitutional_reform"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_27_ready = yes
+			}
+			set_variable = { fcb_work = 27 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_republicanism"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_28_ready = yes
+			}
+			set_variable = { fcb_work = 28 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_executive_yuan"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_29_ready = yes
+			}
+			set_variable = { fcb_work = 29 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_welfare"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_30_ready = yes
+			}
+			set_variable = { fcb_work = 30 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_land_tax_reform"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_31_ready = yes
+			}
+			set_variable = { fcb_work = 31 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_refugee_relief_agency"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_32_ready = yes
+			}
+			set_variable = { fcb_work = 32 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_new_life_movement"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_33_ready = yes
+			}
+			set_variable = { fcb_work = 33 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_mining_commission"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_34_ready = yes
+			}
+			set_variable = { fcb_work = 34 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_develop_the_hanyan_arsenal"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_35_ready = yes
+			}
+			set_variable = { fcb_work = 35 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_taiyuan_arsenal"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_36_ready = yes
+			}
+			set_variable = { fcb_work = 36 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_chemical_research_institute"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_37_ready = yes
+			}
+			set_variable = { fcb_work = 37 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_60_divisions_plan"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_38_ready = yes
+			}
+			set_variable = { fcb_work = 38 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_bureau_of_investigation_and_statistics"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_39_ready = yes
+			}
+			set_variable = { fcb_work = 39 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_whampoa_military_academy"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_40_ready = yes
+			}
+			set_variable = { fcb_work = 40 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_fighter_purchases"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_41_ready = yes
+			}
+			set_variable = { fcb_work = 41 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_camco"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_42_ready = yes
+				NOT = { date < 1941.1.1 }
+			}
+			set_variable = { fcb_work = 42 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_invite_the_flying_tigers"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_43_ready = yes
+				NOT = { date < 1941.12.1 }
+			}
+			set_variable = { fcb_work = 43 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_the_hump"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_44_ready = yes
+				NOT = { date < 1942.11.1 }
+			}
+			set_variable = { fcb_work = 44 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_ledo_road"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_45_ready = yes
+			}
+			set_variable = { fcb_work = 45 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_construction_battalions"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_46_ready = yes
+			}
+			set_variable = { fcb_work = 46 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_modern_logistics"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_47_ready = yes
+			}
+			set_variable = { fcb_work = 47 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_chinese_expeditionary_force"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_48_ready = yes
+			}
+			set_variable = { fcb_work = 48 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_sino_american_cooperative_organization"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_49_ready = yes
+			}
+			set_variable = { fcb_work = 49 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_local_fighter_production"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_50_ready = yes
+			}
+			set_variable = { fcb_work = 50 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_local_bomber_production"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_51_ready = yes
+			}
+			set_variable = { fcb_work = 51 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_the_chu_x_po"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_52_ready = yes
+			}
+			set_variable = { fcb_work = 52 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_rapprochement_with_soviet_union"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_53_ready = yes
+			}
+			set_variable = { fcb_work = 53 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_purchase_tanks"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_54_ready = yes
+			}
+			set_variable = { fcb_work = 54 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_experimental_mechanised_unit"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_55_ready = yes
+			}
+			set_variable = { fcb_work = 55 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_combined_arms_warfare"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_56_ready = yes
+			}
+			set_variable = { fcb_work = 56 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_hire_soviet_designer"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_57_ready = yes
+			}
+			set_variable = { fcb_work = 57 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_joint_tank_development"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_58_ready = yes
+			}
+			set_variable = { fcb_work = 58 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_elite_mountaineers"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_59_ready = yes
+			}
+			set_variable = { fcb_work = 59 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_heavy_weapons"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_60_ready = yes
+			}
+			set_variable = { fcb_work = 60 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_renegotiate_the_unequal_treaties"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_61_ready = yes
+			}
+			set_variable = { fcb_work = 61 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_unemployment_assistance"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_62_ready = yes
+			}
+			set_variable = { fcb_work = 62 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_free_hospitals"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_63_ready = yes
+			}
+			set_variable = { fcb_work = 63 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_rural_schooling"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_64_ready = yes
+				has_war_with = JAP
+			}
+			set_variable = { fcb_work = 64 }
+			set_variable = { fcb_span = 35 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_scorched_earth_tactics"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_65_ready = yes
+				has_war_with = JAP has_manpower < 250000
+			}
+			set_variable = { fcb_work = 65 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_forced_conscription"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_66_ready = yes
+			}
+			set_variable = { fcb_work = 66 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_dare_to_die_corps"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_67_ready = yes
+				has_war_with = JAP
+			}
+			set_variable = { fcb_work = 67 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_war_of_national_liberation"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_68_ready = yes
+			}
+			set_variable = { fcb_work = 68 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_fortify_shanghai"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_69_ready = yes
+			}
+			set_variable = { fcb_work = 69 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_the_chinese_hindenburg_line"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_70_ready = yes
+			}
+			set_variable = { fcb_work = 70 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_grain_tax"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_71_ready = yes
+			}
+			set_variable = { fcb_work = 71 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_investment_into_shipbuilding"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_72_ready = yes
+			}
+			set_variable = { fcb_work = 72 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_order_destroyers"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_73_ready = yes
+			}
+			set_variable = { fcb_work = 73 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_train_marines"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_74_ready = yes
+			}
+			set_variable = { fcb_work = 74 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_light_cruiser_project"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_75_ready = yes
+			}
+			set_variable = { fcb_work = 75 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_heavy_cruiser_project"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_76_ready = yes
+			}
+			set_variable = { fcb_work = 76 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_naval_aviation"
+		}
+		else_if = {
+			limit = {
+				hcb_chi_77_ready = yes
+			}
+			set_variable = { fcb_work = 77 }
+			set_variable = { fcb_span = 70 }
+			log = "HCB | [ROOT.GetTag] | Selected CHI_carrier_air_wing"
+		}
+	}
+}
+hcb_chi_finish = {
+	if = {
+		limit = {
+			check_variable = { fcb_work = 1 }
+		}
+		complete_national_focus = CHI_unified_industrial_planning
+		if = {
+			limit = {
+				has_completed_focus = CHI_unified_industrial_planning
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_unified_industrial_planning"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_unified_industrial_planning"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 2 }
+		}
+		complete_national_focus = CHI_expand_the_academica_sinica
+		if = {
+			limit = {
+				has_completed_focus = CHI_expand_the_academica_sinica
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_expand_the_academica_sinica"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_expand_the_academica_sinica"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 3 }
+		}
+		complete_national_focus = CHI_rural_reconstruction_movement
+		if = {
+			limit = {
+				has_completed_focus = CHI_rural_reconstruction_movement
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_rural_reconstruction_movement"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_rural_reconstruction_movement"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 4 }
+		}
+		complete_national_focus = CHI_military_affairs_commission
+		if = {
+			limit = {
+				has_completed_focus = CHI_military_affairs_commission
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_military_affairs_commission"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_military_affairs_commission"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 5 }
+		}
+		complete_national_focus = CHI_army_reform
+		if = {
+			limit = {
+				has_completed_focus = CHI_army_reform
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_army_reform"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_army_reform"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 6 }
+		}
+		complete_national_focus = CHI_three_principles_of_the_people
+		if = {
+			limit = {
+				has_completed_focus = CHI_three_principles_of_the_people
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_three_principles_of_the_people"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_three_principles_of_the_people"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 7 }
+		}
+		complete_national_focus = CHI_nationalism
+		if = {
+			limit = {
+				has_completed_focus = CHI_nationalism
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_nationalism"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_nationalism"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 8 }
+		}
+		complete_national_focus = CHI_foreign_threats
+		if = {
+			limit = {
+				has_completed_focus = CHI_foreign_threats
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_foreign_threats"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_foreign_threats"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 9 }
+		}
+		complete_national_focus = CHI_united_front
+		if = {
+			limit = {
+				has_completed_focus = CHI_united_front
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_united_front"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_united_front"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 10 }
+		}
+		complete_national_focus = CHI_pick_a_fight_with_japan
+		if = {
+			limit = {
+				has_completed_focus = CHI_pick_a_fight_with_japan
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_pick_a_fight_with_japan"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_pick_a_fight_with_japan"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 11 }
+		}
+		complete_national_focus = CHI_war_of_resistance
+		if = {
+			limit = {
+				has_completed_focus = CHI_war_of_resistance
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_war_of_resistance"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_war_of_resistance"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 12 }
+		}
+		complete_national_focus = CHI_industrial_evacuations
+		if = {
+			limit = {
+				has_completed_focus = CHI_industrial_evacuations
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_industrial_evacuations"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_industrial_evacuations"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 13 }
+		}
+		complete_national_focus = CHI_invite_foreign_investors
+		if = {
+			limit = {
+				has_completed_focus = CHI_invite_foreign_investors
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_invite_foreign_investors"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_invite_foreign_investors"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 14 }
+		}
+		complete_national_focus = CHI_mission_to_germany
+		if = {
+			limit = {
+				has_completed_focus = CHI_mission_to_germany
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_mission_to_germany"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_mission_to_germany"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 15 }
+		}
+		complete_national_focus = CHI_mission_to_the_soviet_union
+		if = {
+			limit = {
+				has_completed_focus = CHI_mission_to_the_soviet_union
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_mission_to_the_soviet_union"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_mission_to_the_soviet_union"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 16 }
+		}
+		complete_national_focus = CHI_invite_soviet_advisers
+		if = {
+			limit = {
+				has_completed_focus = CHI_invite_soviet_advisers
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_invite_soviet_advisers"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_invite_soviet_advisers"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 17 }
+		}
+		complete_national_focus = CHI_the_soviet_volunteer_group
+		if = {
+			limit = {
+				has_completed_focus = CHI_the_soviet_volunteer_group
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_the_soviet_volunteer_group"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_the_soviet_volunteer_group"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 18 }
+		}
+		complete_national_focus = CHI_british_cooperation
+		if = {
+			limit = {
+				has_completed_focus = CHI_british_cooperation
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_british_cooperation"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_british_cooperation"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 19 }
+		}
+		complete_national_focus = CHI_burma_road
+		if = {
+			limit = {
+				has_completed_focus = CHI_burma_road
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_burma_road"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_burma_road"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 20 }
+		}
+		complete_national_focus = CHI_mission_to_the_us
+		if = {
+			limit = {
+				has_completed_focus = CHI_mission_to_the_us
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_mission_to_the_us"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_mission_to_the_us"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 21 }
+		}
+		complete_national_focus = CHI_hire_chennault
+		if = {
+			limit = {
+				has_completed_focus = CHI_hire_chennault
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_hire_chennault"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_hire_chennault"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 22 }
+		}
+		complete_national_focus = CHI_financial_policy
+		if = {
+			limit = {
+				has_completed_focus = CHI_financial_policy
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_financial_policy"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_financial_policy"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 23 }
+		}
+		complete_national_focus = CHI_price_controls
+		if = {
+			limit = {
+				has_completed_focus = CHI_price_controls
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_price_controls"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_price_controls"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 24 }
+		}
+		complete_national_focus = CHI_reform_the_national_bank
+		if = {
+			limit = {
+				has_completed_focus = CHI_reform_the_national_bank
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_reform_the_national_bank"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_reform_the_national_bank"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 25 }
+		}
+		complete_national_focus = CHI_democracy
+		if = {
+			limit = {
+				has_completed_focus = CHI_democracy
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_democracy"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_democracy"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 26 }
+		}
+		complete_national_focus = CHI_constitutional_reform
+		if = {
+			limit = {
+				has_completed_focus = CHI_constitutional_reform
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_constitutional_reform"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_constitutional_reform"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 27 }
+		}
+		complete_national_focus = CHI_republicanism
+		if = {
+			limit = {
+				has_completed_focus = CHI_republicanism
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_republicanism"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_republicanism"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 28 }
+		}
+		complete_national_focus = CHI_executive_yuan
+		if = {
+			limit = {
+				has_completed_focus = CHI_executive_yuan
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_executive_yuan"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_executive_yuan"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 29 }
+		}
+		complete_national_focus = CHI_welfare
+		if = {
+			limit = {
+				has_completed_focus = CHI_welfare
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_welfare"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_welfare"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 30 }
+		}
+		complete_national_focus = CHI_land_tax_reform
+		if = {
+			limit = {
+				has_completed_focus = CHI_land_tax_reform
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_land_tax_reform"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_land_tax_reform"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 31 }
+		}
+		complete_national_focus = CHI_refugee_relief_agency
+		if = {
+			limit = {
+				has_completed_focus = CHI_refugee_relief_agency
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_refugee_relief_agency"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_refugee_relief_agency"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 32 }
+		}
+		complete_national_focus = CHI_new_life_movement
+		if = {
+			limit = {
+				has_completed_focus = CHI_new_life_movement
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_new_life_movement"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_new_life_movement"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 33 }
+		}
+		complete_national_focus = CHI_mining_commission
+		if = {
+			limit = {
+				has_completed_focus = CHI_mining_commission
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_mining_commission"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_mining_commission"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 34 }
+		}
+		complete_national_focus = CHI_develop_the_hanyan_arsenal
+		if = {
+			limit = {
+				has_completed_focus = CHI_develop_the_hanyan_arsenal
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_develop_the_hanyan_arsenal"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_develop_the_hanyan_arsenal"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 35 }
+		}
+		complete_national_focus = CHI_taiyuan_arsenal
+		if = {
+			limit = {
+				has_completed_focus = CHI_taiyuan_arsenal
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_taiyuan_arsenal"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_taiyuan_arsenal"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 36 }
+		}
+		complete_national_focus = CHI_chemical_research_institute
+		if = {
+			limit = {
+				has_completed_focus = CHI_chemical_research_institute
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_chemical_research_institute"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_chemical_research_institute"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 37 }
+		}
+		complete_national_focus = CHI_60_divisions_plan
+		if = {
+			limit = {
+				has_completed_focus = CHI_60_divisions_plan
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_60_divisions_plan"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_60_divisions_plan"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 38 }
+		}
+		complete_national_focus = CHI_bureau_of_investigation_and_statistics
+		if = {
+			limit = {
+				has_completed_focus = CHI_bureau_of_investigation_and_statistics
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_bureau_of_investigation_and_statistics"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_bureau_of_investigation_and_statistics"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 39 }
+		}
+		complete_national_focus = CHI_whampoa_military_academy
+		if = {
+			limit = {
+				has_completed_focus = CHI_whampoa_military_academy
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_whampoa_military_academy"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_whampoa_military_academy"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 40 }
+		}
+		complete_national_focus = CHI_fighter_purchases
+		if = {
+			limit = {
+				has_completed_focus = CHI_fighter_purchases
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_fighter_purchases"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_fighter_purchases"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 41 }
+		}
+		complete_national_focus = CHI_camco
+		if = {
+			limit = {
+				has_completed_focus = CHI_camco
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_camco"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_camco"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 42 }
+		}
+		complete_national_focus = CHI_invite_the_flying_tigers
+		if = {
+			limit = {
+				has_completed_focus = CHI_invite_the_flying_tigers
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_invite_the_flying_tigers"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_invite_the_flying_tigers"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 43 }
+		}
+		complete_national_focus = CHI_the_hump
+		if = {
+			limit = {
+				has_completed_focus = CHI_the_hump
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_the_hump"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_the_hump"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 44 }
+		}
+		complete_national_focus = CHI_ledo_road
+		if = {
+			limit = {
+				has_completed_focus = CHI_ledo_road
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_ledo_road"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_ledo_road"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 45 }
+		}
+		complete_national_focus = CHI_construction_battalions
+		if = {
+			limit = {
+				has_completed_focus = CHI_construction_battalions
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_construction_battalions"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_construction_battalions"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 46 }
+		}
+		complete_national_focus = CHI_modern_logistics
+		if = {
+			limit = {
+				has_completed_focus = CHI_modern_logistics
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_modern_logistics"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_modern_logistics"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 47 }
+		}
+		complete_national_focus = CHI_chinese_expeditionary_force
+		if = {
+			limit = {
+				has_completed_focus = CHI_chinese_expeditionary_force
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_chinese_expeditionary_force"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_chinese_expeditionary_force"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 48 }
+		}
+		complete_national_focus = CHI_sino_american_cooperative_organization
+		if = {
+			limit = {
+				has_completed_focus = CHI_sino_american_cooperative_organization
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_sino_american_cooperative_organization"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_sino_american_cooperative_organization"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 49 }
+		}
+		complete_national_focus = CHI_local_fighter_production
+		if = {
+			limit = {
+				has_completed_focus = CHI_local_fighter_production
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_local_fighter_production"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_local_fighter_production"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 50 }
+		}
+		complete_national_focus = CHI_local_bomber_production
+		if = {
+			limit = {
+				has_completed_focus = CHI_local_bomber_production
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_local_bomber_production"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_local_bomber_production"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 51 }
+		}
+		complete_national_focus = CHI_the_chu_x_po
+		if = {
+			limit = {
+				has_completed_focus = CHI_the_chu_x_po
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_the_chu_x_po"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_the_chu_x_po"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 52 }
+		}
+		complete_national_focus = CHI_rapprochement_with_soviet_union
+		if = {
+			limit = {
+				has_completed_focus = CHI_rapprochement_with_soviet_union
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_rapprochement_with_soviet_union"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_rapprochement_with_soviet_union"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 53 }
+		}
+		complete_national_focus = CHI_purchase_tanks
+		if = {
+			limit = {
+				has_completed_focus = CHI_purchase_tanks
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_purchase_tanks"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_purchase_tanks"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 54 }
+		}
+		complete_national_focus = CHI_experimental_mechanised_unit
+		if = {
+			limit = {
+				has_completed_focus = CHI_experimental_mechanised_unit
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_experimental_mechanised_unit"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_experimental_mechanised_unit"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 55 }
+		}
+		complete_national_focus = CHI_combined_arms_warfare
+		if = {
+			limit = {
+				has_completed_focus = CHI_combined_arms_warfare
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_combined_arms_warfare"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_combined_arms_warfare"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 56 }
+		}
+		complete_national_focus = CHI_hire_soviet_designer
+		if = {
+			limit = {
+				has_completed_focus = CHI_hire_soviet_designer
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_hire_soviet_designer"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_hire_soviet_designer"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 57 }
+		}
+		complete_national_focus = CHI_joint_tank_development
+		if = {
+			limit = {
+				has_completed_focus = CHI_joint_tank_development
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_joint_tank_development"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_joint_tank_development"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 58 }
+		}
+		complete_national_focus = CHI_elite_mountaineers
+		if = {
+			limit = {
+				has_completed_focus = CHI_elite_mountaineers
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_elite_mountaineers"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_elite_mountaineers"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 59 }
+		}
+		complete_national_focus = CHI_heavy_weapons
+		if = {
+			limit = {
+				has_completed_focus = CHI_heavy_weapons
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_heavy_weapons"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_heavy_weapons"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 60 }
+		}
+		complete_national_focus = CHI_renegotiate_the_unequal_treaties
+		if = {
+			limit = {
+				has_completed_focus = CHI_renegotiate_the_unequal_treaties
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_renegotiate_the_unequal_treaties"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_renegotiate_the_unequal_treaties"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 61 }
+		}
+		complete_national_focus = CHI_unemployment_assistance
+		if = {
+			limit = {
+				has_completed_focus = CHI_unemployment_assistance
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_unemployment_assistance"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_unemployment_assistance"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 62 }
+		}
+		complete_national_focus = CHI_free_hospitals
+		if = {
+			limit = {
+				has_completed_focus = CHI_free_hospitals
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_free_hospitals"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_free_hospitals"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 63 }
+		}
+		complete_national_focus = CHI_rural_schooling
+		if = {
+			limit = {
+				has_completed_focus = CHI_rural_schooling
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_rural_schooling"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_rural_schooling"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 64 }
+		}
+		complete_national_focus = CHI_scorched_earth_tactics
+		if = {
+			limit = {
+				has_completed_focus = CHI_scorched_earth_tactics
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_scorched_earth_tactics"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_scorched_earth_tactics"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 65 }
+		}
+		complete_national_focus = CHI_forced_conscription
+		if = {
+			limit = {
+				has_completed_focus = CHI_forced_conscription
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_forced_conscription"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_forced_conscription"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 66 }
+		}
+		complete_national_focus = CHI_dare_to_die_corps
+		if = {
+			limit = {
+				has_completed_focus = CHI_dare_to_die_corps
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_dare_to_die_corps"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_dare_to_die_corps"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 67 }
+		}
+		complete_national_focus = CHI_war_of_national_liberation
+		if = {
+			limit = {
+				has_completed_focus = CHI_war_of_national_liberation
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_war_of_national_liberation"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_war_of_national_liberation"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 68 }
+		}
+		complete_national_focus = CHI_fortify_shanghai
+		if = {
+			limit = {
+				has_completed_focus = CHI_fortify_shanghai
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_fortify_shanghai"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_fortify_shanghai"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 69 }
+		}
+		complete_national_focus = CHI_the_chinese_hindenburg_line
+		if = {
+			limit = {
+				has_completed_focus = CHI_the_chinese_hindenburg_line
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_the_chinese_hindenburg_line"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_the_chinese_hindenburg_line"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 70 }
+		}
+		complete_national_focus = CHI_grain_tax
+		if = {
+			limit = {
+				has_completed_focus = CHI_grain_tax
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_grain_tax"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_grain_tax"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 71 }
+		}
+		complete_national_focus = CHI_investment_into_shipbuilding
+		if = {
+			limit = {
+				has_completed_focus = CHI_investment_into_shipbuilding
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_investment_into_shipbuilding"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_investment_into_shipbuilding"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 72 }
+		}
+		complete_national_focus = CHI_order_destroyers
+		if = {
+			limit = {
+				has_completed_focus = CHI_order_destroyers
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_order_destroyers"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_order_destroyers"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 73 }
+		}
+		complete_national_focus = CHI_train_marines
+		if = {
+			limit = {
+				has_completed_focus = CHI_train_marines
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_train_marines"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_train_marines"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 74 }
+		}
+		complete_national_focus = CHI_light_cruiser_project
+		if = {
+			limit = {
+				has_completed_focus = CHI_light_cruiser_project
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_light_cruiser_project"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_light_cruiser_project"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 75 }
+		}
+		complete_national_focus = CHI_heavy_cruiser_project
+		if = {
+			limit = {
+				has_completed_focus = CHI_heavy_cruiser_project
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_heavy_cruiser_project"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_heavy_cruiser_project"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 76 }
+		}
+		complete_national_focus = CHI_naval_aviation
+		if = {
+			limit = {
+				has_completed_focus = CHI_naval_aviation
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_naval_aviation"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_naval_aviation"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_work = 77 }
+		}
+		complete_national_focus = CHI_carrier_air_wing
+		if = {
+			limit = {
+				has_completed_focus = CHI_carrier_air_wing
+			}
+			add_to_variable = { fcb_fcount = 1 }
+			log = "HCB | [ROOT.GetTag] | Completed CHI_carrier_air_wing"
+		}
+		else = {
+			set_country_flag = fcb_off_focus
+			set_country_flag = fcb_focus_error
+			log = "HCB | [ROOT.GetTag] | Stopped after failure CHI_carrier_air_wing"
+		}
+	}
+	hcb_release_focus = yes
+	set_variable = { fcb_work = 0 }
+	set_variable = { fcb_days = 0 }
+	set_variable = { fcb_span = 0 }
+}
+hcb_chi_advance = {
+	if = {
+		limit = {
+			check_variable = { fcb_work > 0 }
+			NOT = { hcb_chi_valid = yes }
+		}
+		log = "HCB | [ROOT.GetTag] | Released invalid project [?fcb_work] after [?fcb_days] days"
+		hcb_release_focus = yes
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_days = 0 }
+		set_variable = { fcb_span = 0 }
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_work = 0 }
+		}
+		hcb_chi_select = yes
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_work > 0 }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_political_power > 0.999
+					political_power_daily > 0.999
+				}
+			}
+			set_variable = { fcb_current_status = 1 }
+			add_political_power = -1
+			add_to_variable = { fcb_spent_days = 1 }
+			add_to_variable = { fcb_days = 1 }
+			if = {
+				limit = {
+					check_variable = { var = fcb_days value = fcb_span compare = greater_than_or_equals }
+				}
+				hcb_chi_finish = yes
+			}
+		}
+		else = {
+			set_variable = { fcb_current_status = 2 }
+		}
+	}
+	else = {
+		set_variable = { fcb_current_status = 3 }
+	}
+}
+hcb_chi_focus = {
+	if = {
+		limit = {
+			hcb_chi_manual = yes
+		}
+		hcb_release_focus = yes
+		set_variable = { fcb_current_status = 4 }
+	}
+	else = {
+		hcb_chi_advance = yes
+	}
+}
+hcb_chi_foreign = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_foreign_check }
+		}
+		if = {
+			limit = {
+				NOT = { date < 1937.7.7 }
+				date < 1945.1.1
+				is_subject = no
+				JAP = {
+					exists = yes
+					has_capitulated = no
+					has_civil_war = no
+				}
+				NOT = { has_war_with = JAP }
+				NOT = { is_ally_with = JAP }
+				NOT = { has_war_together_with = JAP }
+				NOT = { has_non_aggression_pact_with = JAP }
+				NOT = { has_guaranteed = JAP }
+				OR = {
+					is_in_faction_with = PRC
+					has_subject = PRC
+				}
+				NOT = { has_war_with = PRC }
+				PRC = {
+					exists = yes
+					has_capitulated = no
+					has_civil_war = no
+					has_defensive_war_with = JAP
+				}
+			}
+			add_to_war = {
+				targeted_alliance = PRC
+				enemy = JAP
+				hostility_reason = asked_to_join
+				single_target_only = yes
+			}
+			set_country_flag = { flag = fcb_foreign_check value = 1 days = 2 }
+			if = {
+				limit = {
+					has_war_with = JAP
+				}
+				add_to_variable = { fcb_entries = 1 }
+				log = "HCB | [ROOT.GetTag] | Entered historical war with JAP"
+			}
+			else = {
+				set_country_flag = { flag = fcb_foreign_check value = 1 days = 14 }
+				log = "HCB | [ROOT.GetTag] | Waiting for war confirmation JAP"
+			}
+		}
+	}
+}
+hcb_chi_contacts = {
+	if = {
+		limit = {
+			check_variable = { fcb_envoy = 0 }
+		}
+		if = {
+			limit = {
+				date < 1945.1.1
+				NOT = { has_country_flag = fcb_contacts_check }
+				has_completed_focus = CHI_invite_foreign_investors
+			}
+			if = {
+				limit = {
+					has_country_flag = fcb_contacts_sample
+					OR = {
+						has_political_power > 189.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 39.999
+						}
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_country_flag = fcb_outreach_SOV }
+						date < 1945.1.1
+						has_completed_focus = CHI_invite_foreign_investors
+						has_completed_focus = CHI_mission_to_the_soviet_union
+						NOT = { has_war_with = SOV }
+						NOT = { is_in_faction_with = SOV }
+						SOV = {
+							exists = yes
+							has_capitulated = no
+							has_civil_war = no
+							has_government = communism
+							NOT = { is_in_faction_with = JAP }
+						}
+						OR = {
+							AND = {
+								hcb_chi_15_path = yes
+							}
+							AND = {
+								hcb_chi_16_path = yes
+							}
+							AND = {
+								hcb_chi_17_path = yes
+							}
+							AND = {
+								hcb_chi_52_path = yes
+							}
+							AND = {
+								hcb_chi_53_path = yes
+							}
+							AND = {
+								hcb_chi_54_path = yes
+							}
+							AND = {
+								hcb_chi_55_path = yes
+							}
+							AND = {
+								hcb_chi_56_path = yes
+							}
+							AND = {
+								hcb_chi_57_path = yes
+							}
+							AND = {
+								hcb_chi_58_path = yes
+							}
+							AND = {
+								hcb_chi_59_path = yes
+							}
+						}
+						SOV = {
+							has_opinion = { target = ROOT value < 83 }
+						}
+						NOT = { check_variable = { fcb_prior_SOV < SOV.opinion@CHI } }
+					}
+					set_country_flag = { flag = fcb_outreach_SOV value = 1 days = 80 }
+					set_temp_variable = { fcb_initial_income = political_power_daily }
+					set_temp_variable = { fcb_initial_balance = political_power }
+					diplomatic_relation = {
+						country = SOV
+						relation = improve_relation
+						active = yes
+					}
+					set_temp_variable = { fcb_new_income = political_power_daily }
+					set_temp_variable = { fcb_new_balance = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_initial_income > fcb_new_income }
+						}
+						if = {
+							limit = {
+								check_variable = { fcb_initial_balance = fcb_new_balance }
+							}
+							add_political_power = -10
+						}
+						set_variable = { fcb_envoy = 1 }
+						set_variable = { fcb_opinion_last = SOV.opinion@CHI }
+						set_variable = { fcb_flat_days = 0 }
+						add_to_variable = { fcb_visits = 1 }
+						add_to_variable = { fcb_paid = 10 }
+						set_country_flag = { flag = fcb_envoy_term value = 1 days = 45 }
+						log = "HCB | [ROOT.GetTag] | Started outreach to SOV"
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = { has_country_flag = fcb_outreach_ENG }
+						date < 1945.1.1
+						has_completed_focus = CHI_invite_foreign_investors
+						has_completed_focus = CHI_british_cooperation
+						NOT = { has_war_with = ENG }
+						NOT = { is_in_faction_with = ENG }
+						ENG = {
+							exists = yes
+							has_capitulated = no
+							has_civil_war = no
+							has_government = democratic
+							NOT = { is_in_faction_with = JAP }
+						}
+						OR = {
+							AND = {
+								hcb_chi_18_path = yes
+							}
+							AND = {
+								hcb_chi_19_path = yes
+							}
+							AND = {
+								hcb_chi_40_path = yes
+							}
+							AND = {
+								hcb_chi_41_path = yes
+							}
+							AND = {
+								hcb_chi_43_path = yes
+								NOT = { date < 1941.12.1 }
+							}
+							AND = {
+								hcb_chi_44_path = yes
+								NOT = { date < 1942.11.1 }
+							}
+							AND = {
+								hcb_chi_45_path = yes
+							}
+							AND = {
+								hcb_chi_46_path = yes
+							}
+						}
+						ENG = {
+							has_opinion = { target = ROOT value < 83 }
+						}
+						NOT = { check_variable = { fcb_prior_ENG < ENG.opinion@CHI } }
+					}
+					set_country_flag = { flag = fcb_outreach_ENG value = 1 days = 80 }
+					set_temp_variable = { fcb_initial_income = political_power_daily }
+					set_temp_variable = { fcb_initial_balance = political_power }
+					diplomatic_relation = {
+						country = ENG
+						relation = improve_relation
+						active = yes
+					}
+					set_temp_variable = { fcb_new_income = political_power_daily }
+					set_temp_variable = { fcb_new_balance = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_initial_income > fcb_new_income }
+						}
+						if = {
+							limit = {
+								check_variable = { fcb_initial_balance = fcb_new_balance }
+							}
+							add_political_power = -10
+						}
+						set_variable = { fcb_envoy = 2 }
+						set_variable = { fcb_opinion_last = ENG.opinion@CHI }
+						set_variable = { fcb_flat_days = 0 }
+						add_to_variable = { fcb_visits = 1 }
+						add_to_variable = { fcb_paid = 10 }
+						set_country_flag = { flag = fcb_envoy_term value = 1 days = 45 }
+						log = "HCB | [ROOT.GetTag] | Started outreach to ENG"
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = { has_country_flag = fcb_outreach_USA }
+						date < 1945.1.1
+						has_completed_focus = CHI_invite_foreign_investors
+						has_completed_focus = CHI_mission_to_the_us
+						NOT = { has_war_with = USA }
+						NOT = { is_in_faction_with = USA }
+						USA = {
+							exists = yes
+							has_capitulated = no
+							has_civil_war = no
+							has_government = democratic
+							NOT = { is_in_faction_with = JAP }
+						}
+						OR = {
+							AND = {
+								hcb_chi_20_path = yes
+							}
+							AND = {
+								hcb_chi_21_path = yes
+							}
+							AND = {
+								hcb_chi_40_path = yes
+							}
+							AND = {
+								hcb_chi_41_path = yes
+							}
+							AND = {
+								hcb_chi_42_path = yes
+								NOT = { date < 1941.1.1 }
+							}
+							AND = {
+								hcb_chi_43_path = yes
+								NOT = { date < 1941.12.1 }
+							}
+							AND = {
+								hcb_chi_47_path = yes
+							}
+							AND = {
+								hcb_chi_48_path = yes
+							}
+							AND = {
+								hcb_chi_71_path = yes
+							}
+							AND = {
+								hcb_chi_72_path = yes
+							}
+							AND = {
+								hcb_chi_73_path = yes
+							}
+							AND = {
+								hcb_chi_74_path = yes
+							}
+							AND = {
+								hcb_chi_75_path = yes
+							}
+							AND = {
+								hcb_chi_76_path = yes
+							}
+							AND = {
+								hcb_chi_77_path = yes
+							}
+						}
+						USA = {
+							has_opinion = { target = ROOT value < 83 }
+						}
+						NOT = { check_variable = { fcb_prior_USA < USA.opinion@CHI } }
+					}
+					set_country_flag = { flag = fcb_outreach_USA value = 1 days = 80 }
+					set_temp_variable = { fcb_initial_income = political_power_daily }
+					set_temp_variable = { fcb_initial_balance = political_power }
+					diplomatic_relation = {
+						country = USA
+						relation = improve_relation
+						active = yes
+					}
+					set_temp_variable = { fcb_new_income = political_power_daily }
+					set_temp_variable = { fcb_new_balance = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_initial_income > fcb_new_income }
+						}
+						if = {
+							limit = {
+								check_variable = { fcb_initial_balance = fcb_new_balance }
+							}
+							add_political_power = -10
+						}
+						set_variable = { fcb_envoy = 3 }
+						set_variable = { fcb_opinion_last = USA.opinion@CHI }
+						set_variable = { fcb_flat_days = 0 }
+						add_to_variable = { fcb_visits = 1 }
+						add_to_variable = { fcb_paid = 10 }
+						set_country_flag = { flag = fcb_envoy_term value = 1 days = 45 }
+						log = "HCB | [ROOT.GetTag] | Started outreach to USA"
+					}
+				}
+			}
+			set_variable = { fcb_prior_SOV = SOV.opinion@CHI }
+			set_variable = { fcb_prior_ENG = ENG.opinion@CHI }
+			set_variable = { fcb_prior_USA = USA.opinion@CHI }
+			set_country_flag = { flag = fcb_contacts_check value = 1 days = 4 }
+			set_country_flag = { flag = fcb_contacts_sample value = 1 days = 6 }
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = { fcb_envoy = 1 }
+			}
+			if = {
+				limit = {
+					has_country_flag = fcb_envoy_term
+					OR = {
+						has_political_power > 164.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 14.999
+						}
+					}
+					date < 1945.1.1
+					has_completed_focus = CHI_invite_foreign_investors
+					has_completed_focus = CHI_mission_to_the_soviet_union
+					NOT = { has_war_with = SOV }
+					NOT = { is_in_faction_with = SOV }
+					SOV = {
+						exists = yes
+						has_capitulated = no
+						has_civil_war = no
+						has_government = communism
+						NOT = { is_in_faction_with = JAP }
+					}
+					OR = {
+						AND = {
+							hcb_chi_15_path = yes
+						}
+						AND = {
+							hcb_chi_16_path = yes
+						}
+						AND = {
+							hcb_chi_17_path = yes
+						}
+						AND = {
+							hcb_chi_52_path = yes
+						}
+						AND = {
+							hcb_chi_53_path = yes
+						}
+						AND = {
+							hcb_chi_54_path = yes
+						}
+						AND = {
+							hcb_chi_55_path = yes
+						}
+						AND = {
+							hcb_chi_56_path = yes
+						}
+						AND = {
+							hcb_chi_57_path = yes
+						}
+						AND = {
+							hcb_chi_58_path = yes
+						}
+						AND = {
+							hcb_chi_59_path = yes
+						}
+					}
+					SOV = {
+						has_opinion = { target = ROOT value < 95 }
+					}
+				}
+				set_temp_variable = { fcb_opinion_today = SOV.opinion@CHI }
+				if = {
+					limit = {
+						check_variable = { fcb_opinion_today > fcb_opinion_last }
+					}
+					set_variable = { fcb_flat_days = 0 }
+				}
+				else = {
+					add_to_variable = { fcb_flat_days = 1 }
+				}
+				set_variable = { fcb_opinion_last = SOV.opinion@CHI }
+				if = {
+					limit = {
+						check_variable = { fcb_flat_days > 4 }
+					}
+					hcb_end_contacts = yes
+					set_country_flag = { flag = fcb_outreach_SOV value = 1 days = 180 }
+				}
+			}
+			else = {
+				hcb_end_contacts = yes
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_envoy = 2 }
+			}
+			if = {
+				limit = {
+					has_country_flag = fcb_envoy_term
+					OR = {
+						has_political_power > 164.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 14.999
+						}
+					}
+					date < 1945.1.1
+					has_completed_focus = CHI_invite_foreign_investors
+					has_completed_focus = CHI_british_cooperation
+					NOT = { has_war_with = ENG }
+					NOT = { is_in_faction_with = ENG }
+					ENG = {
+						exists = yes
+						has_capitulated = no
+						has_civil_war = no
+						has_government = democratic
+						NOT = { is_in_faction_with = JAP }
+					}
+					OR = {
+						AND = {
+							hcb_chi_18_path = yes
+						}
+						AND = {
+							hcb_chi_19_path = yes
+						}
+						AND = {
+							hcb_chi_40_path = yes
+						}
+						AND = {
+							hcb_chi_41_path = yes
+						}
+						AND = {
+							hcb_chi_43_path = yes
+							NOT = { date < 1941.12.1 }
+						}
+						AND = {
+							hcb_chi_44_path = yes
+							NOT = { date < 1942.11.1 }
+						}
+						AND = {
+							hcb_chi_45_path = yes
+						}
+						AND = {
+							hcb_chi_46_path = yes
+						}
+					}
+					ENG = {
+						has_opinion = { target = ROOT value < 95 }
+					}
+				}
+				set_temp_variable = { fcb_opinion_today = ENG.opinion@CHI }
+				if = {
+					limit = {
+						check_variable = { fcb_opinion_today > fcb_opinion_last }
+					}
+					set_variable = { fcb_flat_days = 0 }
+				}
+				else = {
+					add_to_variable = { fcb_flat_days = 1 }
+				}
+				set_variable = { fcb_opinion_last = ENG.opinion@CHI }
+				if = {
+					limit = {
+						check_variable = { fcb_flat_days > 4 }
+					}
+					hcb_end_contacts = yes
+					set_country_flag = { flag = fcb_outreach_ENG value = 1 days = 180 }
+				}
+			}
+			else = {
+				hcb_end_contacts = yes
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_envoy = 3 }
+			}
+			if = {
+				limit = {
+					has_country_flag = fcb_envoy_term
+					OR = {
+						has_political_power > 164.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 14.999
+						}
+					}
+					date < 1945.1.1
+					has_completed_focus = CHI_invite_foreign_investors
+					has_completed_focus = CHI_mission_to_the_us
+					NOT = { has_war_with = USA }
+					NOT = { is_in_faction_with = USA }
+					USA = {
+						exists = yes
+						has_capitulated = no
+						has_civil_war = no
+						has_government = democratic
+						NOT = { is_in_faction_with = JAP }
+					}
+					OR = {
+						AND = {
+							hcb_chi_20_path = yes
+						}
+						AND = {
+							hcb_chi_21_path = yes
+						}
+						AND = {
+							hcb_chi_40_path = yes
+						}
+						AND = {
+							hcb_chi_41_path = yes
+						}
+						AND = {
+							hcb_chi_42_path = yes
+							NOT = { date < 1941.1.1 }
+						}
+						AND = {
+							hcb_chi_43_path = yes
+							NOT = { date < 1941.12.1 }
+						}
+						AND = {
+							hcb_chi_47_path = yes
+						}
+						AND = {
+							hcb_chi_48_path = yes
+						}
+						AND = {
+							hcb_chi_71_path = yes
+						}
+						AND = {
+							hcb_chi_72_path = yes
+						}
+						AND = {
+							hcb_chi_73_path = yes
+						}
+						AND = {
+							hcb_chi_74_path = yes
+						}
+						AND = {
+							hcb_chi_75_path = yes
+						}
+						AND = {
+							hcb_chi_76_path = yes
+						}
+						AND = {
+							hcb_chi_77_path = yes
+						}
+					}
+					USA = {
+						has_opinion = { target = ROOT value < 95 }
+					}
+				}
+				set_temp_variable = { fcb_opinion_today = USA.opinion@CHI }
+				if = {
+					limit = {
+						check_variable = { fcb_opinion_today > fcb_opinion_last }
+					}
+					set_variable = { fcb_flat_days = 0 }
+				}
+				else = {
+					add_to_variable = { fcb_flat_days = 1 }
+				}
+				set_variable = { fcb_opinion_last = USA.opinion@CHI }
+				if = {
+					limit = {
+						check_variable = { fcb_flat_days > 4 }
+					}
+					hcb_end_contacts = yes
+					set_country_flag = { flag = fcb_outreach_USA value = 1 days = 180 }
+				}
+			}
+			else = {
+				hcb_end_contacts = yes
+			}
+		}
+	}
+}
+hcb_chi_policy = {
+	if = {
+		limit = {
+			has_completed_focus = CHI_army_reform
+			has_army_experience > 74.999
+			OR = {
+				has_idea = CHI_army_corruption_1
+				has_idea = CHI_army_corruption_2
+				has_idea = CHI_army_corruption_3
+			}
+			NOT = { has_decision = CHI_army_reform }
+			NOT = { has_country_flag = fcb_reform_lock }
+		}
+		activate_decision = CHI_army_reform
+		set_country_flag = { flag = fcb_reform_lock value = 1 days = 91 }
+		if = {
+			limit = {
+				has_decision = CHI_army_reform
+			}
+			add_to_variable = { fcb_initiatives = 1 }
+			log = "HCB | [ROOT.GetTag] | Army reform started"
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_politics }
+			has_political_power > 149.999
+		}
+		if = {
+			limit = {
+				has_war = yes
+				has_manpower < 125000
+				manpower_per_military_factory < 2000
+				NOT = { has_country_flag = fcb_recruitment_review }
+				NOT = { has_idea = undisturbed_isolation }
+				NOT = { has_idea = isolation }
+				NOT = { has_country_flag = ENG_cannot_increase_conscription_law }
+				OR = {
+					AND = {
+						has_idea = volunteer_only
+						has_war_support > 0.1
+					}
+					AND = {
+						has_idea = limited_conscription
+						has_war_support > 0.2 OR = { has_government = communism has_government = fascism enemies_strength_ratio > 0.5 }
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_idea = volunteer_only
+				}
+				if = {
+					limit = {
+						OR = {
+							has_political_power > 299.999
+							AND = {
+								NOT = { has_country_flag = fcb_reserve }
+								has_political_power > 149.999
+							}
+						}
+					}
+					set_temp_variable = { fcb_debit = political_power }
+					set_temp_variable = { fcb_before_cutoff = political_power }
+					subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+					swap_ideas = {
+						remove_idea = volunteer_only
+						add_idea = limited_conscription
+					}
+					if = {
+						limit = {
+							has_idea = limited_conscription
+						}
+						set_temp_variable = { fcb_balance_now = political_power }
+						if = {
+							limit = {
+								check_variable = { fcb_balance_now > fcb_before_cutoff }
+							}
+							add_political_power = -150
+						}
+						subtract_from_temp_variable = { fcb_debit = political_power }
+						add_to_variable = { fcb_paid = fcb_debit }
+						set_variable = { fcb_last_action = 21 }
+						set_country_flag = { flag = fcb_recruitment_review value = 1 days = 180 }
+						log = "FCB | Policy limited_conscription | cost 150"
+					}
+					else = {
+						set_country_flag = fcb_off_politics
+						set_country_flag = fcb_policy_error
+						log = "FCB | No confirmation for limited_conscription | political spending paused"
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = limited_conscription
+				}
+				if = {
+					limit = {
+						OR = {
+							has_political_power > 299.999
+							AND = {
+								NOT = { has_country_flag = fcb_reserve }
+								has_political_power > 149.999
+							}
+						}
+					}
+					set_temp_variable = { fcb_debit = political_power }
+					set_temp_variable = { fcb_before_cutoff = political_power }
+					subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+					swap_ideas = {
+						remove_idea = limited_conscription
+						add_idea = extensive_conscription
+					}
+					if = {
+						limit = {
+							has_idea = extensive_conscription
+						}
+						set_temp_variable = { fcb_balance_now = political_power }
+						if = {
+							limit = {
+								check_variable = { fcb_balance_now > fcb_before_cutoff }
+							}
+							add_political_power = -150
+						}
+						subtract_from_temp_variable = { fcb_debit = political_power }
+						add_to_variable = { fcb_paid = fcb_debit }
+						set_variable = { fcb_last_action = 21 }
+						set_country_flag = { flag = fcb_recruitment_review value = 1 days = 180 }
+						log = "FCB | Policy extensive_conscription | cost 150"
+					}
+					else = {
+						set_country_flag = fcb_off_politics
+						set_country_flag = fcb_policy_error
+						log = "FCB | No confirmation for extensive_conscription | political spending paused"
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_idea = civilian_economy
+					has_idea = low_economic_mobilisation
+					has_idea = partial_economic_mobilisation
+				}
+				has_war_support > 0.5
+				        OR = { has_government = fascism has_government = communism
+				               AND = { has_war = yes any_enemy_country = { ic_ratio = { tag = ROOT ratio > 0.4 } } } }
+				NOT = { has_completed_focus = USA_limited_intervention }
+			}
+			if = {
+				limit = {
+					OR = {
+						has_political_power > 299.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 149.999
+						}
+					}
+				}
+				set_temp_variable = { fcb_debit = political_power }
+				set_temp_variable = { fcb_before_cutoff = political_power }
+				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+				if = {
+					limit = {
+						has_idea = civilian_economy
+					}
+					swap_ideas = {
+						remove_idea = civilian_economy
+						add_idea = war_economy
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = low_economic_mobilisation
+					}
+					swap_ideas = {
+						remove_idea = low_economic_mobilisation
+						add_idea = war_economy
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = partial_economic_mobilisation
+					}
+					swap_ideas = {
+						remove_idea = partial_economic_mobilisation
+						add_idea = war_economy
+					}
+				}
+				if = {
+					limit = {
+						has_idea = war_economy
+					}
+					set_temp_variable = { fcb_balance_now = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
+						}
+						add_political_power = -150
+					}
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
+					set_variable = { fcb_last_action = 3 }
+					log = "FCB | Policy war_economy | cost 150"
+				}
+				else = {
+					set_country_flag = fcb_off_politics
+					set_country_flag = fcb_policy_error
+					log = "FCB | No confirmation for war_economy | political spending paused"
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				amount_taken_ideas = { amount < 3 slots = { political_advisor } }
+				has_character = CHI_chiang_ching_kuo
+				NOT = { has_idea = CHI_chiang_ching_kuo }
+				NOT = { has_country_flag = fcb_hired_CHI_chiang_ching_kuo }
+				CHI_chiang_ching_kuo = {
+					is_hired_as_advisor = no
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						has_political_power > 299.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 149.999
+						}
+					}
+				}
+				set_temp_variable = { fcb_debit = political_power }
+				set_temp_variable = { fcb_before_cutoff = political_power }
+				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+				activate_advisor = CHI_chiang_ching_kuo
+				if = {
+					limit = {
+						OR = {
+							has_idea = CHI_chiang_ching_kuo
+							CHI_chiang_ching_kuo = {
+								is_hired_as_advisor = yes
+							}
+						}
+					}
+					set_temp_variable = { fcb_balance_now = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
+						}
+						add_political_power = -150
+					}
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
+					set_variable = { fcb_last_action = 10 }
+					set_country_flag = fcb_hired_CHI_chiang_ching_kuo
+					log = "FCB | Policy CHI_chiang_ching_kuo | cost 150"
+				}
+				else = {
+					set_country_flag = fcb_off_politics
+					set_country_flag = fcb_policy_error
+					log = "FCB | No confirmation for CHI_chiang_ching_kuo | political spending paused"
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_idea = civilian_economy
+					has_idea = low_economic_mobilisation
+				}
+				has_war_support > 0.25
+				NOT = { has_completed_focus = USA_limited_intervention }
+			}
+			if = {
+				limit = {
+					OR = {
+						has_political_power > 299.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 149.999
+						}
+					}
+				}
+				set_temp_variable = { fcb_debit = political_power }
+				set_temp_variable = { fcb_before_cutoff = political_power }
+				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+				if = {
+					limit = {
+						has_idea = civilian_economy
+					}
+					swap_ideas = {
+						remove_idea = civilian_economy
+						add_idea = partial_economic_mobilisation
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = low_economic_mobilisation
+					}
+					swap_ideas = {
+						remove_idea = low_economic_mobilisation
+						add_idea = partial_economic_mobilisation
+					}
+				}
+				if = {
+					limit = {
+						has_idea = partial_economic_mobilisation
+					}
+					set_temp_variable = { fcb_balance_now = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
+						}
+						add_political_power = -150
+					}
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
+					set_variable = { fcb_last_action = 2 }
+					log = "FCB | Policy partial_economic_mobilisation | cost 150"
+				}
+				else = {
+					set_country_flag = fcb_off_politics
+					set_country_flag = fcb_policy_error
+					log = "FCB | No confirmation for partial_economic_mobilisation | political spending paused"
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_war = yes
+				NOT = { has_country_flag = fcb_bonds }
+				NOT = { has_decision = war_bonds }
+				NOT = { has_variable = GER_war_bonds_var }
+				NOT = { has_variable = GER_war_bonds_war_support_var }
+				OR = {
+					AND = { OR = { has_government = democratic has_government = communism } has_war_support > 0.79 }
+					AND = { has_government = fascism has_war_support > 0.89 }
+					AND = { has_government = neutrality has_war_support > 0.84 has_stability > 0.7 }
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						has_political_power > 199.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 49.999
+						}
+					}
+				}
+				set_temp_variable = { fcb_debit = political_power }
+				set_temp_variable = { fcb_before_cutoff = political_power }
+				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+				activate_decision = war_bonds
+				if = {
+					limit = {
+						has_decision = war_bonds
+					}
+					set_temp_variable = { fcb_balance_now = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
+						}
+						add_political_power = -50
+					}
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
+					set_variable = { fcb_last_action = 22 }
+					set_country_flag = fcb_bonds
+					add_to_variable = { fcb_initiatives = 1 }
+					log = "FCB | Policy war_bonds | cost 50"
+				}
+				else = {
+					set_country_flag = fcb_off_politics
+					set_country_flag = fcb_policy_error
+					log = "FCB | No confirmation for war_bonds | political spending paused"
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				amount_taken_ideas = { amount < 3 slots = { political_advisor } }
+				has_character = CHI_lin_sen
+				NOT = { has_idea = CHI_lin_sen }
+				NOT = { has_country_flag = fcb_hired_CHI_lin_sen }
+				CHI_lin_sen = {
+					is_hired_as_advisor = no
+				}
+				has_dlc = "Waking the Tiger"
+			}
+			if = {
+				limit = {
+					OR = {
+						has_political_power > 299.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 149.999
+						}
+					}
+				}
+				set_temp_variable = { fcb_debit = political_power }
+				set_temp_variable = { fcb_before_cutoff = political_power }
+				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+				activate_advisor = CHI_lin_sen
+				if = {
+					limit = {
+						OR = {
+							has_idea = CHI_lin_sen
+							CHI_lin_sen = {
+								is_hired_as_advisor = yes
+							}
+						}
+					}
+					set_temp_variable = { fcb_balance_now = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
+						}
+						add_political_power = -150
+					}
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
+					set_variable = { fcb_last_action = 11 }
+					set_country_flag = fcb_hired_CHI_lin_sen
+					log = "FCB | Policy CHI_lin_sen | cost 150"
+				}
+				else = {
+					set_country_flag = fcb_off_politics
+					set_country_flag = fcb_policy_error
+					log = "FCB | No confirmation for CHI_lin_sen | political spending paused"
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				amount_taken_ideas = { amount < 3 slots = { political_advisor } }
+				has_character = CHI_h_h_kung
+				NOT = { has_idea = CHI_h_h_kung }
+				NOT = { has_country_flag = fcb_hired_CHI_h_h_kung }
+				CHI_h_h_kung = {
+					is_hired_as_advisor = no
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						has_political_power > 299.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 149.999
+						}
+					}
+				}
+				set_temp_variable = { fcb_debit = political_power }
+				set_temp_variable = { fcb_before_cutoff = political_power }
+				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+				activate_advisor = CHI_h_h_kung
+				if = {
+					limit = {
+						OR = {
+							has_idea = CHI_h_h_kung
+							CHI_h_h_kung = {
+								is_hired_as_advisor = yes
+							}
+						}
+					}
+					set_temp_variable = { fcb_balance_now = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
+						}
+						add_political_power = -150
+					}
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
+					set_variable = { fcb_last_action = 12 }
+					set_country_flag = fcb_hired_CHI_h_h_kung
+					log = "FCB | Policy CHI_h_h_kung | cost 150"
+				}
+				else = {
+					set_country_flag = fcb_off_politics
+					set_country_flag = fcb_policy_error
+					log = "FCB | No confirmation for CHI_h_h_kung | political spending paused"
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = civilian_economy
+				has_war_support > 0.15
+				NOT = { has_completed_focus = USA_limited_intervention }
+			}
+			if = {
+				limit = {
+					OR = {
+						has_political_power > 299.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 149.999
+						}
+					}
+				}
+				set_temp_variable = { fcb_debit = political_power }
+				set_temp_variable = { fcb_before_cutoff = political_power }
+				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+				if = {
+					limit = {
+						has_idea = civilian_economy
+					}
+					swap_ideas = {
+						remove_idea = civilian_economy
+						add_idea = low_economic_mobilisation
+					}
+				}
+				if = {
+					limit = {
+						has_idea = low_economic_mobilisation
+					}
+					set_temp_variable = { fcb_balance_now = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
+						}
+						add_political_power = -150
+					}
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
+					set_variable = { fcb_last_action = 1 }
+					log = "FCB | Policy low_economic_mobilisation | cost 150"
+				}
+				else = {
+					set_country_flag = fcb_off_politics
+					set_country_flag = fcb_policy_error
+					log = "FCB | No confirmation for low_economic_mobilisation | political spending paused"
+				}
+			}
+		}
+	}
+}
+hcb_chi_mil = {
+	if = {
+		limit = {
+			1037 = {
+				fcb_build_here = yes
+			}
+		}
+		1037 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1037 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1037"
+		}
+	}
+	else_if = {
+		limit = {
+			1041 = {
+				fcb_build_here = yes
+			}
+		}
+		1041 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1041 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1041"
+		}
+	}
+	else_if = {
+		limit = {
+			744 = {
+				fcb_build_here = yes
+			}
+		}
+		744 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				744 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 744"
+		}
+	}
+	else_if = {
+		limit = {
+			605 = {
+				fcb_build_here = yes
+			}
+		}
+		605 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				605 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 605"
+		}
+	}
+	else_if = {
+		limit = {
+			620 = {
+				fcb_build_here = yes
+			}
+		}
+		620 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				620 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 620"
+		}
+	}
+	else_if = {
+		limit = {
+			602 = {
+				fcb_build_here = yes
+			}
+		}
+		602 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				602 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 602"
+		}
+	}
+	else_if = {
+		limit = {
+			750 = {
+				fcb_build_here = yes
+			}
+		}
+		750 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				750 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 750"
+		}
+	}
+	else_if = {
+		limit = {
+			1036 = {
+				fcb_build_here = yes
+			}
+		}
+		1036 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1036 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1036"
+		}
+	}
+	else_if = {
+		limit = {
+			603 = {
+				fcb_build_here = yes
+			}
+		}
+		603 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				603 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 603"
+		}
+	}
+	else_if = {
+		limit = {
+			748 = {
+				fcb_build_here = yes
+			}
+		}
+		748 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				748 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 748"
+		}
+	}
+	else_if = {
+		limit = {
+			751 = {
+				fcb_build_here = yes
+			}
+		}
+		751 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				751 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 751"
+		}
+	}
+	else_if = {
+		limit = {
+			752 = {
+				fcb_build_here = yes
+			}
+		}
+		752 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				752 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 752"
+		}
+	}
+	else_if = {
+		limit = {
+			600 = {
+				fcb_build_here = yes
+			}
+		}
+		600 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				600 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 600"
+		}
+	}
+	else_if = {
+		limit = {
+			607 = {
+				fcb_build_here = yes
+			}
+		}
+		607 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				607 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 607"
+		}
+	}
+	else_if = {
+		limit = {
+			749 = {
+				fcb_build_here = yes
+			}
+		}
+		749 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				749 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 749"
+		}
+	}
+	else_if = {
+		limit = {
+			606 = {
+				fcb_build_here = yes
+			}
+		}
+		606 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				606 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 606"
+		}
+	}
+	else_if = {
+		limit = {
+			595 = {
+				fcb_build_here = yes
+			}
+		}
+		595 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				595 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 595"
+		}
+	}
+	else_if = {
+		limit = {
+			596 = {
+				fcb_build_here = yes
+			}
+		}
+		596 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				596 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 596"
+		}
+	}
+	else_if = {
+		limit = {
+			1035 = {
+				fcb_build_here = yes
+			}
+		}
+		1035 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1035 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1035"
+		}
+	}
+	else_if = {
+		limit = {
+			1034 = {
+				fcb_build_here = yes
+			}
+		}
+		1034 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1034 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1034"
+		}
+	}
+	else_if = {
+		limit = {
+			598 = {
+				fcb_build_here = yes
+			}
+		}
+		598 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				598 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 598"
+		}
+	}
+	else_if = {
+		limit = {
+			613 = {
+				fcb_build_here = yes
+			}
+		}
+		613 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				613 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 613"
+		}
+	}
+	else_if = {
+		limit = {
+			597 = {
+				fcb_build_here = yes
+			}
+		}
+		597 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				597 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 597"
+		}
+	}
+	else_if = {
+		limit = {
+			1038 = {
+				fcb_build_here = yes
+			}
+		}
+		1038 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1038 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1038"
+		}
+	}
+	else_if = {
+		limit = {
+			614 = {
+				fcb_build_here = yes
+			}
+		}
+		614 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				614 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 614"
+		}
+	}
+	else_if = {
+		limit = {
+			743 = {
+				fcb_build_here = yes
+			}
+		}
+		743 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				743 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 743"
+		}
+	}
+	else_if = {
+		limit = {
+			608 = {
+				fcb_build_here = yes
+			}
+		}
+		608 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				608 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 608"
+		}
+	}
+	else_if = {
+		limit = {
+			1039 = {
+				fcb_build_here = yes
+			}
+		}
+		1039 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1039 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1039"
+		}
+	}
+	else_if = {
+		limit = {
+			622 = {
+				fcb_build_here = yes
+			}
+		}
+		622 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				622 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 622"
+		}
+	}
+	else_if = {
+		limit = {
+			1032 = {
+				fcb_build_here = yes
+			}
+		}
+		1032 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1032 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1032"
+		}
+	}
+	else_if = {
+		limit = {
+			1046 = {
+				fcb_build_here = yes
+			}
+		}
+		1046 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				1046 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 1046"
+		}
+	}
+	else_if = {
+		limit = {
+			325 = {
+				fcb_build_here = yes
+			}
+		}
+		325 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				325 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 325"
+		}
+	}
+	else_if = {
+		limit = {
+			747 = {
+				fcb_build_here = yes
+			}
+		}
+		747 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				747 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 747"
+		}
+	}
+	else_if = {
+		limit = {
+			594 = {
+				fcb_build_here = yes
+			}
+		}
+		594 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				594 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 594"
+		}
+	}
+	else_if = {
+		limit = {
+			593 = {
+				fcb_build_here = yes
+			}
+		}
+		593 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				593 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 593"
+		}
+	}
+	else_if = {
+		limit = {
+			592 = {
+				fcb_build_here = yes
+			}
+		}
+		592 = {
+			add_building_construction = { type = arms_factory level = 1 instant_build = no }
+		}
+		if = {
+			limit = {
+				592 = {
+					fcb_queued_in_state = yes
+				}
+			}
+			add_to_variable = { fcb_orders = 1 }
+			add_to_variable = { fcb_mils = 1 }
+			log = "HCB | [ROOT.GetTag] | Queued arms_factory in 592"
+		}
+	}
+}
+hcb_chi_build = {
+	set_temp_variable = { fcb_busy = 0 }
+	if = {
+		limit = {
+			1037 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			1041 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			744 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			605 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			620 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			602 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			750 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			1036 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			603 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			748 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			751 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			752 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			600 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			607 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			749 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			606 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			595 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			596 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			1035 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			1034 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			598 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			613 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			597 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			1038 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			614 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			743 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			608 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			1039 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			622 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			1032 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			1046 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			325 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			747 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			594 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			593 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			592 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				fcb_queued_in_state = yes
+			}
+		}
+		add_to_temp_variable = { fcb_busy = 1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				AND = {
+					check_variable = { fcb_busy < 2 }
+					num_of_civilian_factories_available_for_projects > 0
+				}
+				AND = {
+					check_variable = { fcb_busy < 3 }
+					num_of_civilian_factories_available_for_projects > 15
+				}
+				AND = {
+					check_variable = { fcb_busy < 4 }
+					num_of_civilian_factories_available_for_projects > 30
+				}
+				AND = {
+					check_variable = { fcb_busy < 5 }
+					num_of_civilian_factories_available_for_projects > 45
+				}
+			}
+		}
+		hcb_chi_mil = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_politics }
+			NOT = { has_country_flag = fcb_next_slot }
+			has_political_power > 249.999
+			num_of_available_civilian_factories > 0
+			check_variable = { fcb_busy = 0 }
+			NOT = { any_owned_state = { is_core_of = ROOT is_fully_controlled_by = ROOT free_building_slots = { building = arms_factory size > 0 } } }
+		}
+		if = {
+			limit = {
+				any_owned_state = {
+					is_core_of = ROOT
+					is_fully_controlled_by = ROOT
+					NOT = { has_state_flag = infrastructure_building_slot_flag }
+					free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+					free_building_slots = { building = infrastructure size < 1 }
+				}
+			}
+			set_temp_variable = { fcb_survey_before = 0 }
+			every_owned_state = {
+				limit = {
+					has_state_flag = infrastructure_building_slot_flag
+				}
+				add_to_temp_variable = { fcb_survey_before = 1 }
+			}
+			if = {
+				limit = {
+					OR = {
+						has_political_power > 249.999
+						AND = {
+							NOT = { has_country_flag = fcb_reserve }
+							has_political_power > 99.999
+						}
+					}
+				}
+				set_temp_variable = { fcb_debit = political_power }
+				set_temp_variable = { fcb_before_cutoff = political_power }
+				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
+				activate_decision = infrastructure_building_slot
+				set_temp_variable = { fcb_survey_after = 0 }
+				every_owned_state = {
+					limit = {
+						has_state_flag = infrastructure_building_slot_flag
+					}
+					add_to_temp_variable = { fcb_survey_after = 1 }
+				}
+				if = {
+					limit = {
+						check_variable = { fcb_survey_after > fcb_survey_before }
+					}
+					set_temp_variable = { fcb_balance_now = political_power }
+					if = {
+						limit = {
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
+						}
+						add_political_power = -100
+					}
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
+					set_variable = { fcb_last_action = 23 }
+					set_country_flag = { flag = fcb_next_slot value = 1 days = 32 }
+					add_to_variable = { fcb_initiatives = 1 }
+					log = "FCB | Policy infrastructure_building_slot | cost 100"
+				}
+				else = {
+					set_country_flag = fcb_off_politics
+					set_country_flag = fcb_policy_error
+					log = "FCB | No confirmation for infrastructure_building_slot | political spending paused"
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = fcb_infra_review }
+				check_variable = { fcb_infra < 12 }
+			}
+			if = {
+				limit = {
+					1037 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1037 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1037"
+			}
+			else_if = {
+				limit = {
+					1041 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1041 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1041"
+			}
+			else_if = {
+				limit = {
+					744 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				744 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 744"
+			}
+			else_if = {
+				limit = {
+					605 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				605 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 605"
+			}
+			else_if = {
+				limit = {
+					620 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				620 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 620"
+			}
+			else_if = {
+				limit = {
+					602 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				602 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 602"
+			}
+			else_if = {
+				limit = {
+					750 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				750 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 750"
+			}
+			else_if = {
+				limit = {
+					1036 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1036 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1036"
+			}
+			else_if = {
+				limit = {
+					603 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				603 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 603"
+			}
+			else_if = {
+				limit = {
+					748 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				748 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 748"
+			}
+			else_if = {
+				limit = {
+					751 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				751 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 751"
+			}
+			else_if = {
+				limit = {
+					752 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				752 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 752"
+			}
+			else_if = {
+				limit = {
+					600 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				600 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 600"
+			}
+			else_if = {
+				limit = {
+					607 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				607 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 607"
+			}
+			else_if = {
+				limit = {
+					749 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				749 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 749"
+			}
+			else_if = {
+				limit = {
+					606 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				606 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 606"
+			}
+			else_if = {
+				limit = {
+					595 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				595 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 595"
+			}
+			else_if = {
+				limit = {
+					596 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				596 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 596"
+			}
+			else_if = {
+				limit = {
+					1035 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1035 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1035"
+			}
+			else_if = {
+				limit = {
+					1034 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1034 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1034"
+			}
+			else_if = {
+				limit = {
+					598 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				598 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 598"
+			}
+			else_if = {
+				limit = {
+					613 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				613 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 613"
+			}
+			else_if = {
+				limit = {
+					597 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				597 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 597"
+			}
+			else_if = {
+				limit = {
+					1038 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1038 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1038"
+			}
+			else_if = {
+				limit = {
+					614 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				614 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 614"
+			}
+			else_if = {
+				limit = {
+					743 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				743 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 743"
+			}
+			else_if = {
+				limit = {
+					608 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				608 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 608"
+			}
+			else_if = {
+				limit = {
+					1039 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1039 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1039"
+			}
+			else_if = {
+				limit = {
+					622 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				622 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 622"
+			}
+			else_if = {
+				limit = {
+					1032 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1032 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1032"
+			}
+			else_if = {
+				limit = {
+					1046 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				1046 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 1046"
+			}
+			else_if = {
+				limit = {
+					325 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				325 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 325"
+			}
+			else_if = {
+				limit = {
+					747 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				747 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 747"
+			}
+			else_if = {
+				limit = {
+					594 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				594 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 594"
+			}
+			else_if = {
+				limit = {
+					593 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				593 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 593"
+			}
+			else_if = {
+				limit = {
+					592 = {
+						is_owned_by = ROOT
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						NOT = { has_state_flag = infrastructure_building_slot_flag }
+						free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+						infrastructure < 5
+						free_building_slots = { building = infrastructure size > 0 include_constructions = yes }
+						can_construct_building = infrastructure
+					}
+				}
+				592 = {
+					add_building_construction = { type = infrastructure level = 1 instant_build = no }
+				}
+				set_country_flag = { flag = fcb_infra_review value = 1 days = 30 }
+				add_to_variable = { fcb_infra = 1 }
+				log = "HCB | [ROOT.GetTag] | Requested infrastructure in 592"
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_orders > 2 }
+		}
+		set_country_flag = { flag = fcb_construction_cooldown value = 1 days = 5 }
+	}
+}
+hcb_chi_industry = {
+	if = {
+		limit = {
+			num_of_military_factories > fcb_demand
+			num_of_available_military_factories > 0
+			NOT = { has_country_flag = fcb_production_cooldown }
+		}
+		if = {
+			limit = {
+				check_variable = { fcb_batch = 0 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 3
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 3
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 4
+						}
+						add_to_variable = { fcb_demand = 4 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x4"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 4
+						}
+						add_to_variable = { fcb_demand = 4 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x4"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 4
+						}
+						add_to_variable = { fcb_demand = 4 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x4"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 4
+						}
+						add_to_variable = { fcb_demand = 4 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x4"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 2
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 3
+						}
+						add_to_variable = { fcb_demand = 3 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x3"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 3
+						}
+						add_to_variable = { fcb_demand = 3 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x3"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 3
+						}
+						add_to_variable = { fcb_demand = 3 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x3"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 3
+						}
+						add_to_variable = { fcb_demand = 3 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x3"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 1
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x2"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 1 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 0
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = tech_support
+						}
+						add_equipment_production = {
+							equipment = { type = support_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested support_equipment_1 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 2 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 1
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 1
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x2"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 3 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 1
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 1
+					}
+					if = {
+						limit = {
+							has_tech = artillery4
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_3 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_3 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = artillery1
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_2 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_2 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = gw_artillery
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_1 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_1 x2"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = artillery4
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = artillery1
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = gw_artillery
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_1 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 4 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 1
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 1
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x2"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 5 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 0
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = antiair5
+						}
+						add_equipment_production = {
+							equipment = { type = anti_air_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested anti_air_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = antiair2
+						}
+						add_equipment_production = {
+							equipment = { type = anti_air_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested anti_air_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = interwar_antiair
+						}
+						add_equipment_production = {
+							equipment = { type = anti_air_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested anti_air_equipment_1 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 6 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 2
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 2
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 3
+						}
+						add_to_variable = { fcb_demand = 3 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x3"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 3
+						}
+						add_to_variable = { fcb_demand = 3 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x3"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 3
+						}
+						add_to_variable = { fcb_demand = 3 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x3"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 3
+						}
+						add_to_variable = { fcb_demand = 3 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x3"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 1
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x2"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 7 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 0
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = tech_support
+						}
+						add_equipment_production = {
+							equipment = { type = support_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested support_equipment_1 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 8 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 0
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = artillery4
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = artillery1
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = gw_artillery
+						}
+						add_equipment_production = {
+							equipment = { type = artillery_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested artillery_equipment_1 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 9 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 1
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 1
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x2"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 10 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 0
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = antiair5
+						}
+						add_equipment_production = {
+							equipment = { type = anti_air_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested anti_air_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = antiair2
+						}
+						add_equipment_production = {
+							equipment = { type = anti_air_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested anti_air_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = interwar_antiair
+						}
+						add_equipment_production = {
+							equipment = { type = anti_air_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested anti_air_equipment_1 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 11 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 1
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 1
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x2"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 2
+						}
+						add_to_variable = { fcb_demand = 2 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x2"
+					}
+				}
+				else_if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = advanced_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_3 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_3 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = improved_infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_2 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_2 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons1
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_1 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = infantry_weapons
+						}
+						add_equipment_production = {
+							equipment = { type = infantry_equipment_0 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested infantry_equipment_0 x1"
+					}
+				}
+				add_to_variable = { fcb_batch = 1 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { fcb_batch = 12 }
+			}
+			add_to_variable = { fcb_waiting = 1 }
+			if = {
+				limit = {
+					OR = {
+						num_of_available_military_factories > 0
+						check_variable = { fcb_waiting > 20 }
+					}
+				}
+				if = {
+					limit = {
+						num_of_available_military_factories > 0
+					}
+					if = {
+						limit = {
+							has_tech = motorised_infantry
+						}
+						add_equipment_production = {
+							equipment = { type = motorized_equipment_1 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested motorized_equipment_1 x1"
+					}
+					else_if = {
+						limit = {
+							has_tech = tech_trucks
+						}
+						add_equipment_production = {
+							equipment = { type = motorized_equipment_0 creator = "CHI" }
+							requested_factories = 1
+						}
+						add_to_variable = { fcb_demand = 1 }
+						add_to_variable = { fcb_lines = 1 }
+						log = "HCB | [ROOT.GetTag] | Requested motorized_equipment_0 x1"
+					}
+				}
+				set_variable = { fcb_batch = 6 }
+				set_variable = { fcb_waiting = 0 }
+				set_country_flag = { flag = fcb_production_cooldown value = 1 days = 3 }
+			}
+		}
+	}
+}
+hcb_chi_shipping = {
+	if = {
+		limit = {
+			num_of_available_naval_factories > 0
+			NOT = { has_country_flag = fcb_dock_lock }
+			check_variable = { fcb_convoys < 16 }
+		}
+		if = {
+			limit = {
+				num_of_available_naval_factories > 2
+			}
+			add_equipment_production = {
+				equipment = { type = convoy_1 creator = "CHI" }
+				amount = 10
+				requested_factories = 3
+			}
+			add_to_variable = { fcb_convoys = 1 }
+			set_country_flag = { flag = fcb_dock_lock value = 1 days = 150 }
+			log = "HCB | [ROOT.GetTag] | Requested convoy run x10 with 3 yards"
+		}
+		else_if = {
+			limit = {
+				num_of_available_naval_factories > 1
+			}
+			add_equipment_production = {
+				equipment = { type = convoy_1 creator = "CHI" }
+				amount = 10
+				requested_factories = 2
+			}
+			add_to_variable = { fcb_convoys = 1 }
+			set_country_flag = { flag = fcb_dock_lock value = 1 days = 150 }
+			log = "HCB | [ROOT.GetTag] | Requested convoy run x10 with 2 yards"
+		}
+		else_if = {
+			limit = {
+				num_of_available_naval_factories > 0
+			}
+			add_equipment_production = {
+				equipment = { type = convoy_1 creator = "CHI" }
+				amount = 10
+				requested_factories = 1
+			}
+			add_to_variable = { fcb_convoys = 1 }
+			set_country_flag = { flag = fcb_dock_lock value = 1 days = 150 }
+			log = "HCB | [ROOT.GetTag] | Requested convoy run x10 with 1 yards"
+		}
+	}
+}
+hcb_chi_day = {
+	add_to_variable = { fcb_heartbeat = 1 }
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_focus }
+		}
+		hcb_chi_focus = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_foreign }
+		}
+		hcb_chi_foreign = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_contacts }
+		}
+		hcb_chi_contacts = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_science }
+		}
+		hcb_research = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_politics }
+			NOT = { has_country_flag = fcb_policy_check }
+		}
+		hcb_chi_policy = yes
+		set_country_flag = { flag = fcb_policy_check value = 1 days = 3 }
+	}
+	if = {
+		limit = {
+			has_country_flag = fcb_agency_on
+		}
+		fcb_agency_day = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_build }
+			NOT = { has_country_flag = fcb_construction_cooldown }
+		}
+		hcb_chi_build = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_lines }
+		}
+		hcb_chi_industry = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_off_docks }
+		}
+		hcb_chi_shipping = yes
+	}
+	if = {
+		limit = {
+			check_variable = { fcb_heartbeat = 1 }
+		}
+		log = "HCB | [ROOT.GetTag] | First daily tick"
+	}
+}

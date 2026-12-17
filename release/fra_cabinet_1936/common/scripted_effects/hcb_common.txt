@@ -1,0 +1,169 @@
+hcb_init = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = fcb_initialized }
+		}
+		set_country_flag = fcb_initialized
+		set_variable = { fcb_work = 0 }
+		set_variable = { fcb_span = 0 }
+		set_variable = { fcb_days = 0 }
+		set_variable = { fcb_spent_days = 0 }
+		set_variable = { fcb_skips = 0 }
+		set_variable = { fcb_fcount = 0 }
+		set_variable = { fcb_rcount = 0 }
+		set_variable = { fcb_labs = 0 }
+		set_variable = { fcb_manual_labs = 0 }
+		set_variable = { fcb_orders = 0 }
+		set_variable = { fcb_civs = 0 }
+		set_variable = { fcb_mils = 0 }
+		set_variable = { fcb_lines = 0 }
+		set_variable = { fcb_convoys = 0 }
+		set_variable = { fcb_escorts = 0 }
+		set_variable = { fcb_batch = 0 }
+		set_variable = { fcb_waiting = 0 }
+		set_variable = { fcb_paid = 0 }
+		set_variable = { fcb_heartbeat = 0 }
+		set_variable = { fcb_current_status = 0 }
+		set_variable = { fcb_last_action = 0 }
+		set_variable = { fcb_initiatives = 0 }
+		set_variable = { fcb_entries = 0 }
+		set_variable = { fcb_infra = 0 }
+		set_variable = { fcb_envoy = 0 }
+		set_variable = { fcb_visits = 0 }
+		set_variable = { fcb_riken_civs = 0 }
+		set_variable = { fcb_task1 = 0 }
+		set_variable = { fcb_task2 = 0 }
+		set_variable = { fcb_task3 = 0 }
+		set_variable = { fcb_task4 = 0 }
+		set_variable = { fcb_task5 = 0 }
+		set_variable = { fcb_task6 = 0 }
+		set_variable = { fcb_task7 = 0 }
+		set_variable = { fcb_task8 = 0 }
+		set_variable = { fcb_demand = num_of_military_factories }
+		subtract_from_variable = { fcb_demand = num_of_available_military_factories }
+		clamp_variable = { var = fcb_demand min = 0 max = 9999 }
+	}
+}
+hcb_release_focus = {
+	if = {
+		limit = {
+			has_country_flag = fcb_trial_lock
+		}
+		clr_country_flag = SOV_paranoia_do_not_cancel_focus_flag
+		clr_country_flag = fcb_trial_lock
+	}
+	if = {
+		limit = {
+			has_country_flag = fcb_reorg_lock
+		}
+		remove_ideas = SOV_military_reorganization_ns
+		clr_country_flag = fcb_reorg_lock
+	}
+}
+hcb_end_contacts = {
+	if = {
+		limit = {
+			check_variable = { fcb_envoy = 1 }
+		}
+		if = {
+			limit = {
+				SOV = {
+					exists = yes
+				}
+			}
+			diplomatic_relation = {
+				country = SOV
+				relation = improve_relation
+				active = no
+			}
+		}
+		log = "HCB | [ROOT.GetTag] | Ended outreach to SOV"
+		set_variable = { fcb_envoy = 0 }
+		clr_country_flag = fcb_envoy_term
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_envoy = 2 }
+		}
+		if = {
+			limit = {
+				ENG = {
+					exists = yes
+				}
+			}
+			diplomatic_relation = {
+				country = ENG
+				relation = improve_relation
+				active = no
+			}
+		}
+		log = "HCB | [ROOT.GetTag] | Ended outreach to ENG"
+		set_variable = { fcb_envoy = 0 }
+		clr_country_flag = fcb_envoy_term
+	}
+	else_if = {
+		limit = {
+			check_variable = { fcb_envoy = 3 }
+		}
+		if = {
+			limit = {
+				USA = {
+					exists = yes
+				}
+			}
+			diplomatic_relation = {
+				country = USA
+				relation = improve_relation
+				active = no
+			}
+		}
+		log = "HCB | [ROOT.GetTag] | Ended outreach to USA"
+		set_variable = { fcb_envoy = 0 }
+		clr_country_flag = fcb_envoy_term
+	}
+}
+hcb_pause = {
+	clr_country_flag = fcb_running
+	fcb_agency_release = yes
+	hcb_release_focus = yes
+	hcb_end_contacts = yes
+	log = "HCB | [ROOT.GetTag] | Paused"
+}
+hcb_start = {
+	hcb_init = yes
+	clr_country_flag = fcb_off_focus
+	clr_country_flag = fcb_off_science
+	clr_country_flag = fcb_off_build
+	clr_country_flag = fcb_off_lines
+	clr_country_flag = fcb_off_docks
+	clr_country_flag = fcb_off_politics
+	clr_country_flag = fcb_off_foreign
+	clr_country_flag = fcb_off_contacts
+	clr_country_flag = fcb_focus_error
+	clr_country_flag = fcb_policy_error
+	clr_country_flag = fcb_science_error
+	clr_country_flag = fcb_recruit_error
+	clr_country_flag = fcb_off_recruit
+	if = {
+		limit = {
+			has_dlc = "La Resistance"
+		}
+		fcb_agency_enable = yes
+	}
+	set_country_flag = fcb_running
+	log = "HCB | [ROOT.GetTag] | Full cabinet enabled"
+}
+hcb_light = {
+	hcb_init = yes
+	set_country_flag = fcb_off_foreign
+	set_country_flag = fcb_off_politics
+	set_country_flag = fcb_off_lines
+	set_country_flag = fcb_off_docks
+	set_country_flag = fcb_off_contacts
+	clr_country_flag = fcb_off_science
+	clr_country_flag = fcb_off_focus
+	clr_country_flag = fcb_off_build
+	clr_country_flag = fcb_agency_on
+	set_country_flag = fcb_running
+	log = "HCB | [ROOT.GetTag] | Domestic planning only"
+}

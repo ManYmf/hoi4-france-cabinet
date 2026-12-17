@@ -318,7 +318,7 @@ def science_code(tech):
         year = int(rule.get("start_year", 1936))
         opt = [neg(tech_done(tid)), neg(researching(tid))]
         if year > 1936:
-            opt.append(f"date > {year - 1}.12.31")
+            opt.append(neg(f"date < {year}.1.1"))
         parents = [
             k for k, v in tech.items() if any(p.get("leads_to_tech") == tid for p in v.all("path"))
         ]

@@ -1,0 +1,1458 @@
+hcb_sov_route = {
+	NOT = { has_completed_focus = SOV_the_left_opposition }
+	NOT = { has_completed_focus = SOV_the_right_opposition }
+	NOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+}
+hcb_sov_manual = {
+	OR = {
+		AND = { NOT = { has_completed_focus = SOV_infrastructure_effort_nsb } focus_progress = { focus = SOV_infrastructure_effort_nsb progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_heavy_industry } focus_progress = { focus = SOV_heavy_industry progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_finish_the_five_year_plan } focus_progress = { focus = SOV_finish_the_five_year_plan progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_improve_railway_network } focus_progress = { focus = SOV_improve_railway_network progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_third_five_year_plan } focus_progress = { focus = SOV_third_five_year_plan progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reorganize_the_pc_of_heavy_industry } focus_progress = { focus = SOV_reorganize_the_pc_of_heavy_industry progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_industrial_modernization } focus_progress = { focus = SOV_industrial_modernization progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_increase_state_reserves } focus_progress = { focus = SOV_increase_state_reserves progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_shift_to_armaments_production } focus_progress = { focus = SOV_shift_to_armaments_production progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_optimize_production_lines } focus_progress = { focus = SOV_optimize_production_lines progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_steel_casting_industry } focus_progress = { focus = SOV_steel_casting_industry progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_synthetic_rubber } focus_progress = { focus = SOV_synthetic_rubber progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_oil_production } focus_progress = { focus = SOV_oil_production progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_restoration_and_development } focus_progress = { focus = SOV_restoration_and_development progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_fourth_five_year_plan } focus_progress = { focus = SOV_fourth_five_year_plan progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_found_the_comecon } focus_progress = { focus = SOV_found_the_comecon progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_common_economic_space_initiative } focus_progress = { focus = SOV_the_common_economic_space_initiative progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_found_the_warsaw_pact } focus_progress = { focus = SOV_found_the_warsaw_pact progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_no_time_for_peace } focus_progress = { focus = SOV_no_time_for_peace progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_national_specialists } focus_progress = { focus = SOV_national_specialists progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_foreign_experts } focus_progress = { focus = SOV_foreign_experts progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_eastern_development } focus_progress = { focus = SOV_eastern_development progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_develop_the_urals } focus_progress = { focus = SOV_develop_the_urals progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_ussr_academy_of_sciences } focus_progress = { focus = SOV_the_ussr_academy_of_sciences progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_national_academies_of_sciences } focus_progress = { focus = SOV_national_academies_of_sciences progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_transformation_of_nature } focus_progress = { focus = SOV_transformation_of_nature progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_transformation_of_nature_alt } focus_progress = { focus = SOV_transformation_of_nature_alt progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_transpolar_flights } focus_progress = { focus = SOV_transpolar_flights progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_expand_the_aircraft_industry } focus_progress = { focus = SOV_expand_the_aircraft_industry progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_modernize_aircraft_facilities } focus_progress = { focus = SOV_modernize_aircraft_facilities progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_merge_aircraft_plants } focus_progress = { focus = SOV_merge_aircraft_plants progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_found_the_jet_institute } focus_progress = { focus = SOV_found_the_jet_institute progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_increase_aircraft_production } focus_progress = { focus = SOV_increase_aircraft_production progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_foster_flying_clubs } focus_progress = { focus = SOV_foster_flying_clubs progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_women_in_aviation } focus_progress = { focus = SOV_women_in_aviation progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_raskovas_aviation_group } focus_progress = { focus = SOV_raskovas_aviation_group progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_intensify_pilot_training_program } focus_progress = { focus = SOV_intensify_pilot_training_program progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_expand_aviation_institutes } focus_progress = { focus = SOV_expand_aviation_institutes progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_ground_support } focus_progress = { focus = SOV_ground_support progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_long_range_aircraft } focus_progress = { focus = SOV_long_range_aircraft progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_modern_war_in_the_skies } focus_progress = { focus = SOV_the_modern_war_in_the_skies progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_expand_the_red_fleet } focus_progress = { focus = SOV_expand_the_red_fleet progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reinforce_western_naval_bases } focus_progress = { focus = SOV_reinforce_western_naval_bases progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reinforce_northern_naval_bases } focus_progress = { focus = SOV_reinforce_northern_naval_bases progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reinforce_southern_naval_bases } focus_progress = { focus = SOV_reinforce_southern_naval_bases progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reinforce_eastern_naval_bases } focus_progress = { focus = SOV_reinforce_eastern_naval_bases progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_expand_shipbuilding_plants } focus_progress = { focus = SOV_expand_shipbuilding_plants progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_merge_naval_plants } focus_progress = { focus = SOV_merge_naval_plants progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_pc_of_the_ussr_navy } focus_progress = { focus = SOV_pc_of_the_ussr_navy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_surface_warfare } focus_progress = { focus = SOV_surface_warfare progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_submarine_warfare } focus_progress = { focus = SOV_submarine_warfare progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_offensive_maritime_strategy } focus_progress = { focus = SOV_offensive_maritime_strategy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_an_oceangoing_navy } focus_progress = { focus = SOV_an_oceangoing_navy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_mine_warfare } focus_progress = { focus = SOV_mine_warfare progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_long_range_raiders } focus_progress = { focus = SOV_long_range_raiders progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_advanced_maneuvers } focus_progress = { focus = SOV_advanced_maneuvers progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_expand_the_morskaya_aviatsiya } focus_progress = { focus = SOV_expand_the_morskaya_aviatsiya progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_naval_infantry } focus_progress = { focus = SOV_naval_infantry progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_found_the_pcdi } focus_progress = { focus = SOV_found_the_pcdi progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_pc_of_mechanical_engineering } focus_progress = { focus = SOV_pc_of_mechanical_engineering progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_superior_war_machines } focus_progress = { focus = SOV_superior_war_machines progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_means_to_wage_war } focus_progress = { focus = SOV_the_means_to_wage_war progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_soviet_artillery } focus_progress = { focus = SOV_soviet_artillery progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_pc_of_mortar_armament } focus_progress = { focus = SOV_pc_of_mortar_armament progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_development_of_tankograd } focus_progress = { focus = SOV_development_of_tankograd progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_merge_tank_and_materiel_plants } focus_progress = { focus = SOV_merge_tank_and_materiel_plants progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_strengthen_the_mobilization_plan } focus_progress = { focus = SOV_strengthen_the_mobilization_plan progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_military_engineering_university } focus_progress = { focus = SOV_military_engineering_university progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_leningrad_polytechnical_institute } focus_progress = { focus = SOV_leningrad_polytechnical_institute progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_soviet_atomic_bomb_project } focus_progress = { focus = SOV_soviet_atomic_bomb_project progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_move_industry_to_the_urals } focus_progress = { focus = SOV_move_industry_to_the_urals progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_road_of_life } focus_progress = { focus = SOV_the_road_of_life progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_molotov_line } focus_progress = { focus = SOV_the_molotov_line progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_improve_the_stalin_line } focus_progress = { focus = SOV_improve_the_stalin_line progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_defense_of_moscow } focus_progress = { focus = SOV_the_defense_of_moscow progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_impregnable_forts } focus_progress = { focus = SOV_impregnable_forts progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_protect_the_white_sea_baltic_canal } focus_progress = { focus = SOV_protect_the_white_sea_baltic_canal progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_far_east_fortification } focus_progress = { focus = SOV_far_east_fortification progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_restore_cossack_units } focus_progress = { focus = SOV_restore_cossack_units progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_cohesion_first } focus_progress = { focus = SOV_cohesion_first progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_rehabilitated_military } focus_progress = { focus = SOV_rehabilitated_military progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_military_reorganization } focus_progress = { focus = SOV_military_reorganization progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_desperate_measures } focus_progress = { focus = SOV_desperate_measures progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_an_adaptable_army } focus_progress = { focus = SOV_an_adaptable_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_lessons_of_war } focus_progress = { focus = SOV_lessons_of_war progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_penal_battalions } focus_progress = { focus = SOV_penal_battalions progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_organization_of_the_partisans } focus_progress = { focus = SOV_organization_of_the_partisans progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_smersh } focus_progress = { focus = SOV_smersh progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_barrier_troops } focus_progress = { focus = SOV_barrier_troops progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_experts_in_camouflage } focus_progress = { focus = SOV_experts_in_camouflage progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_keep_commissars_organization } focus_progress = { focus = SOV_keep_commissars_organization progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_adjoined_battle_priests } focus_progress = { focus = SOV_adjoined_battle_priests progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_swap_to_political_advisors } focus_progress = { focus = SOV_swap_to_political_advisors progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_glory_of_the_red_army } focus_progress = { focus = SOV_the_glory_of_the_red_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_glory_of_the_red_army_alt } focus_progress = { focus = SOV_the_glory_of_the_red_army_alt progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_path_of_marxism_leninism } focus_progress = { focus = SOV_the_path_of_marxism_leninism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_centre } focus_progress = { focus = SOV_the_centre progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_socialism_in_one_country } focus_progress = { focus = SOV_socialism_in_one_country progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_stalin_constitution } focus_progress = { focus = SOV_the_stalin_constitution progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_zinovyevite_terrorist_center } focus_progress = { focus = SOV_the_zinovyevite_terrorist_center progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_secure_the_administration } focus_progress = { focus = SOV_secure_the_administration progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_collectivization_process } focus_progress = { focus = SOV_the_collectivization_process progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_anti_soviet_trotskyist_center } focus_progress = { focus = SOV_the_anti_soviet_trotskyist_center progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_workers_dictatorship } focus_progress = { focus = SOV_the_workers_dictatorship progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_organization_centralization_discipline } focus_progress = { focus = SOV_organization_centralization_discipline progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_war_economy } focus_progress = { focus = SOV_war_economy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_military_conspiracy } focus_progress = { focus = SOV_the_military_conspiracy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_bloc_of_rights_and_trotskyites } focus_progress = { focus = SOV_the_bloc_of_rights_and_trotskyites progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_behead_the_snake } focus_progress = { focus = SOV_behead_the_snake progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_stalins_cult_of_personality } focus_progress = { focus = SOV_stalins_cult_of_personality progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_they_will_know_fear } focus_progress = { focus = SOV_they_will_know_fear progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_inheritor_of_the_mantle_of_lenin } focus_progress = { focus = SOV_inheritor_of_the_mantle_of_lenin progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_brilliant_genius } focus_progress = { focus = SOV_brilliant_genius progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_faithful_servant_of_lenin } focus_progress = { focus = SOV_the_faithful_servant_of_lenin progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_ban_excessive_hero_worship } focus_progress = { focus = SOV_ban_excessive_hero_worship progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_leader_of_the_party_and_the_people } focus_progress = { focus = SOV_leader_of_the_party_and_the_people progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_great_commander } focus_progress = { focus = SOV_great_commander progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_architect_of_communism } focus_progress = { focus = SOV_architect_of_communism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_father_of_nations } focus_progress = { focus = SOV_father_of_nations progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_freedom_of_debate_unity_of_action } focus_progress = { focus = SOV_freedom_of_debate_unity_of_action progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_construction_of_communism } focus_progress = { focus = SOV_the_construction_of_communism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_left_opposition } focus_progress = { focus = SOV_the_left_opposition progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_fourth_international } focus_progress = { focus = SOV_the_fourth_international progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_bring_old_trotskyists_back } focus_progress = { focus = SOV_bring_old_trotskyists_back progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_organize_the_wreckers } focus_progress = { focus = SOV_organize_the_wreckers progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_integrate_smirnovs_bloc } focus_progress = { focus = SOV_integrate_smirnovs_bloc progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_left_eliminate_right } focus_progress = { focus = SOV_left_eliminate_right progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_committee_in_exile } focus_progress = { focus = SOV_committee_in_exile progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_approach_tukhachevsky } focus_progress = { focus = SOV_approach_tukhachevsky progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_approach_primakov } focus_progress = { focus = SOV_approach_primakov progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_funds_for_the_cause } focus_progress = { focus = SOV_funds_for_the_cause progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_left_opposition_coup } focus_progress = { focus = SOV_left_opposition_coup progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_vanguard_of_the_true_revolution } focus_progress = { focus = SOV_the_vanguard_of_the_true_revolution progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_long_live_the_workers_government } focus_progress = { focus = SOV_long_live_the_workers_government progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_left_purges } focus_progress = { focus = SOV_left_purges progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_builder_of_the_red_army } focus_progress = { focus = SOV_the_builder_of_the_red_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reigniting_the_revolutionary_spirit } focus_progress = { focus = SOV_reigniting_the_revolutionary_spirit progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_permanent_revolution } focus_progress = { focus = SOV_the_permanent_revolution progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_depoliticize_the_military } focus_progress = { focus = SOV_depoliticize_the_military progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_system_decentralization } focus_progress = { focus = SOV_system_decentralization progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_strengthen_heavy_industry } focus_progress = { focus = SOV_strengthen_heavy_industry progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_a_global_class_struggle } focus_progress = { focus = SOV_a_global_class_struggle progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_all_power_to_the_soviets } focus_progress = { focus = SOV_all_power_to_the_soviets progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_regional_development } focus_progress = { focus = SOV_regional_development progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_autonomous_soviet_republics } focus_progress = { focus = SOV_autonomous_soviet_republics progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_international_union_of_soviet_republics } focus_progress = { focus = SOV_international_union_of_soviet_republics progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_onslaught_on_colonialism } focus_progress = { focus = SOV_the_onslaught_on_colonialism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_carry_revolution_east } focus_progress = { focus = SOV_carry_revolution_east progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_end_of_the_imperialist_era } focus_progress = { focus = SOV_the_end_of_the_imperialist_era progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_right_opposition } focus_progress = { focus = SOV_the_right_opposition progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_need_for_policy_changes } focus_progress = { focus = SOV_the_need_for_policy_changes progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reverse_the_collectivization_process } focus_progress = { focus = SOV_reverse_the_collectivization_process progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_organize_uprisings_in_the_country } focus_progress = { focus = SOV_organize_uprisings_in_the_country progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_dissent_in_the_party } focus_progress = { focus = SOV_dissent_in_the_party progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_eliminate_the_left } focus_progress = { focus = SOV_eliminate_the_left progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_concessions_to_foreign_powers } focus_progress = { focus = SOV_concessions_to_foreign_powers progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_covert_support_for_spanish_poum } focus_progress = { focus = SOV_covert_support_for_spanish_poum progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_undermine_stalins_authority } focus_progress = { focus = SOV_undermine_stalins_authority progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_clandestine_cells } focus_progress = { focus = SOV_clandestine_cells progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_plan_for_the_coup } focus_progress = { focus = SOV_the_plan_for_the_coup progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_socialist_bulwark } focus_progress = { focus = SOV_the_socialist_bulwark progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_coup_detat } focus_progress = { focus = SOV_coup_detat progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_right_purges } focus_progress = { focus = SOV_right_purges progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_power_of_the_peasantry } focus_progress = { focus = SOV_the_power_of_the_peasantry progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms } focus_progress = { focus = SOV_curtailment_of_the_collective_farms progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_administrative_reforms } focus_progress = { focus = SOV_administrative_reforms progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_a_new_theory_of_revolution } focus_progress = { focus = SOV_a_new_theory_of_revolution progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_back_to_the_nep } focus_progress = { focus = SOV_back_to_the_nep progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_planned_economy } focus_progress = { focus = SOV_planned_economy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_paced_industrialization } focus_progress = { focus = SOV_paced_industrialization progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_trade_union_as_labor_organizer } focus_progress = { focus = SOV_the_trade_union_as_labor_organizer progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_incorporate_local_organizations } focus_progress = { focus = SOV_incorporate_local_organizations progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_for_the_common_good } focus_progress = { focus = SOV_for_the_common_good progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_victory_over_devastation } focus_progress = { focus = SOV_victory_over_devastation progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_socialist_humanism } focus_progress = { focus = SOV_socialist_humanism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_international_revolutionary_marxist_centre } focus_progress = { focus = SOV_international_revolutionary_marxist_centre progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_a_sustainable_economy } focus_progress = { focus = SOV_a_sustainable_economy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_enemies_of_the_people } focus_progress = { focus = SOV_the_enemies_of_the_people progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_proclaim_soviet_hegemony } focus_progress = { focus = SOV_proclaim_soviet_hegemony progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_military_support } focus_progress = { focus = SOV_military_support progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_divert_attention_towards_military } focus_progress = { focus = SOV_divert_attention_towards_military progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_gain_support_from_party_members } focus_progress = { focus = SOV_gain_support_from_party_members progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_sway_the_railway_workers } focus_progress = { focus = SOV_sway_the_railway_workers progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_infiltrate_the_nkvd } focus_progress = { focus = SOV_infiltrate_the_nkvd progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_cooperation_against_stalin } focus_progress = { focus = SOV_cooperation_against_stalin progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_align_the_zinovyevites } focus_progress = { focus = SOV_align_the_zinovyevites progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_liberate_ryutin } focus_progress = { focus = SOV_liberate_ryutin progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_return_democracy_to_the_party } focus_progress = { focus = SOV_return_democracy_to_the_party progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_strengthen_the_trade_unions } focus_progress = { focus = SOV_strengthen_the_trade_unions progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_peoples_revolution } focus_progress = { focus = SOV_the_peoples_revolution progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_supreme_soviet } focus_progress = { focus = SOV_the_supreme_soviet progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_addressing_internal_affairs } focus_progress = { focus = SOV_addressing_internal_affairs progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_nkvd_primacy } focus_progress = { focus = SOV_nkvd_primacy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_new_soviet_woman } focus_progress = { focus = SOV_the_new_soviet_woman progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_expand_the_agitprop } focus_progress = { focus = SOV_expand_the_agitprop progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_positive_heroism } focus_progress = { focus = SOV_positive_heroism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_revive_the_stakhanovite_movement } focus_progress = { focus = SOV_revive_the_stakhanovite_movement progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_war_heroes } focus_progress = { focus = SOV_war_heroes progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_collectivist_propaganda } focus_progress = { focus = SOV_collectivist_propaganda progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_socialist_emulation } focus_progress = { focus = SOV_socialist_emulation progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_socialist_realism } focus_progress = { focus = SOV_socialist_realism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_komsomol } focus_progress = { focus = SOV_the_komsomol progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_patriarch_of_all_russia } focus_progress = { focus = SOV_patriarch_of_all_russia progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_comintern } focus_progress = { focus = SOV_the_comintern progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_development_aid_for_eastern_allies } focus_progress = { focus = SOV_development_aid_for_eastern_allies progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_war_measures_in_the_east } focus_progress = { focus = SOV_war_measures_in_the_east progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_annex_tannu_tuva } focus_progress = { focus = SOV_annex_tannu_tuva progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_fortify_mongolian_border } focus_progress = { focus = SOV_fortify_mongolian_border progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_send_military_advisors_to_spain } focus_progress = { focus = SOV_send_military_advisors_to_spain progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_policy_of_collective_security } focus_progress = { focus = SOV_policy_of_collective_security progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_anti_fascist_policies } focus_progress = { focus = SOV_anti_fascist_policies progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_seek_a_defense_pact_with_the_allies } focus_progress = { focus = SOV_seek_a_defense_pact_with_the_allies progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_khakimov_proposal } focus_progress = { focus = SOV_the_khakimov_proposal progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_eradicate_western_fascism } focus_progress = { focus = SOV_eradicate_western_fascism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_policy_of_individual_security } focus_progress = { focus = SOV_policy_of_individual_security progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_approach_germany } focus_progress = { focus = SOV_approach_germany progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_liberation_of_the_european_proletariat } focus_progress = { focus = SOV_liberation_of_the_european_proletariat progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_anti_capitalist_policies } focus_progress = { focus = SOV_anti_capitalist_policies progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_recover_alaska } focus_progress = { focus = SOV_recover_alaska progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_fight_for_the_pacific } focus_progress = { focus = SOV_the_fight_for_the_pacific progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_baltic_security } focus_progress = { focus = SOV_baltic_security progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_respect_baltic_self_determination } focus_progress = { focus = SOV_respect_baltic_self_determination progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_claims_in_baltic } focus_progress = { focus = SOV_claims_in_baltic progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_secure_leningrad } focus_progress = { focus = SOV_secure_leningrad progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_control_scandinavia } focus_progress = { focus = SOV_control_scandinavia progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_claims_on_poland } focus_progress = { focus = SOV_claims_on_poland progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_demand_eastern_poland } focus_progress = { focus = SOV_demand_eastern_poland progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_offer_poland_protection } focus_progress = { focus = SOV_offer_poland_protection progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_claim_on_bessarabia } focus_progress = { focus = SOV_claim_on_bessarabia progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_demand_balkan_submission } focus_progress = { focus = SOV_demand_balkan_submission progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_seek_balkan_cooperation } focus_progress = { focus = SOV_seek_balkan_cooperation progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_middle_east_diplomacy } focus_progress = { focus = SOV_middle_east_diplomacy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_southern_thrust } focus_progress = { focus = SOV_the_southern_thrust progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_support_afghan_ideology } focus_progress = { focus = SOV_support_afghan_ideology progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_preemptive_invasion_of_iran } focus_progress = { focus = SOV_preemptive_invasion_of_iran progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_threat_from_the_land_of_the_rising_sun } focus_progress = { focus = SOV_the_threat_from_the_land_of_the_rising_sun progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_gobi_gambit } focus_progress = { focus = SOV_the_gobi_gambit progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_two_red_flags } focus_progress = { focus = SOV_two_red_flags progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_support_the_kuomintang } focus_progress = { focus = SOV_support_the_kuomintang progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_intervention_in_china } focus_progress = { focus = SOV_intervention_in_china progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_prepare_a_war_with_japan } focus_progress = { focus = SOV_prepare_a_war_with_japan progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_end_the_khalkhin_gol_conflict } focus_progress = { focus = SOV_end_the_khalkhin_gol_conflict progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_recover_the_kuril_islands } focus_progress = { focus = SOV_recover_the_kuril_islands progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reconcile_japan } focus_progress = { focus = SOV_reconcile_japan progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_spheres_of_influence_in_china } focus_progress = { focus = SOV_spheres_of_influence_in_china progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_soviet_japanese_pact_against_usa_focus } focus_progress = { focus = SOV_soviet_japanese_pact_against_usa_focus progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_beaten_but_not_defeated } focus_progress = { focus = SOV_beaten_but_not_defeated progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_unification_of_the_exiles } focus_progress = { focus = SOV_unification_of_the_exiles progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_womens_fascist_movement } focus_progress = { focus = SOV_womens_fascist_movement progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_true_tsars } focus_progress = { focus = SOV_the_true_tsars progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_national_unification } focus_progress = { focus = SOV_national_unification progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_embrace_the_black_hundreds } focus_progress = { focus = SOV_embrace_the_black_hundreds progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_covert_operations } focus_progress = { focus = SOV_covert_operations progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_muster_the_old_guard } focus_progress = { focus = SOV_muster_the_old_guard progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_approach_semyonov } focus_progress = { focus = SOV_approach_semyonov progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_fascist_youth_union } focus_progress = { focus = SOV_fascist_youth_union progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_tolkachi } focus_progress = { focus = SOV_tolkachi progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_south_manchuria_railway } focus_progress = { focus = SOV_south_manchuria_railway progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_organize_wreckers } focus_progress = { focus = SOV_organize_wreckers progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_eyes_fear } focus_progress = { focus = SOV_the_eyes_fear progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_hands_do } focus_progress = { focus = SOV_the_hands_do progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_call_for_aid } focus_progress = { focus = SOV_call_for_aid progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_request_imperial_protection } focus_progress = { focus = SOV_request_imperial_protection progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_sabotage_behind_enemy_lines } focus_progress = { focus = SOV_sabotage_behind_enemy_lines progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_aristocratic_investments } focus_progress = { focus = SOV_aristocratic_investments progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_consolidate_power } focus_progress = { focus = SOV_consolidate_power progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_rebuild_the_nation } focus_progress = { focus = SOV_rebuild_the_nation progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_bringing_breakaways_back_to_the_fold } focus_progress = { focus = SOV_bringing_breakaways_back_to_the_fold progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_offer_autonomy_to_former_soviet_republics } focus_progress = { focus = SOV_offer_autonomy_to_former_soviet_republics progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_restore_the_glory_of_the_motherland } focus_progress = { focus = SOV_restore_the_glory_of_the_motherland progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_article_124 } focus_progress = { focus = SOV_article_124 progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reopen_novodevichi } focus_progress = { focus = SOV_reopen_novodevichi progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_rebuild_the_savior_cathedral } focus_progress = { focus = SOV_rebuild_the_savior_cathedral progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_synod } focus_progress = { focus = SOV_the_synod progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_declaration } focus_progress = { focus = SOV_the_declaration progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_return_of_the_rocor } focus_progress = { focus = SOV_return_of_the_rocor progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reformalize_the_role_of_the_patriarchate } focus_progress = { focus = SOV_reformalize_the_role_of_the_patriarchate progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reconvene_the_zemsky_sobor } focus_progress = { focus = SOV_reconvene_the_zemsky_sobor progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_dismantle_the_zemsky_sobor } focus_progress = { focus = SOV_dismantle_the_zemsky_sobor progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_russian_corporate_state } focus_progress = { focus = SOV_russian_corporate_state progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_romanov_reconstruction } focus_progress = { focus = SOV_romanov_reconstruction progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_capital_of_the_tsars } focus_progress = { focus = SOV_capital_of_the_tsars progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_church_candidates } focus_progress = { focus = SOV_church_candidates progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reinstitute_the_mestnichestvo } focus_progress = { focus = SOV_reinstitute_the_mestnichestvo progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_iron_wall_of_russian_resolve } focus_progress = { focus = SOV_the_iron_wall_of_russian_resolve progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_my_brothers_keeper } focus_progress = { focus = SOV_my_brothers_keeper progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_rightful_heir_to_the_empire } focus_progress = { focus = SOV_the_rightful_heir_to_the_empire progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_third_rome } focus_progress = { focus = SOV_the_third_rome progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_vengeance_for_the_yoke } focus_progress = { focus = SOV_vengeance_for_the_yoke progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_reclaim_uryankhay_krai } focus_progress = { focus = SOV_reclaim_uryankhay_krai progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_westward_bound } focus_progress = { focus = SOV_westward_bound progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_triple_entente } focus_progress = { focus = SOV_the_triple_entente progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_our_slavic_commitments } focus_progress = { focus = SOV_our_slavic_commitments progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_old_enemy } focus_progress = { focus = SOV_the_old_enemy progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_secure_finland } focus_progress = { focus = SOV_secure_finland progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_secure_the_baltics } focus_progress = { focus = SOV_secure_the_baltics progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_panslavic_nationalism } focus_progress = { focus = SOV_panslavic_nationalism progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_fate_of_romania } focus_progress = { focus = SOV_the_fate_of_romania progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_pacify_the_rim } focus_progress = { focus = SOV_pacify_the_rim progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_eastern_expansion } focus_progress = { focus = SOV_eastern_expansion progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_intervention_in_the_americas } focus_progress = { focus = SOV_intervention_in_the_americas progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_restore_the_old_eastern_empire } focus_progress = { focus = SOV_restore_the_old_eastern_empire progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_into_central_asia } focus_progress = { focus = SOV_into_central_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_last_break_southward } focus_progress = { focus = SOV_the_last_break_southward progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_rebuild_the_far_eastern_fleet } focus_progress = { focus = SOV_rebuild_the_far_eastern_fleet progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_modernize_the_far_eastern_fleet } focus_progress = { focus = SOV_modernize_the_far_eastern_fleet progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_memories_of_1905 } focus_progress = { focus = SOV_memories_of_1905 progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_lonely_island } focus_progress = { focus = SOV_the_lonely_island progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_an_empire_in_the_pacific } focus_progress = { focus = SOV_an_empire_in_the_pacific progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_the_berlin_moscow_axis } focus_progress = { focus = SOV_the_berlin_moscow_axis progress > 0 } }
+		AND = { NOT = { has_completed_focus = SOV_japanese_overtures } focus_progress = { focus = SOV_japanese_overtures progress > 0 } }
+	}
+}
+hcb_sov_1_path = {
+	NOT = { has_completed_focus = SOV_the_path_of_marxism_leninism }
+	NOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+	if = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SOV_the_hands_do } }
+}
+hcb_sov_1_ready = {
+	hcb_sov_1_path = yes
+}
+hcb_sov_2_path = {
+	NOT = { has_completed_focus = SOV_the_centre }
+	has_completed_focus = SOV_the_path_of_marxism_leninism
+	NOT = { has_completed_focus = SOV_the_right_opposition }
+	NOT = { has_completed_focus = SOV_the_left_opposition }
+	if = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { AND = { has_completed_focus = SOV_the_left_opposition has_completed_focus = SOV_left_opposition_coup } AND = { has_completed_focus = SOV_the_right_opposition has_completed_focus = SOV_coup_detat } AND = { has_completed_focus = SOV_beaten_but_not_defeated has_completed_focus = SOV_the_hands_do } } }
+}
+hcb_sov_2_ready = {
+	hcb_sov_2_path = yes
+}
+hcb_sov_3_path = {
+	NOT = { has_completed_focus = SOV_the_stalin_constitution }
+	has_completed_focus = SOV_the_centre
+}
+hcb_sov_3_ready = {
+	hcb_sov_3_path = yes
+}
+hcb_sov_4_path = {
+	NOT = { has_completed_focus = SOV_the_zinovyevite_terrorist_center }
+	has_completed_focus = SOV_the_stalin_constitution
+}
+hcb_sov_4_ready = {
+	hcb_sov_4_path = yes
+}
+hcb_sov_5_path = {
+	NOT = { has_completed_focus = SOV_the_anti_soviet_trotskyist_center }
+	has_completed_focus = SOV_the_zinovyevite_terrorist_center
+}
+hcb_sov_5_ready = {
+	hcb_sov_5_path = yes
+	has_country_flag = { flag = SOV_first_moscow_trial_flag days > 175 } AND = { has_country_flag = { flag = SOV_first_moscow_trial_flag days > 175 } }
+}
+hcb_sov_6_path = {
+	NOT = { has_completed_focus = SOV_the_workers_dictatorship }
+	has_completed_focus = SOV_the_anti_soviet_trotskyist_center
+}
+hcb_sov_6_ready = {
+	hcb_sov_6_path = yes
+}
+hcb_sov_7_path = {
+	NOT = { has_completed_focus = SOV_the_military_conspiracy }
+	has_completed_focus = SOV_the_workers_dictatorship
+}
+hcb_sov_7_ready = {
+	hcb_sov_7_path = yes
+	has_country_flag = { flag = SOV_second_moscow_trial_flag days > 175 } AND = { has_country_flag = { flag = SOV_second_moscow_trial_flag days > 175 } }
+}
+hcb_sov_8_path = {
+	NOT = { has_completed_focus = SOV_the_bloc_of_rights_and_trotskyites }
+	has_completed_focus = SOV_the_military_conspiracy
+}
+hcb_sov_8_ready = {
+	hcb_sov_8_path = yes
+	has_country_flag = { flag = SOV_trial_of_the_generals_flag days > 175 } AND = { has_country_flag = { flag = SOV_trial_of_the_generals_flag days > 175 } }
+}
+hcb_sov_9_path = {
+	NOT = { has_completed_focus = SOV_heavy_industry }
+}
+hcb_sov_9_ready = {
+	hcb_sov_9_path = yes
+}
+hcb_sov_10_path = {
+	NOT = { has_completed_focus = SOV_infrastructure_effort_nsb }
+}
+hcb_sov_10_skip = {
+	AND = { all_owned_state = { free_building_slots = { building = infrastructure size < 2 } } }
+}
+hcb_sov_10_ready = {
+	hcb_sov_10_path = yes
+	NOT = { hcb_sov_10_skip = yes }
+}
+hcb_sov_11_path = {
+	NOT = { has_completed_focus = SOV_finish_the_five_year_plan }
+	has_completed_focus = SOV_infrastructure_effort_nsb
+	has_completed_focus = SOV_heavy_industry
+}
+hcb_sov_11_ready = {
+	hcb_sov_11_path = yes
+	AND = { NOT = { num_of_controlled_factories < SOV_fyp_factory_requirement_tier_1 } }
+}
+hcb_sov_12_path = {
+	NOT = { has_completed_focus = SOV_the_comintern }
+	has_completed_focus = SOV_the_path_of_marxism_leninism
+	if = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SOV_beaten_but_not_defeated } }
+}
+hcb_sov_12_ready = {
+	hcb_sov_12_path = yes
+}
+hcb_sov_13_path = {
+	NOT = { has_completed_focus = SOV_send_military_advisors_to_spain }
+	has_completed_focus = SOV_the_comintern
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_sov_13_ready = {
+	hcb_sov_13_path = yes
+	has_civil_war = no OR = { has_completed_focus = SOV_the_centre has_completed_focus = SOV_the_left_opposition has_completed_focus = SOV_the_right_opposition } if = { limit = { has_dlc = "La Resistance" } SPR_scw_in_progress = yes if = { limit = { NOT = { has_global_flag = spanish_civil_war } } AND = { country_exists = SPR } AND = { NOT = { has_war_with = SPR } } } else = { if = { limit = { has_completed_focus = SOV_covert_support_for_spanish_poum } country_exists = SPC NOT = { has_war_with = SPC } } else = { country_exists = SPD NOT = { has_war_with = SPD } } } } else = { any_country_with_original_tag = { exists = yes original_tag_to_check = SPR has_civil_war = yes NOT = { has_war_with = ROOT } OR = { has_government = democratic has_government = communism } } } has_government = communism is_subject = no
+}
+hcb_sov_14_path = {
+	NOT = { has_completed_focus = SOV_national_specialists }
+	has_completed_focus = SOV_finish_the_five_year_plan
+	NOT = { has_completed_focus = SOV_foreign_experts }
+}
+hcb_sov_14_ready = {
+	hcb_sov_14_path = yes
+}
+hcb_sov_15_path = {
+	NOT = { has_completed_focus = SOV_develop_the_urals }
+	OR = {
+		has_completed_focus = SOV_national_specialists
+		has_completed_focus = SOV_foreign_experts
+	}
+}
+hcb_sov_15_skip = {
+	572 = { is_fully_controlled_by = ROOT NOT = { infrastructure < 5 free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } } 573 = { is_fully_controlled_by = ROOT NOT = { infrastructure < 5 free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } } 582 = { is_fully_controlled_by = ROOT NOT = { infrastructure < 5 free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } } 653 = { is_fully_controlled_by = ROOT NOT = { infrastructure < 5 free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } }
+}
+hcb_sov_15_ready = {
+	hcb_sov_15_path = yes
+	OR = { 572 = { is_fully_controlled_by = ROOT } 573 = { is_fully_controlled_by = ROOT } 582 = { is_fully_controlled_by = ROOT } 653 = { is_fully_controlled_by = ROOT } }
+	NOT = { hcb_sov_15_skip = yes }
+}
+hcb_sov_16_path = {
+	NOT = { has_completed_focus = SOV_eastern_development }
+	OR = {
+		has_completed_focus = SOV_national_specialists
+		has_completed_focus = SOV_foreign_experts
+	}
+}
+hcb_sov_16_skip = {
+	408 = { is_fully_controlled_by = ROOT NOT = { infrastructure < 5 free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } } 409 = { is_fully_controlled_by = ROOT NOT = { infrastructure < 5 free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } } 566 = { is_fully_controlled_by = ROOT NOT = { infrastructure < 5 free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } } 564 = { is_fully_controlled_by = ROOT NOT = { infrastructure < 5 free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } }
+}
+hcb_sov_16_ready = {
+	hcb_sov_16_path = yes
+	OR = { 408 = { is_fully_controlled_by = ROOT } 409 = { is_fully_controlled_by = ROOT } 566 = { is_fully_controlled_by = ROOT } 564 = { is_fully_controlled_by = ROOT } }
+	NOT = { hcb_sov_16_skip = yes }
+}
+hcb_sov_17_path = {
+	NOT = { has_completed_focus = SOV_the_ussr_academy_of_sciences }
+	has_completed_focus = SOV_eastern_development
+	has_completed_focus = SOV_develop_the_urals
+}
+hcb_sov_17_ready = {
+	hcb_sov_17_path = yes
+}
+hcb_sov_18_path = {
+	NOT = { has_completed_focus = SOV_the_threat_from_the_land_of_the_rising_sun }
+	has_completed_focus = SOV_the_comintern
+	NOT = { has_completed_focus = SOV_reconcile_japan }
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_sov_18_ready = {
+	hcb_sov_18_path = yes
+	any_country = { SOV_is_free_chinese_tag = yes has_war_with = JAP } is_subject = no
+}
+hcb_sov_19_path = {
+	NOT = { has_completed_focus = SOV_support_the_kuomintang }
+	has_completed_focus = SOV_the_threat_from_the_land_of_the_rising_sun
+	NOT = { has_completed_focus = SOV_the_gobi_gambit }
+	NOT = { has_completed_focus = SOV_two_red_flags }
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_sov_19_skip = {
+	NOT = { country_exists = CHI }
+}
+hcb_sov_19_ready = {
+	hcb_sov_19_path = yes
+	NOT = { has_completed_focus = SOV_the_left_opposition } NOT = { has_war_with = CHI } is_subject = no
+	NOT = { hcb_sov_19_skip = yes }
+}
+hcb_sov_20_path = {
+	NOT = { has_completed_focus = SOV_baltic_security }
+	has_completed_focus = SOV_the_comintern
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_sov_20_skip = {
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag } NOT = { country_exists = EST country_exists = LAT country_exists = LIT }
+}
+hcb_sov_20_ready = {
+	hcb_sov_20_path = yes
+	OR = { NOT = { has_country_flag = SOV_paranoia_system_active_flag } } is_subject = no
+	NOT = { hcb_sov_20_skip = yes }
+}
+hcb_sov_21_path = {
+	NOT = { has_completed_focus = SOV_claims_in_baltic }
+	has_completed_focus = SOV_baltic_security
+	NOT = { has_completed_focus = SOV_respect_baltic_self_determination }
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_sov_21_skip = {
+	all_state = { OR = { is_core_of = EST is_core_of = LAT is_core_of = LIT } NOT = { state = 188 } is_controlled_by = ROOT }
+}
+hcb_sov_21_ready = {
+	hcb_sov_21_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag } is_subject = no
+	NOT = { hcb_sov_21_skip = yes }
+}
+hcb_sov_22_path = {
+	NOT = { has_completed_focus = SOV_secure_leningrad }
+	OR = {
+		has_completed_focus = SOV_respect_baltic_self_determination
+		has_completed_focus = SOV_claims_in_baltic
+	}
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_sov_22_skip = {
+	OR = { has_full_control_of_state = 146 is_in_faction_with = FIN has_country_flag = FIN_finno_soviet_pact_flag }
+}
+hcb_sov_22_ready = {
+	hcb_sov_22_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag } is_subject = no
+	NOT = { hcb_sov_22_skip = yes }
+}
+hcb_sov_23_path = {
+	NOT = { has_completed_focus = SOV_claims_on_poland }
+	OR = {
+		has_completed_focus = SOV_respect_baltic_self_determination
+		has_completed_focus = SOV_claims_in_baltic
+	}
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_sov_23_skip = {
+	OR = { has_idea = SOV_molotov_ribbentrop_pact NOT = { country_exists = POL } has_non_aggression_pact_with = POL has_guaranteed = POL AND = { OR = { owns_state = 91 91 = { is_claimed_by = ROOT } } OR = { owns_state = 93 93 = { is_claimed_by = ROOT } } OR = { owns_state = 94 94 = { is_claimed_by = ROOT } } OR = { owns_state = 95 95 = { is_claimed_by = ROOT } } OR = { owns_state = 96 96 = { is_claimed_by = ROOT } } OR = { owns_state = 89 89 = { is_claimed_by = ROOT } } OR = { owns_state = 784 784 = { is_claimed_by = ROOT } } } }
+}
+hcb_sov_23_ready = {
+	hcb_sov_23_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag } is_subject = no
+	NOT = { hcb_sov_23_skip = yes }
+}
+hcb_sov_24_path = {
+	NOT = { has_completed_focus = SOV_claim_on_bessarabia }
+	has_completed_focus = SOV_claims_on_poland
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_sov_24_skip = {
+	OR = { NOT = { owns_state = 834 } AND = { 78 = { owner = { OR = { tag = ROOT AND = { is_in_faction_with = ROOT NOT = { tag = ROOT } } } } } 80 = { owner = { OR = { tag = ROOT AND = { is_in_faction_with = ROOT NOT = { tag = ROOT } } } } } 766 = { owner = { OR = { tag = ROOT AND = { is_in_faction_with = ROOT NOT = { tag = ROOT } } } } } } 78 = { owner = { owns_state = 80 owns_state = 766 has_war_with = ROOT } } }
+}
+hcb_sov_24_ready = {
+	hcb_sov_24_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag } is_subject = no 78 = { owner = { controls_state = 78 } }
+	NOT = { hcb_sov_24_skip = yes }
+}
+hcb_sov_25_path = {
+	NOT = { has_completed_focus = SOV_third_five_year_plan }
+	has_completed_focus = SOV_finish_the_five_year_plan
+}
+hcb_sov_25_ready = {
+	hcb_sov_25_path = yes
+	SOV_third_five_year_plan_available = yes AND = { NOT = { num_of_controlled_factories < SOV_fyp_factory_requirement_tier_2 } } NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms }
+}
+hcb_sov_26_path = {
+	NOT = { has_completed_focus = SOV_shift_to_armaments_production }
+	has_completed_focus = SOV_third_five_year_plan
+	NOT = { has_completed_focus = SOV_reorganize_the_pc_of_heavy_industry }
+}
+hcb_sov_26_ready = {
+	hcb_sov_26_path = yes
+	SOV_third_five_year_plan_available = yes AND = { NOT = { num_of_controlled_factories < SOV_fyp_factory_requirement_tier_3 } } NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms }
+}
+hcb_sov_27_path = {
+	NOT = { has_completed_focus = SOV_optimize_production_lines }
+	has_completed_focus = SOV_shift_to_armaments_production
+}
+hcb_sov_27_ready = {
+	hcb_sov_27_path = yes
+	SOV_third_five_year_plan_available = yes AND = { NOT = { num_of_controlled_factories < SOV_fyp_factory_requirement_tier_4 } } NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms }
+}
+hcb_sov_28_path = {
+	NOT = { has_completed_focus = SOV_strengthen_the_mobilization_plan }
+}
+hcb_sov_28_ready = {
+	hcb_sov_28_path = yes
+}
+hcb_sov_29_path = {
+	NOT = { has_completed_focus = SOV_restore_cossack_units }
+	has_completed_focus = SOV_strengthen_the_mobilization_plan
+	NOT = { has_completed_focus = SOV_cohesion_first }
+}
+hcb_sov_29_ready = {
+	hcb_sov_29_path = yes
+}
+hcb_sov_30_path = {
+	NOT = { has_completed_focus = SOV_rehabilitated_military }
+	OR = {
+		has_completed_focus = SOV_restore_cossack_units
+		has_completed_focus = SOV_cohesion_first
+	}
+}
+hcb_sov_30_ready = {
+	hcb_sov_30_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag }
+}
+hcb_sov_31_path = {
+	NOT = { has_completed_focus = SOV_found_the_pcdi }
+}
+hcb_sov_31_ready = {
+	hcb_sov_31_path = yes
+}
+hcb_sov_32_path = {
+	NOT = { has_completed_focus = SOV_pc_of_mechanical_engineering }
+	has_completed_focus = SOV_found_the_pcdi
+}
+hcb_sov_32_ready = {
+	hcb_sov_32_path = yes
+	has_full_control_of_state = 219
+}
+hcb_sov_33_path = {
+	NOT = { has_completed_focus = SOV_the_means_to_wage_war }
+	has_completed_focus = SOV_pc_of_mechanical_engineering
+}
+hcb_sov_33_ready = {
+	hcb_sov_33_path = yes
+}
+hcb_sov_34_path = {
+	NOT = { has_completed_focus = SOV_military_engineering_university }
+	has_completed_focus = SOV_found_the_pcdi
+	has_completed_focus = SOV_strengthen_the_mobilization_plan
+}
+hcb_sov_34_ready = {
+	hcb_sov_34_path = yes
+}
+hcb_sov_35_path = {
+	NOT = { has_completed_focus = SOV_leningrad_polytechnical_institute }
+	has_completed_focus = SOV_the_means_to_wage_war
+	has_completed_focus = SOV_military_engineering_university
+}
+hcb_sov_35_ready = {
+	hcb_sov_35_path = yes
+}
+hcb_sov_36_path = {
+	NOT = { has_completed_focus = SOV_military_reorganization }
+	has_completed_focus = SOV_rehabilitated_military
+}
+hcb_sov_36_ready = {
+	hcb_sov_36_path = yes
+}
+hcb_sov_37_path = {
+	NOT = { has_completed_focus = SOV_national_academies_of_sciences }
+	has_completed_focus = SOV_the_ussr_academy_of_sciences
+}
+hcb_sov_37_ready = {
+	hcb_sov_37_path = yes
+}
+hcb_sov_38_path = {
+	NOT = { has_completed_focus = SOV_addressing_internal_affairs }
+	has_completed_focus = SOV_the_path_of_marxism_leninism
+	if = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SOV_beaten_but_not_defeated } }
+}
+hcb_sov_38_ready = {
+	hcb_sov_38_path = yes
+}
+hcb_sov_39_path = {
+	NOT = { has_completed_focus = SOV_expand_the_agitprop }
+	has_completed_focus = SOV_addressing_internal_affairs
+}
+hcb_sov_39_ready = {
+	hcb_sov_39_path = yes
+}
+hcb_sov_40_path = {
+	NOT = { has_completed_focus = SOV_the_new_soviet_woman }
+	has_completed_focus = SOV_addressing_internal_affairs
+}
+hcb_sov_40_ready = {
+	hcb_sov_40_path = yes
+}
+hcb_sov_41_path = {
+	NOT = { has_completed_focus = SOV_desperate_measures }
+	has_completed_focus = SOV_strengthen_the_mobilization_plan
+}
+hcb_sov_41_ready = {
+	hcb_sov_41_path = yes
+	any_enemy_country = { SOV_is_major_not_original_sov = yes }
+}
+hcb_sov_42_path = {
+	NOT = { has_completed_focus = SOV_lessons_of_war }
+	has_completed_focus = SOV_rehabilitated_military
+	has_completed_focus = SOV_desperate_measures
+}
+hcb_sov_42_ready = {
+	hcb_sov_42_path = yes
+	NOT = { has_idea = SOV_desperate_measures_ns }
+}
+hcb_sov_43_path = {
+	NOT = { has_completed_focus = SOV_an_adaptable_army }
+	has_completed_focus = SOV_rehabilitated_military
+	has_completed_focus = SOV_desperate_measures
+}
+hcb_sov_43_ready = {
+	hcb_sov_43_path = yes
+}
+hcb_sov_44_path = {
+	NOT = { has_completed_focus = SOV_swap_to_political_advisors }
+	has_completed_focus = SOV_military_reorganization
+	has_completed_focus = SOV_lessons_of_war
+	NOT = { has_completed_focus = SOV_keep_commissars_organization }
+	NOT = { has_completed_focus = SOV_adjoined_battle_priests }
+}
+hcb_sov_44_skip = {
+	has_completed_focus = SOV_depoliticize_the_military
+}
+hcb_sov_44_ready = {
+	hcb_sov_44_path = yes
+	NOT = { hcb_sov_44_skip = yes }
+}
+hcb_sov_45_path = {
+	NOT = { has_completed_focus = SOV_the_glory_of_the_red_army }
+	OR = {
+		has_completed_focus = SOV_keep_commissars_organization
+		has_completed_focus = SOV_swap_to_political_advisors
+		has_completed_focus = SOV_adjoined_battle_priests
+	}
+	NOT = { has_government = fascism has_government = neutrality }
+}
+hcb_sov_45_ready = {
+	hcb_sov_45_path = yes
+	any_enemy_country = { SOV_is_major_not_original_sov = yes } surrender_progress < 0.05
+}
+hcb_sov_46_path = {
+	NOT = { has_completed_focus = SOV_transpolar_flights }
+}
+hcb_sov_46_ready = {
+	hcb_sov_46_path = yes
+}
+hcb_sov_47_path = {
+	NOT = { has_completed_focus = SOV_expand_the_aircraft_industry }
+	has_completed_focus = SOV_transpolar_flights
+}
+hcb_sov_47_ready = {
+	hcb_sov_47_path = yes
+	any_owned_state = { is_fully_controlled_by = ROOT free_building_slots = { building = arms_factory size > 1 include_locked = yes } }
+}
+hcb_sov_48_path = {
+	NOT = { has_completed_focus = SOV_increase_aircraft_production }
+	has_completed_focus = SOV_expand_the_aircraft_industry
+	NOT = { has_completed_focus = SOV_intensify_pilot_training_program }
+}
+hcb_sov_48_ready = {
+	hcb_sov_48_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag }
+}
+hcb_sov_49_path = {
+	NOT = { has_completed_focus = SOV_ground_support }
+	OR = {
+		has_completed_focus = SOV_increase_aircraft_production
+		has_completed_focus = SOV_intensify_pilot_training_program
+	}
+	NOT = { has_completed_focus = SOV_long_range_aircraft }
+}
+hcb_sov_49_ready = {
+	hcb_sov_49_path = yes
+}
+hcb_sov_50_path = {
+	NOT = { has_completed_focus = SOV_the_modern_war_in_the_skies }
+	OR = {
+		has_completed_focus = SOV_ground_support
+		has_completed_focus = SOV_long_range_aircraft
+	}
+}
+hcb_sov_50_ready = {
+	hcb_sov_50_path = yes
+}
+hcb_sov_51_path = {
+	NOT = { has_completed_focus = SOV_development_of_tankograd }
+	has_completed_focus = SOV_the_means_to_wage_war
+}
+hcb_sov_51_ready = {
+	hcb_sov_51_path = yes
+	AND = { NOT = { num_of_controlled_factories < SOV_fyp_factory_requirement_tier_4 } }
+}
+hcb_sov_52_path = {
+	NOT = { has_completed_focus = SOV_superior_war_machines }
+	has_completed_focus = SOV_pc_of_mechanical_engineering
+}
+hcb_sov_52_ready = {
+	hcb_sov_52_path = yes
+	if = { limit = { has_dlc = "No Step Back" } has_tech = basic_medium_tank_chassis } else = { has_tech = basic_medium_tank }
+}
+hcb_sov_53_path = {
+	NOT = { has_completed_focus = SOV_pc_of_mortar_armament }
+	has_completed_focus = SOV_pc_of_mechanical_engineering
+}
+hcb_sov_53_ready = {
+	hcb_sov_53_path = yes
+	has_full_control_of_state = 219
+}
+hcb_sov_54_path = {
+	NOT = { has_completed_focus = SOV_soviet_artillery }
+	has_completed_focus = SOV_superior_war_machines
+}
+hcb_sov_54_ready = {
+	hcb_sov_54_path = yes
+}
+hcb_sov_55_path = {
+	NOT = { has_completed_focus = SOV_merge_tank_and_materiel_plants }
+	OR = {
+		has_completed_focus = SOV_development_of_tankograd
+		has_completed_focus = SOV_pc_of_mortar_armament
+		has_completed_focus = SOV_soviet_artillery
+	}
+}
+hcb_sov_55_ready = {
+	hcb_sov_55_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag }
+}
+hcb_sov_56_path = {
+	NOT = { has_completed_focus = SOV_improve_railway_network }
+	has_completed_focus = SOV_finish_the_five_year_plan
+}
+hcb_sov_56_ready = {
+	hcb_sov_56_path = yes
+}
+hcb_sov_57_path = {
+	NOT = { has_completed_focus = SOV_steel_casting_industry }
+	OR = {
+		has_completed_focus = SOV_reorganize_the_pc_of_heavy_industry
+		has_completed_focus = SOV_shift_to_armaments_production
+	}
+}
+hcb_sov_57_ready = {
+	hcb_sov_57_path = yes
+	any_owned_state = { has_resources_amount = { resource = steel amount > 0 } free_building_slots = { building = industrial_complex size > 1 include_locked = yes } } SOV_third_five_year_plan_available = yes NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms }
+}
+hcb_sov_58_path = {
+	NOT = { has_completed_focus = SOV_synthetic_rubber }
+	has_completed_focus = SOV_steel_casting_industry
+}
+hcb_sov_58_ready = {
+	hcb_sov_58_path = yes
+	has_tech = rubber_processing SOV_third_five_year_plan_available = yes NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms } has_full_control_of_state = 219 OR = { has_full_control_of_state = 260 has_full_control_of_state = 223 }
+}
+hcb_sov_59_path = {
+	NOT = { has_completed_focus = SOV_oil_production }
+	has_completed_focus = SOV_steel_casting_industry
+}
+hcb_sov_59_ready = {
+	hcb_sov_59_path = yes
+	SOV_third_five_year_plan_available = yes NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms }
+}
+hcb_sov_60_path = {
+	NOT = { has_completed_focus = SOV_positive_heroism }
+	has_completed_focus = SOV_expand_the_agitprop
+	NOT = { has_completed_focus = SOV_collectivist_propaganda }
+}
+hcb_sov_60_ready = {
+	hcb_sov_60_path = yes
+}
+hcb_sov_61_path = {
+	NOT = { has_completed_focus = SOV_revive_the_stakhanovite_movement }
+	has_completed_focus = SOV_positive_heroism
+}
+hcb_sov_61_ready = {
+	hcb_sov_61_path = yes
+}
+hcb_sov_62_path = {
+	NOT = { has_completed_focus = SOV_war_heroes }
+	has_completed_focus = SOV_revive_the_stakhanovite_movement
+}
+hcb_sov_62_ready = {
+	hcb_sov_62_path = yes
+}
+hcb_sov_63_path = {
+	NOT = { has_completed_focus = SOV_the_komsomol }
+	has_completed_focus = SOV_expand_the_agitprop
+}
+hcb_sov_63_ready = {
+	hcb_sov_63_path = yes
+}
+hcb_sov_64_path = {
+	NOT = { has_completed_focus = SOV_socialism_in_one_country }
+	has_completed_focus = SOV_the_centre
+}
+hcb_sov_64_ready = {
+	hcb_sov_64_path = yes
+}
+hcb_sov_65_path = {
+	NOT = { has_completed_focus = SOV_stalins_cult_of_personality }
+	has_completed_focus = SOV_the_bloc_of_rights_and_trotskyites
+}
+hcb_sov_65_ready = {
+	hcb_sov_65_path = yes
+	has_country_flag = { flag = SOV_third_moscow_trial_flag days > 175 } AND = { has_country_flag = { flag = SOV_third_moscow_trial_flag days > 175 } } has_completed_focus = SOV_expand_the_agitprop has_country_leader = { character = SOV_iosif_stalin ruling_only = yes }
+}
+hcb_sov_66_path = {
+	NOT = { has_completed_focus = SOV_the_molotov_line }
+	has_completed_focus = SOV_military_engineering_university
+	NOT = { has_completed_focus = SOV_improve_the_stalin_line }
+}
+hcb_sov_66_ready = {
+	hcb_sov_66_path = yes
+	OR = { has_full_control_of_state = 188 has_full_control_of_state = 189 has_full_control_of_state = 814 has_full_control_of_state = 97 has_full_control_of_state = 94 has_full_control_of_state = 93 has_full_control_of_state = 91 has_full_control_of_state = 89 has_full_control_of_state = 80 has_full_control_of_state = 78 has_full_control_of_state = 766 }
+}
+hcb_sov_67_path = {
+	NOT = { has_completed_focus = SOV_the_defense_of_moscow }
+	OR = {
+		has_completed_focus = SOV_move_industry_to_the_urals
+		has_completed_focus = SOV_improve_the_stalin_line
+		has_completed_focus = SOV_the_molotov_line
+	}
+}
+hcb_sov_67_ready = {
+	hcb_sov_67_path = yes
+	219 = { is_controlled_by = ROOT OR = { any_neighbor_state = { NOT = { is_controlled_by = ROOT } } SOV = { surrender_progress > 0.1 } } }
+}
+hcb_sov_68_path = {
+	NOT = { has_completed_focus = SOV_organization_of_the_partisans }
+	has_completed_focus = SOV_lessons_of_war
+}
+hcb_sov_68_ready = {
+	hcb_sov_68_path = yes
+	any_owned_state = { controller = { has_war_with = ROOT } }
+}
+hcb_sov_69_path = {
+	NOT = { has_completed_focus = SOV_smersh }
+	has_completed_focus = SOV_lessons_of_war
+}
+hcb_sov_69_ready = {
+	hcb_sov_69_path = yes
+}
+hcb_sov_70_path = {
+	NOT = { has_completed_focus = SOV_foster_flying_clubs }
+	has_completed_focus = SOV_transpolar_flights
+}
+hcb_sov_70_ready = {
+	hcb_sov_70_path = yes
+}
+hcb_sov_71_path = {
+	NOT = { has_completed_focus = SOV_women_in_aviation }
+	has_completed_focus = SOV_foster_flying_clubs
+}
+hcb_sov_71_ready = {
+	hcb_sov_71_path = yes
+	OR = { has_completed_focus = SOV_the_path_of_marxism_leninism has_completed_focus = SOV_womens_fascist_movement }
+}
+hcb_sov_72_path = {
+	NOT = { has_completed_focus = SOV_raskovas_aviation_group }
+	has_completed_focus = SOV_women_in_aviation
+}
+hcb_sov_72_ready = {
+	hcb_sov_72_path = yes
+	any_enemy_country = { SOV_is_major_not_original_sov = yes } has_full_control_of_state = 219
+}
+hcb_sov_73_path = {
+	NOT = { has_completed_focus = SOV_expand_aviation_institutes }
+	OR = {
+		has_completed_focus = SOV_expand_the_aircraft_industry
+		has_completed_focus = SOV_foster_flying_clubs
+	}
+}
+hcb_sov_73_ready = {
+	hcb_sov_73_path = yes
+}
+hcb_sov_74_path = {
+	NOT = { has_completed_focus = SOV_modernize_aircraft_facilities }
+	has_completed_focus = SOV_expand_the_aircraft_industry
+}
+hcb_sov_74_ready = {
+	hcb_sov_74_path = yes
+}
+hcb_sov_75_path = {
+	NOT = { has_completed_focus = SOV_merge_aircraft_plants }
+	has_completed_focus = SOV_modernize_aircraft_facilities
+}
+hcb_sov_75_ready = {
+	hcb_sov_75_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag }
+}
+hcb_sov_76_path = {
+	NOT = { has_completed_focus = SOV_found_the_jet_institute }
+	has_completed_focus = SOV_the_ussr_academy_of_sciences
+	has_completed_focus = SOV_merge_aircraft_plants
+}
+hcb_sov_76_ready = {
+	hcb_sov_76_path = yes
+}
+hcb_sov_77_path = {
+	NOT = { has_completed_focus = SOV_restoration_and_development }
+	OR = {
+		has_completed_focus = SOV_industrial_modernization
+		has_completed_focus = SOV_optimize_production_lines
+	}
+}
+hcb_sov_77_ready = {
+	hcb_sov_77_path = yes
+	SOV_fourth_five_year_plan_available = yes NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms }
+}
+hcb_sov_78_path = {
+	NOT = { has_completed_focus = SOV_fourth_five_year_plan }
+	has_completed_focus = SOV_restoration_and_development
+}
+hcb_sov_78_ready = {
+	hcb_sov_78_path = yes
+	AND = { NOT = { num_of_controlled_factories < SOV_fyp_factory_requirement_tier_5 } } NOT = { has_completed_focus = SOV_curtailment_of_the_collective_farms }
+}
+hcb_sov_79_path = {
+	NOT = { has_completed_focus = SOV_nkvd_primacy }
+	has_completed_focus = SOV_addressing_internal_affairs
+}
+hcb_sov_79_ready = {
+	hcb_sov_79_path = yes
+}
+hcb_sov_80_path = {
+	NOT = { has_completed_focus = SOV_expand_the_red_fleet }
+}
+hcb_sov_80_ready = {
+	hcb_sov_80_path = yes
+}
+hcb_sov_81_path = {
+	NOT = { has_completed_focus = SOV_pc_of_the_ussr_navy }
+	has_completed_focus = SOV_expand_the_red_fleet
+}
+hcb_sov_81_ready = {
+	hcb_sov_81_path = yes
+}
+hcb_sov_82_path = {
+	NOT = { has_completed_focus = SOV_submarine_warfare }
+	has_completed_focus = SOV_pc_of_the_ussr_navy
+	NOT = { has_completed_focus = SOV_surface_warfare }
+}
+hcb_sov_82_ready = {
+	hcb_sov_82_path = yes
+}
+hcb_sov_83_path = {
+	NOT = { has_completed_focus = SOV_reinforce_northern_naval_bases }
+	has_completed_focus = SOV_expand_the_red_fleet
+}
+hcb_sov_83_ready = {
+	hcb_sov_83_path = yes
+	OR = { 213 = { is_owned_and_controlled_by = ROOT } 214 = { is_owned_and_controlled_by = ROOT } }
+}
+hcb_sov_84_path = {
+	NOT = { has_completed_focus = SOV_reinforce_eastern_naval_bases }
+	has_completed_focus = SOV_expand_the_red_fleet
+}
+hcb_sov_84_ready = {
+	hcb_sov_84_path = yes
+	OR = { 408 = { is_owned_and_controlled_by = ROOT } 409 = { is_owned_and_controlled_by = ROOT } }
+}
+hcb_sov_85_path = {
+	NOT = { has_completed_focus = SOV_expand_shipbuilding_plants }
+	OR = {
+		has_completed_focus = SOV_reinforce_western_naval_bases
+		has_completed_focus = SOV_reinforce_northern_naval_bases
+		has_completed_focus = SOV_reinforce_southern_naval_bases
+		has_completed_focus = SOV_reinforce_eastern_naval_bases
+	}
+}
+hcb_sov_85_ready = {
+	hcb_sov_85_path = yes
+}
+hcb_sov_86_path = {
+	NOT = { has_completed_focus = SOV_merge_naval_plants }
+	has_completed_focus = SOV_expand_shipbuilding_plants
+}
+hcb_sov_86_ready = {
+	hcb_sov_86_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag }
+}
+hcb_sov_87_path = {
+	NOT = { has_completed_focus = SOV_an_oceangoing_navy }
+	OR = {
+		has_completed_focus = SOV_surface_warfare
+		has_completed_focus = SOV_submarine_warfare
+	}
+}
+hcb_sov_87_ready = {
+	hcb_sov_87_path = yes
+	NOT = { has_country_flag = SOV_paranoia_system_active_flag } if = { limit = { has_dlc = "Man the Guns" } has_tech = basic_ship_hull_heavy }
+}
+hcb_sov_88_path = {
+	NOT = { has_completed_focus = SOV_advanced_maneuvers }
+	has_completed_focus = SOV_expand_shipbuilding_plants
+	has_completed_focus = SOV_an_oceangoing_navy
+}
+hcb_sov_88_ready = {
+	hcb_sov_88_path = yes
+}
+hcb_sov_valid = {
+	OR = {
+		AND = {
+			check_variable = { fcb_work = 1 }
+			hcb_sov_1_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 2 }
+			hcb_sov_2_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 3 }
+			hcb_sov_3_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 4 }
+			hcb_sov_4_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 5 }
+			hcb_sov_5_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 6 }
+			hcb_sov_6_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 7 }
+			hcb_sov_7_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 8 }
+			hcb_sov_8_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 9 }
+			hcb_sov_9_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 10 }
+			hcb_sov_10_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 11 }
+			hcb_sov_11_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 12 }
+			hcb_sov_12_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 13 }
+			hcb_sov_13_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 14 }
+			hcb_sov_14_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 15 }
+			hcb_sov_15_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 16 }
+			hcb_sov_16_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 17 }
+			hcb_sov_17_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 18 }
+			hcb_sov_18_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 19 }
+			hcb_sov_19_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 20 }
+			hcb_sov_20_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 21 }
+			hcb_sov_21_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 22 }
+			hcb_sov_22_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 23 }
+			hcb_sov_23_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 24 }
+			hcb_sov_24_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 25 }
+			hcb_sov_25_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 26 }
+			hcb_sov_26_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 27 }
+			hcb_sov_27_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 28 }
+			hcb_sov_28_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 29 }
+			hcb_sov_29_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 30 }
+			hcb_sov_30_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 31 }
+			hcb_sov_31_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 32 }
+			hcb_sov_32_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 33 }
+			hcb_sov_33_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 34 }
+			hcb_sov_34_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 35 }
+			hcb_sov_35_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 36 }
+			hcb_sov_36_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 37 }
+			hcb_sov_37_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 38 }
+			hcb_sov_38_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 39 }
+			hcb_sov_39_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 40 }
+			hcb_sov_40_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 41 }
+			hcb_sov_41_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 42 }
+			hcb_sov_42_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 43 }
+			hcb_sov_43_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 44 }
+			hcb_sov_44_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 45 }
+			hcb_sov_45_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 46 }
+			hcb_sov_46_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 47 }
+			hcb_sov_47_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 48 }
+			hcb_sov_48_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 49 }
+			hcb_sov_49_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 50 }
+			hcb_sov_50_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 51 }
+			hcb_sov_51_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 52 }
+			hcb_sov_52_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 53 }
+			hcb_sov_53_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 54 }
+			hcb_sov_54_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 55 }
+			hcb_sov_55_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 56 }
+			hcb_sov_56_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 57 }
+			hcb_sov_57_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 58 }
+			hcb_sov_58_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 59 }
+			hcb_sov_59_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 60 }
+			hcb_sov_60_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 61 }
+			hcb_sov_61_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 62 }
+			hcb_sov_62_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 63 }
+			hcb_sov_63_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 64 }
+			hcb_sov_64_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 65 }
+			hcb_sov_65_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 66 }
+			hcb_sov_66_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 67 }
+			hcb_sov_67_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 68 }
+			hcb_sov_68_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 69 }
+			hcb_sov_69_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 70 }
+			hcb_sov_70_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 71 }
+			hcb_sov_71_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 72 }
+			hcb_sov_72_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 73 }
+			hcb_sov_73_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 74 }
+			hcb_sov_74_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 75 }
+			hcb_sov_75_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 76 }
+			hcb_sov_76_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 77 }
+			hcb_sov_77_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 78 }
+			hcb_sov_78_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 79 }
+			hcb_sov_79_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 80 }
+			hcb_sov_80_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 81 }
+			hcb_sov_81_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 82 }
+			hcb_sov_82_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 83 }
+			hcb_sov_83_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 84 }
+			hcb_sov_84_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 85 }
+			hcb_sov_85_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 86 }
+			hcb_sov_86_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 87 }
+			hcb_sov_87_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 88 }
+			hcb_sov_88_ready = yes
+		}
+	}
+}

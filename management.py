@@ -39,15 +39,23 @@ def purchase(action, ok, price, index, name, after=""):
             block("AND", neg(flag("reserve")), f"has_political_power > {price - 1}.999"),
         ]
     )
+    # has_political_power compares whole PP in the live engine. Use a pair of
+    # fixed-point variables so e.g. 502.84 and 502.34 stay distinguishable.
     success = seq(
-        cond("has_political_power > fcb_before_cutoff", f"add_political_power = -{price}"),
-        add("paid", price),
+        tm("balance_now", "political_power"),
+        cond(
+            "check_variable = { fcb_balance_now > fcb_before_cutoff }",
+            f"add_political_power = -{price}",
+        ),
+        "subtract_from_temp_variable = { fcb_debit = political_power }",
+        add("paid", "fcb_debit"),
         setv("last_action", index),
         after,
         msg(f"Policy {name} | cost {price}"),
     )
     return cond(
         allow,
+        tm("debit", "political_power"),
         tm("before_cutoff", "political_power"),
         "subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }",
         action,
@@ -153,12 +161,19 @@ def politics_code():
 def construction_code():
     # The same shared slot count with and without ongoing projects reveals occupied queues.
     # Avoid using num_of_civilian_factories_available_for_projects as a count of idle builders.
-    def room(n, used):
-        return f"free_building_slots = {{ building = arms_factory size > {n} include_constructions = {used} }}"
+    def room(n, used, kind="arms_factory"):
+        return f"free_building_slots = {{ building = {kind} size > {n} include_constructions = {used} }}"
 
     busy = block(
         "fcb_queued_in_state",
-        oneof([block("AND", room(n, "no"), neg(room(n, "yes"))) for n in range(20)]),
+        # Only the queried building family is removed from the 'no' count.
+        oneof(
+            [
+                block("AND", room(n, "no", kind), neg(room(n, "yes", kind)))
+                for kind in ("arms_factory", "industrial_complex", "dockyard", "infrastructure")
+                for n in range(5 if kind == "infrastructure" else 25)
+            ]
+        ),
     )
     legal = block(
         "fcb_build_here",

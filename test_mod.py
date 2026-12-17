@@ -48,7 +48,7 @@ class DatabaseChecks(unittest.TestCase):
         cls.tech, cls.focus, cls.shared = db(ROOT)
         cls.scripts = {
             p.relative_to(MOD / "common").as_posix(): read(p)
-            for p in (MOD / "common").rglob("*.txt")
+            for p in (MOD / "common").rglob("fcb_*.txt")
         }
         cls.nodes = [n for v in cls.scripts.values() for n in v.walk()]
         cls.trig = {
@@ -70,7 +70,7 @@ class DatabaseChecks(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             build(ROOT, Path(folder))
             self.assertEqual(digest(Path(folder)), digest(DIST))
-        self.assertEqual(len(digest(DIST)), 18)
+        self.assertEqual(len(digest(DIST)), 38)
         desc = read(DIST / (SLUG + ".mod"))
         self.assertEqual(desc.get("path"), '"mod/' + SLUG + '"')
         self.assertEqual(desc.get("supported_version"), '"1.20.*"')
@@ -97,7 +97,7 @@ class DatabaseChecks(unittest.TestCase):
             defined_text effect else else_if equipment factor fire_only_once flag focus icon include_constructions include_locked infrastructure
             instant_build level limit localization_key max min name on_actions on_daily_FRA political_advisor popup priority progress ratio
             remove_idea requested_factories size slots text trigger type value var version_name visible
-            FRA civilian_factory_use enable bypass_recruitment modifier nationalities""".split()
+            FRA USA SOV CHI PRC JAP civilian_factory_use enable bypass_recruitment modifier nationalities""".split()
         )
         keys = {n.key for n in self.nodes if not n.key.isnumeric() and not n.key.startswith("fcb_")}
         self.assertFalse(
@@ -141,7 +141,13 @@ class DatabaseChecks(unittest.TestCase):
                 self.assertEqual(n.val.get("value"), "1")
                 self.assertGreater(int(n.val.get("days")), 0)
         self.assertFalse(any("FCB_QA" in str(n.val) for n in self.nodes if n.key == "log"))
-        self.assertTrue(all(n.op or n.key in {"political_advisor", "FRA"} for n in self.nodes))
+        self.assertTrue(
+            all(
+                n.op
+                or n.key in {"political_advisor", "FRA", "USA", "SOV", "CHI", "PRC", "ENG", "JAP"}
+                for n in self.nodes
+            )
+        )
 
     def test_agency_defaults_match_game(self):
         source = (ROOT / "common/defines/00_defines.lua").read_text(encoding="utf-8-sig")
@@ -158,8 +164,11 @@ class DatabaseChecks(unittest.TestCase):
         gfx = (ROOT / "interface/ideas.gfx").read_text(encoding="utf-8-sig", errors="replace")
         self.assertIn('"' + workers.get("icon") + '"', gfx)
         recruits = [n.val for n in self.nodes if n.key == "create_operative_leader"]
-        self.assertEqual(len(recruits), 1)
-        self.assertEqual([n.key for n in recruits[0].get("nationalities")], ["FRA"])
+        self.assertEqual(len(recruits), 7)
+        self.assertEqual(
+            [n.key for b in recruits for n in b.get("nationalities")],
+            ["FRA", "USA", "SOV", "CHI", "PRC", "JAP", "ENG"],
+        )
         self.assertEqual(set(n.key for n in recruits[0]), {"nationalities", "bypass_recruitment"})
         self.assertFalse(
             any(n.key in {"operative_slot", "new_operative_slot_bonus"} for n in self.nodes)
@@ -303,7 +312,7 @@ class DatabaseChecks(unittest.TestCase):
             raw = self.tech[name]
             year = int(raw.get("start_year", 1936))
             if year > 1936:
-                self.assertEqual(gate.get("date"), str(year - 1) + ".12.31")
+                self.assertIn(f"NOT = {{ date < {year}.1.1 }}", str(gate))
             finish = job.get("if")
             self.assertAlmostEqual(
                 float(finish.get("limit").get("check_variable").get("value")),

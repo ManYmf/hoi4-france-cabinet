@@ -784,7 +784,48 @@ fcb_agency_recruit = {
 			NOT = { has_country_flag = fcb_agency_recruit_delay }
 		}
 		set_temp_variable = { fcb_agents_before = num_of_operatives }
-		create_operative_leader = { bypass_recruitment = yes nationalities = { FRA } }
+		if = {
+			limit = {
+				tag = FRA
+			}
+			create_operative_leader = { bypass_recruitment = yes nationalities = { FRA } }
+		}
+		else_if = {
+			limit = {
+				tag = USA
+			}
+			create_operative_leader = { bypass_recruitment = yes nationalities = { USA } }
+		}
+		else_if = {
+			limit = {
+				tag = SOV
+			}
+			create_operative_leader = { bypass_recruitment = yes nationalities = { SOV } }
+		}
+		else_if = {
+			limit = {
+				tag = CHI
+			}
+			create_operative_leader = { bypass_recruitment = yes nationalities = { CHI } }
+		}
+		else_if = {
+			limit = {
+				tag = PRC
+			}
+			create_operative_leader = { bypass_recruitment = yes nationalities = { PRC } }
+		}
+		else_if = {
+			limit = {
+				tag = JAP
+			}
+			create_operative_leader = { bypass_recruitment = yes nationalities = { JAP } }
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+			}
+			create_operative_leader = { bypass_recruitment = yes nationalities = { ENG } }
+		}
 		if = {
 			limit = {
 				num_of_operatives > fcb_agents_before

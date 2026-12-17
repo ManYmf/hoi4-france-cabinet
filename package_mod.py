@@ -18,6 +18,15 @@ LANGUAGES = ("english", "simp_chinese")
 MOD_FILES = {
     "descriptor.mod",
     "common/on_actions/fcb_daily.txt",
+    "common/on_actions/hcb_daily.txt",
+    "common/decisions/hcb_controls.txt",
+    "common/decisions/categories/hcb_category.txt",
+    "common/scripted_localisation/hcb_panel.txt",
+    *(
+        f"common/scripted_{kind}/hcb_{name}.txt"
+        for kind in ("triggers", "effects")
+        for name in ("common", "research", "usa", "sov", "chi", "prc", "jap", "eng")
+    ),
     "common/dynamic_modifiers/fcb_agency.txt",
     "common/decisions/fcb_controls.txt",
     "common/decisions/categories/fcb_category.txt",

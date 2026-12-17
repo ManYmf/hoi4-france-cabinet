@@ -1,0 +1,1356 @@
+hcb_tech_1 = {
+	NOT = { has_tech = basic_machine_tools }
+	NOT = { is_researching_technology = basic_machine_tools }
+	can_research = basic_machine_tools
+}
+hcb_tech_2 = {
+	NOT = { has_tech = construction1 }
+	NOT = { is_researching_technology = construction1 }
+	can_research = construction1
+}
+hcb_tech_3 = {
+	NOT = { has_tech = electronic_mechanical_engineering }
+	NOT = { is_researching_technology = electronic_mechanical_engineering }
+	can_research = electronic_mechanical_engineering
+}
+hcb_tech_4 = {
+	NOT = { has_tech = improved_machine_tools }
+	NOT = { is_researching_technology = improved_machine_tools }
+	NOT = { date < 1937.1.1 }
+	has_tech = basic_machine_tools
+	can_research = improved_machine_tools
+}
+hcb_tech_5 = {
+	NOT = { has_tech = advanced_machine_tools }
+	NOT = { is_researching_technology = advanced_machine_tools }
+	NOT = { date < 1939.1.1 }
+	has_tech = improved_machine_tools
+	can_research = advanced_machine_tools
+}
+hcb_tech_6 = {
+	NOT = { has_tech = assembly_line_production }
+	NOT = { is_researching_technology = assembly_line_production }
+	NOT = { date < 1941.1.1 }
+	has_tech = advanced_machine_tools
+	can_research = assembly_line_production
+}
+hcb_tech_7 = {
+	NOT = { has_tech = streamlined_line }
+	NOT = { is_researching_technology = streamlined_line }
+	NOT = { date < 1943.1.1 }
+	has_tech = assembly_line_production
+	NOT = { has_tech = flexible_line }
+	NOT = { is_researching_technology = flexible_line }
+	can_research = streamlined_line
+}
+hcb_tech_8 = {
+	NOT = { has_tech = concentrated_industry }
+	NOT = { is_researching_technology = concentrated_industry }
+	has_tech = basic_machine_tools
+	NOT = { has_tech = dispersed_industry }
+	NOT = { is_researching_technology = dispersed_industry }
+	can_research = concentrated_industry
+}
+hcb_tech_9 = {
+	NOT = { has_tech = dispersed_industry }
+	NOT = { is_researching_technology = dispersed_industry }
+	has_tech = basic_machine_tools
+	NOT = { has_tech = concentrated_industry }
+	NOT = { is_researching_technology = concentrated_industry }
+	can_research = dispersed_industry
+}
+hcb_tech_10 = {
+	NOT = { has_tech = construction2 }
+	NOT = { is_researching_technology = construction2 }
+	NOT = { date < 1937.1.1 }
+	has_tech = construction1
+	can_research = construction2
+}
+hcb_tech_11 = {
+	NOT = { has_tech = construction3 }
+	NOT = { is_researching_technology = construction3 }
+	NOT = { date < 1939.1.1 }
+	has_tech = construction2
+	can_research = construction3
+}
+hcb_tech_12 = {
+	NOT = { has_tech = construction4 }
+	NOT = { is_researching_technology = construction4 }
+	NOT = { date < 1941.1.1 }
+	has_tech = construction3
+	can_research = construction4
+}
+hcb_tech_13 = {
+	NOT = { has_tech = construction5 }
+	NOT = { is_researching_technology = construction5 }
+	NOT = { date < 1943.1.1 }
+	has_tech = construction4
+	can_research = construction5
+}
+hcb_tech_14 = {
+	NOT = { has_tech = concentrated_industry2 }
+	NOT = { is_researching_technology = concentrated_industry2 }
+	NOT = { date < 1937.1.1 }
+	has_tech = concentrated_industry
+	can_research = concentrated_industry2
+}
+hcb_tech_15 = {
+	NOT = { has_tech = dispersed_industry2 }
+	NOT = { is_researching_technology = dispersed_industry2 }
+	NOT = { date < 1937.1.1 }
+	has_tech = dispersed_industry
+	can_research = dispersed_industry2
+}
+hcb_tech_16 = {
+	NOT = { has_tech = concentrated_industry3 }
+	NOT = { is_researching_technology = concentrated_industry3 }
+	NOT = { date < 1939.1.1 }
+	has_tech = concentrated_industry2
+	can_research = concentrated_industry3
+}
+hcb_tech_17 = {
+	NOT = { has_tech = dispersed_industry3 }
+	NOT = { is_researching_technology = dispersed_industry3 }
+	NOT = { date < 1939.1.1 }
+	has_tech = dispersed_industry2
+	can_research = dispersed_industry3
+}
+hcb_tech_18 = {
+	NOT = { has_tech = concentrated_industry4 }
+	NOT = { is_researching_technology = concentrated_industry4 }
+	NOT = { date < 1941.1.1 }
+	has_tech = concentrated_industry3
+	can_research = concentrated_industry4
+}
+hcb_tech_19 = {
+	NOT = { has_tech = dispersed_industry4 }
+	NOT = { is_researching_technology = dispersed_industry4 }
+	NOT = { date < 1941.1.1 }
+	has_tech = dispersed_industry3
+	can_research = dispersed_industry4
+}
+hcb_tech_20 = {
+	NOT = { has_tech = concentrated_industry5 }
+	NOT = { is_researching_technology = concentrated_industry5 }
+	NOT = { date < 1943.1.1 }
+	has_tech = concentrated_industry4
+	can_research = concentrated_industry5
+}
+hcb_tech_21 = {
+	NOT = { has_tech = dispersed_industry5 }
+	NOT = { is_researching_technology = dispersed_industry5 }
+	NOT = { date < 1943.1.1 }
+	has_tech = dispersed_industry4
+	can_research = dispersed_industry5
+}
+hcb_tech_22 = {
+	NOT = { has_tech = mechanical_computing }
+	NOT = { is_researching_technology = mechanical_computing }
+	has_tech = electronic_mechanical_engineering
+	can_research = mechanical_computing
+}
+hcb_tech_23 = {
+	NOT = { has_tech = computing_machine }
+	NOT = { is_researching_technology = computing_machine }
+	NOT = { date < 1938.1.1 }
+	has_tech = mechanical_computing
+	can_research = computing_machine
+}
+hcb_tech_24 = {
+	NOT = { has_tech = improved_computing_machine }
+	NOT = { is_researching_technology = improved_computing_machine }
+	NOT = { date < 1940.1.1 }
+	has_tech = computing_machine
+	can_research = improved_computing_machine
+}
+hcb_tech_25 = {
+	NOT = { has_tech = advanced_computing_machine }
+	NOT = { is_researching_technology = advanced_computing_machine }
+	NOT = { date < 1942.1.1 }
+	has_tech = improved_computing_machine
+	can_research = advanced_computing_machine
+}
+hcb_tech_26 = {
+	NOT = { has_tech = radio }
+	NOT = { is_researching_technology = radio }
+	has_tech = electronic_mechanical_engineering
+	can_research = radio
+}
+hcb_tech_27 = {
+	NOT = { has_tech = improved_radio }
+	NOT = { is_researching_technology = improved_radio }
+	NOT = { date < 1938.1.1 }
+	has_tech = radio
+	can_research = improved_radio
+}
+hcb_tech_28 = {
+	NOT = { has_tech = advanced_radio }
+	NOT = { is_researching_technology = advanced_radio }
+	NOT = { date < 1941.1.1 }
+	has_tech = improved_radio
+	can_research = advanced_radio
+}
+hcb_tech_29 = {
+	NOT = { has_tech = infantry_weapons }
+	NOT = { is_researching_technology = infantry_weapons }
+	can_research = infantry_weapons
+}
+hcb_tech_30 = {
+	NOT = { has_tech = infantry_weapons1 }
+	NOT = { is_researching_technology = infantry_weapons1 }
+	has_tech = infantry_weapons
+	can_research = infantry_weapons1
+}
+hcb_tech_31 = {
+	NOT = { has_tech = tech_support }
+	NOT = { is_researching_technology = tech_support }
+	can_research = tech_support
+}
+hcb_tech_32 = {
+	NOT = { has_tech = tech_engineers }
+	NOT = { is_researching_technology = tech_engineers }
+	has_tech = tech_support
+	can_research = tech_engineers
+}
+hcb_tech_33 = {
+	NOT = { has_tech = gw_artillery }
+	NOT = { is_researching_technology = gw_artillery }
+	can_research = gw_artillery
+}
+hcb_tech_34 = {
+	NOT = { has_tech = tech_trucks }
+	NOT = { is_researching_technology = tech_trucks }
+	can_research = tech_trucks
+}
+hcb_tech_35 = {
+	NOT = { has_tech = motorised_infantry }
+	NOT = { is_researching_technology = motorised_infantry }
+	has_tech = tech_trucks
+	can_research = motorised_infantry
+}
+hcb_tech_36 = {
+	NOT = { has_tech = basic_train }
+	NOT = { is_researching_technology = basic_train }
+	can_research = basic_train
+}
+hcb_tech_37 = {
+	NOT = { has_tech = support_weapons }
+	NOT = { is_researching_technology = support_weapons }
+	can_research = support_weapons
+}
+hcb_tech_38 = {
+	NOT = { has_tech = infantry_weapons2 }
+	NOT = { is_researching_technology = infantry_weapons2 }
+	NOT = { date < 1938.1.1 }
+	has_tech = infantry_weapons1
+	can_research = infantry_weapons2
+}
+hcb_tech_39 = {
+	NOT = { has_tech = improved_infantry_weapons }
+	NOT = { is_researching_technology = improved_infantry_weapons }
+	NOT = { date < 1939.1.1 }
+	has_tech = infantry_weapons2
+	can_research = improved_infantry_weapons
+}
+hcb_tech_40 = {
+	NOT = { has_tech = advanced_infantry_weapons }
+	NOT = { is_researching_technology = advanced_infantry_weapons }
+	NOT = { date < 1942.1.1 }
+	has_tech = improved_infantry_weapons_2
+	can_research = advanced_infantry_weapons
+}
+hcb_tech_41 = {
+	NOT = { has_tech = improved_infantry_weapons_2 }
+	NOT = { is_researching_technology = improved_infantry_weapons_2 }
+	NOT = { date < 1940.1.1 }
+	has_tech = improved_infantry_weapons
+	can_research = improved_infantry_weapons_2
+}
+hcb_tech_42 = {
+	NOT = { has_tech = support_weapons2 }
+	NOT = { is_researching_technology = support_weapons2 }
+	NOT = { date < 1938.1.1 }
+	has_tech = support_weapons
+	can_research = support_weapons2
+}
+hcb_tech_43 = {
+	NOT = { has_tech = support_weapons3 }
+	NOT = { is_researching_technology = support_weapons3 }
+	NOT = { date < 1940.1.1 }
+	has_tech = support_weapons2
+	can_research = support_weapons3
+}
+hcb_tech_44 = {
+	NOT = { has_tech = support_weapons4 }
+	NOT = { is_researching_technology = support_weapons4 }
+	NOT = { date < 1942.1.1 }
+	has_tech = support_weapons3
+	can_research = support_weapons4
+}
+hcb_tech_45 = {
+	NOT = { has_tech = tech_engineers2 }
+	NOT = { is_researching_technology = tech_engineers2 }
+	NOT = { date < 1939.1.1 }
+	has_tech = tech_engineers
+	can_research = tech_engineers2
+}
+hcb_tech_46 = {
+	NOT = { has_tech = tech_engineers3 }
+	NOT = { is_researching_technology = tech_engineers3 }
+	NOT = { date < 1942.1.1 }
+	has_tech = tech_engineers2
+	can_research = tech_engineers3
+}
+hcb_tech_47 = {
+	NOT = { has_tech = interwar_artillery }
+	NOT = { is_researching_technology = interwar_artillery }
+	has_tech = gw_artillery
+	can_research = interwar_artillery
+}
+hcb_tech_48 = {
+	NOT = { has_tech = artillery1 }
+	NOT = { is_researching_technology = artillery1 }
+	NOT = { date < 1939.1.1 }
+	has_tech = interwar_artillery
+	can_research = artillery1
+}
+hcb_tech_49 = {
+	NOT = { has_tech = artillery2 }
+	NOT = { is_researching_technology = artillery2 }
+	NOT = { date < 1940.1.1 }
+	has_tech = artillery1
+	can_research = artillery2
+}
+hcb_tech_50 = {
+	NOT = { has_tech = artillery3 }
+	NOT = { is_researching_technology = artillery3 }
+	NOT = { date < 1941.1.1 }
+	has_tech = artillery2
+	can_research = artillery3
+}
+hcb_tech_51 = {
+	NOT = { has_tech = artillery4 }
+	NOT = { is_researching_technology = artillery4 }
+	NOT = { date < 1942.1.1 }
+	has_tech = artillery3
+	can_research = artillery4
+}
+hcb_tech_52 = {
+	NOT = { has_tech = interwar_antiair }
+	NOT = { is_researching_technology = interwar_antiair }
+	has_tech = gw_artillery
+	can_research = interwar_antiair
+}
+hcb_tech_53 = {
+	NOT = { has_tech = antiair1 }
+	NOT = { is_researching_technology = antiair1 }
+	NOT = { date < 1939.1.1 }
+	has_tech = interwar_antiair
+	can_research = antiair1
+}
+hcb_tech_54 = {
+	NOT = { has_tech = antiair2 }
+	NOT = { is_researching_technology = antiair2 }
+	NOT = { date < 1940.1.1 }
+	has_tech = antiair1
+	can_research = antiair2
+}
+hcb_tech_55 = {
+	NOT = { has_tech = antiair3 }
+	NOT = { is_researching_technology = antiair3 }
+	NOT = { date < 1941.1.1 }
+	has_tech = antiair2
+	can_research = antiair3
+}
+hcb_tech_56 = {
+	NOT = { has_tech = antiair4 }
+	NOT = { is_researching_technology = antiair4 }
+	NOT = { date < 1942.1.1 }
+	has_tech = antiair3
+	can_research = antiair4
+}
+hcb_tech_57 = {
+	NOT = { has_tech = tech_logistics_company }
+	NOT = { is_researching_technology = tech_logistics_company }
+	has_tech = tech_support
+	has_tech = motorised_infantry
+	can_research = tech_logistics_company
+}
+hcb_tech_58 = {
+	NOT = { has_tech = tech_logistics_company2 }
+	NOT = { is_researching_technology = tech_logistics_company2 }
+	NOT = { date < 1939.1.1 }
+	has_tech = tech_logistics_company
+	can_research = tech_logistics_company2
+}
+hcb_tech_59 = {
+	NOT = { has_tech = wartime_train }
+	NOT = { is_researching_technology = wartime_train }
+	NOT = { date < 1939.1.1 }
+	has_tech = basic_train
+	can_research = wartime_train
+}
+hcb_tech_60 = {
+	NOT = { has_tech = tech_logistics_company3 }
+	NOT = { is_researching_technology = tech_logistics_company3 }
+	NOT = { date < 1942.1.1 }
+	has_tech = tech_logistics_company2
+	can_research = tech_logistics_company3
+}
+hcb_tech_61 = {
+	NOT = { has_tech = tech_recon }
+	NOT = { is_researching_technology = tech_recon }
+	has_tech = tech_support
+	can_research = tech_recon
+}
+hcb_tech_62 = {
+	NOT = { has_tech = tech_recon2 }
+	NOT = { is_researching_technology = tech_recon2 }
+	NOT = { date < 1939.1.1 }
+	has_tech = tech_recon
+	can_research = tech_recon2
+}
+hcb_tech_63 = {
+	NOT = { has_tech = tech_recon3 }
+	NOT = { is_researching_technology = tech_recon3 }
+	NOT = { date < 1942.1.1 }
+	has_tech = tech_recon2
+	can_research = tech_recon3
+}
+hcb_tech_64 = {
+	NOT = { has_tech = tech_maintenance_company }
+	NOT = { is_researching_technology = tech_maintenance_company }
+	has_tech = tech_support
+	can_research = tech_maintenance_company
+}
+hcb_tech_65 = {
+	NOT = { has_tech = tech_maintenance_company2 }
+	NOT = { is_researching_technology = tech_maintenance_company2 }
+	NOT = { date < 1939.1.1 }
+	has_tech = tech_maintenance_company
+	can_research = tech_maintenance_company2
+}
+hcb_tech_66 = {
+	NOT = { has_tech = tech_maintenance_company3 }
+	NOT = { is_researching_technology = tech_maintenance_company3 }
+	NOT = { date < 1942.1.1 }
+	has_tech = tech_maintenance_company2
+	can_research = tech_maintenance_company3
+}
+hcb_tech_67 = {
+	NOT = { has_tech = tech_mountaineers }
+	NOT = { is_researching_technology = tech_mountaineers }
+	can_research = tech_mountaineers
+}
+hcb_tech_68 = {
+	NOT = { has_tech = tech_mountaineers2 }
+	NOT = { is_researching_technology = tech_mountaineers2 }
+	NOT = { date < 1939.1.1 }
+	has_tech = tech_mountaineers
+	can_research = tech_mountaineers2
+}
+hcb_tech_69 = {
+	NOT = { has_tech = tech_mountaineers3 }
+	NOT = { is_researching_technology = tech_mountaineers3 }
+	NOT = { date < 1943.1.1 }
+	has_tech = tech_mountaineers2
+	can_research = tech_mountaineers3
+}
+hcb_tech_70 = {
+	NOT = { has_tech = tech_field_hospital }
+	NOT = { is_researching_technology = tech_field_hospital }
+	has_tech = tech_support
+	has_tech = motorised_infantry
+	can_research = tech_field_hospital
+}
+hcb_tech_71 = {
+	NOT = { has_tech = tech_field_hospital2 }
+	NOT = { is_researching_technology = tech_field_hospital2 }
+	NOT = { date < 1939.1.1 }
+	has_tech = tech_field_hospital
+	can_research = tech_field_hospital2
+}
+hcb_tech_72 = {
+	NOT = { has_tech = tech_field_hospital3 }
+	NOT = { is_researching_technology = tech_field_hospital3 }
+	NOT = { date < 1942.1.1 }
+	has_tech = tech_field_hospital2
+	can_research = tech_field_hospital3
+}
+hcb_tech_73 = {
+	NOT = { has_tech = infantry_at }
+	NOT = { is_researching_technology = infantry_at }
+	NOT = { date < 1942.1.1 }
+	has_tech = improved_infantry_weapons
+	can_research = infantry_at
+}
+hcb_tech_74 = {
+	NOT = { has_tech = infantry_at2 }
+	NOT = { is_researching_technology = infantry_at2 }
+	NOT = { date < 1943.1.1 }
+	has_tech = infantry_at
+	can_research = infantry_at2
+}
+hcb_tech_75 = {
+	NOT = { has_tech = tech_signal_company }
+	NOT = { is_researching_technology = tech_signal_company }
+	has_tech = tech_support
+	has_tech = radio
+	has_tech = motorised_infantry
+	can_research = tech_signal_company
+}
+hcb_tech_76 = {
+	NOT = { has_tech = tech_signal_company2 }
+	NOT = { is_researching_technology = tech_signal_company2 }
+	NOT = { date < 1939.1.1 }
+	has_tech = tech_signal_company
+	can_research = tech_signal_company2
+}
+hcb_tech_77 = {
+	NOT = { has_tech = tech_signal_company3 }
+	NOT = { is_researching_technology = tech_signal_company3 }
+	NOT = { date < 1942.1.1 }
+	has_tech = tech_signal_company2
+	can_research = tech_signal_company3
+}
+hcb_tech_78 = {
+	NOT = { has_tech = night_vision }
+	NOT = { is_researching_technology = night_vision }
+	NOT = { date < 1943.1.1 }
+	can_research = night_vision
+}
+hcb_tech_79 = {
+	NOT = { has_tech = iw_small_airframe }
+	NOT = { is_researching_technology = iw_small_airframe }
+	has_dlc = "By Blood Alone"
+	can_research = iw_small_airframe
+}
+hcb_tech_80 = {
+	NOT = { has_tech = engines_1 }
+	NOT = { is_researching_technology = engines_1 }
+	has_dlc = "By Blood Alone"
+	can_research = engines_1
+}
+hcb_tech_81 = {
+	NOT = { has_tech = basic_small_airframe }
+	NOT = { is_researching_technology = basic_small_airframe }
+	has_dlc = "By Blood Alone"
+	has_tech = iw_small_airframe
+	can_research = basic_small_airframe
+}
+hcb_tech_82 = {
+	NOT = { has_tech = engines_2 }
+	NOT = { is_researching_technology = engines_2 }
+	has_dlc = "By Blood Alone"
+	has_tech = engines_1
+	can_research = engines_2
+}
+hcb_tech_83 = {
+	NOT = { has_tech = aa_lmg }
+	NOT = { is_researching_technology = aa_lmg }
+	has_dlc = "By Blood Alone"
+	can_research = aa_lmg
+}
+hcb_tech_84 = {
+	NOT = { has_tech = improved_small_airframe }
+	NOT = { is_researching_technology = improved_small_airframe }
+	NOT = { date < 1940.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = basic_small_airframe
+	can_research = improved_small_airframe
+}
+hcb_tech_85 = {
+	NOT = { has_tech = engines_3 }
+	NOT = { is_researching_technology = engines_3 }
+	NOT = { date < 1940.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = engines_2
+	can_research = engines_3
+}
+hcb_tech_86 = {
+	NOT = { has_tech = aa_hmg }
+	NOT = { is_researching_technology = aa_hmg }
+	NOT = { date < 1939.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = aa_lmg
+	can_research = aa_hmg
+}
+hcb_tech_87 = {
+	NOT = { has_tech = advanced_small_airframe }
+	NOT = { is_researching_technology = advanced_small_airframe }
+	NOT = { date < 1944.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = improved_small_airframe
+	can_research = advanced_small_airframe
+}
+hcb_tech_88 = {
+	NOT = { has_tech = engines_4 }
+	NOT = { is_researching_technology = engines_4 }
+	NOT = { date < 1944.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = engines_3
+	can_research = engines_4
+}
+hcb_tech_89 = {
+	NOT = { has_tech = survivability_studies }
+	NOT = { is_researching_technology = survivability_studies }
+	NOT = { date < 1939.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = aa_lmg
+	can_research = survivability_studies
+}
+hcb_tech_90 = {
+	NOT = { has_tech = range_improvements }
+	NOT = { is_researching_technology = range_improvements }
+	has_dlc = "By Blood Alone"
+	has_tech = engines_1
+	can_research = range_improvements
+}
+hcb_tech_91 = {
+	NOT = { has_tech = early_bombs }
+	NOT = { is_researching_technology = early_bombs }
+	has_dlc = "By Blood Alone"
+	can_research = early_bombs
+}
+hcb_tech_92 = {
+	NOT = { has_tech = aa_cannon_1 }
+	NOT = { is_researching_technology = aa_cannon_1 }
+	NOT = { date < 1939.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = aa_lmg
+	can_research = aa_cannon_1
+}
+hcb_tech_93 = {
+	NOT = { has_tech = aa_cannon_2 }
+	NOT = { is_researching_technology = aa_cannon_2 }
+	NOT = { date < 1943.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = aa_cannon_1
+	can_research = aa_cannon_2
+}
+hcb_tech_94 = {
+	NOT = { has_tech = early_fighter }
+	NOT = { is_researching_technology = early_fighter }
+	NOT = { has_dlc = "By Blood Alone" }
+	can_research = early_fighter
+}
+hcb_tech_95 = {
+	NOT = { has_tech = fighter1 }
+	NOT = { is_researching_technology = fighter1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = early_fighter
+	can_research = fighter1
+}
+hcb_tech_96 = {
+	NOT = { has_tech = fighter2 }
+	NOT = { is_researching_technology = fighter2 }
+	NOT = { date < 1940.1.1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = fighter1
+	can_research = fighter2
+}
+hcb_tech_97 = {
+	NOT = { has_tech = fighter3 }
+	NOT = { is_researching_technology = fighter3 }
+	NOT = { date < 1944.1.1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = fighter2
+	can_research = fighter3
+}
+hcb_tech_98 = {
+	NOT = { has_tech = CAS1 }
+	NOT = { is_researching_technology = CAS1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = early_fighter
+	can_research = CAS1
+}
+hcb_tech_99 = {
+	NOT = { has_tech = CAS2 }
+	NOT = { is_researching_technology = CAS2 }
+	NOT = { date < 1940.1.1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = CAS1
+	can_research = CAS2
+}
+hcb_tech_100 = {
+	NOT = { has_tech = CAS3 }
+	NOT = { is_researching_technology = CAS3 }
+	NOT = { date < 1944.1.1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = CAS2
+	can_research = CAS3
+}
+hcb_tech_101 = {
+	NOT = { has_tech = iw_medium_airframe }
+	NOT = { is_researching_technology = iw_medium_airframe }
+	has_dlc = "By Blood Alone"
+	can_research = iw_medium_airframe
+}
+hcb_tech_102 = {
+	NOT = { has_tech = basic_medium_airframe }
+	NOT = { is_researching_technology = basic_medium_airframe }
+	has_dlc = "By Blood Alone"
+	has_tech = iw_medium_airframe
+	can_research = basic_medium_airframe
+}
+hcb_tech_103 = {
+	NOT = { has_tech = improved_medium_airframe }
+	NOT = { is_researching_technology = improved_medium_airframe }
+	NOT = { date < 1940.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = basic_medium_airframe
+	can_research = improved_medium_airframe
+}
+hcb_tech_104 = {
+	NOT = { has_tech = advanced_medium_airframe }
+	NOT = { is_researching_technology = advanced_medium_airframe }
+	NOT = { date < 1944.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = improved_medium_airframe
+	can_research = advanced_medium_airframe
+}
+hcb_tech_105 = {
+	NOT = { has_tech = air_torpedoe_1 }
+	NOT = { is_researching_technology = air_torpedoe_1 }
+	has_dlc = "By Blood Alone"
+	can_research = air_torpedoe_1
+}
+hcb_tech_106 = {
+	NOT = { has_tech = air_torpedoe_2 }
+	NOT = { is_researching_technology = air_torpedoe_2 }
+	NOT = { date < 1940.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = air_torpedoe_1
+	can_research = air_torpedoe_2
+}
+hcb_tech_107 = {
+	NOT = { has_tech = air_torpedoe_3 }
+	NOT = { is_researching_technology = air_torpedoe_3 }
+	NOT = { date < 1944.1.1 }
+	has_dlc = "By Blood Alone"
+	has_tech = air_torpedoe_2
+	can_research = air_torpedoe_3
+}
+hcb_tech_108 = {
+	NOT = { has_tech = naval_bomber1 }
+	NOT = { is_researching_technology = naval_bomber1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = early_fighter
+	can_research = naval_bomber1
+}
+hcb_tech_109 = {
+	NOT = { has_tech = naval_bomber2 }
+	NOT = { is_researching_technology = naval_bomber2 }
+	NOT = { date < 1940.1.1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = naval_bomber1
+	can_research = naval_bomber2
+}
+hcb_tech_110 = {
+	NOT = { has_tech = naval_bomber3 }
+	NOT = { is_researching_technology = naval_bomber3 }
+	NOT = { date < 1944.1.1 }
+	NOT = { has_dlc = "By Blood Alone" }
+	has_tech = naval_bomber2
+	can_research = naval_bomber3
+}
+hcb_tech_111 = {
+	NOT = { has_tech = cavity_magnatron }
+	NOT = { is_researching_technology = cavity_magnatron }
+	NOT = { date < 1938.1.1 }
+	OR = {
+		has_tech = electronic_mechanical_engineering
+		has_tech = radio_detection
+	}
+	ROOT = { is_special_project_completed = sp:sp_air_radar }
+	can_research = cavity_magnatron
+}
+hcb_tech_112 = {
+	NOT = { has_tech = centimetric_radar }
+	NOT = { is_researching_technology = centimetric_radar }
+	NOT = { date < 1940.1.1 }
+	has_tech = cavity_magnatron
+	ROOT = { is_special_project_completed = sp:sp_air_radar }
+	can_research = centimetric_radar
+}
+hcb_tech_113 = {
+	NOT = { has_tech = phased_array }
+	NOT = { is_researching_technology = phased_array }
+	NOT = { date < 1941.1.1 }
+	has_tech = centimetric_radar
+	ROOT = { is_special_project_completed = sp:sp_air_radar }
+	can_research = phased_array
+}
+hcb_tech_114 = {
+	NOT = { has_tech = monopulse_radar }
+	NOT = { is_researching_technology = monopulse_radar }
+	NOT = { date < 1942.1.1 }
+	has_tech = phased_array
+	ROOT = { is_special_project_completed = sp:sp_air_radar }
+	can_research = monopulse_radar
+}
+hcb_tech_115 = {
+	NOT = { has_tech = basic_encryption }
+	NOT = { is_researching_technology = basic_encryption }
+	NOT = { date < 1938.1.1 }
+	NOT = { has_dlc = "La Resistance" }
+	has_tech = computing_machine
+	can_research = basic_encryption
+}
+hcb_tech_116 = {
+	NOT = { has_tech = basic_decryption }
+	NOT = { is_researching_technology = basic_decryption }
+	NOT = { date < 1938.1.1 }
+	NOT = { has_dlc = "La Resistance" }
+	has_tech = computing_machine
+	can_research = basic_decryption
+}
+hcb_tech_117 = {
+	NOT = { has_tech = improved_encryption }
+	NOT = { is_researching_technology = improved_encryption }
+	NOT = { date < 1940.1.1 }
+	NOT = { has_dlc = "La Resistance" }
+	has_tech = improved_computing_machine
+	can_research = improved_encryption
+}
+hcb_tech_118 = {
+	NOT = { has_tech = improved_decryption }
+	NOT = { is_researching_technology = improved_decryption }
+	NOT = { date < 1940.1.1 }
+	NOT = { has_dlc = "La Resistance" }
+	has_tech = improved_computing_machine
+	can_research = improved_decryption
+}
+hcb_tech_119 = {
+	NOT = { has_tech = advanced_encryption }
+	NOT = { is_researching_technology = advanced_encryption }
+	NOT = { date < 1942.1.1 }
+	NOT = { has_dlc = "La Resistance" }
+	has_tech = advanced_computing_machine
+	can_research = advanced_encryption
+}
+hcb_tech_120 = {
+	NOT = { has_tech = advanced_decryption }
+	NOT = { is_researching_technology = advanced_decryption }
+	NOT = { date < 1942.1.1 }
+	NOT = { has_dlc = "La Resistance" }
+	has_tech = advanced_computing_machine
+	can_research = advanced_decryption
+}
+hcb_tech_121 = {
+	NOT = { has_tech = early_ship_hull_light }
+	NOT = { is_researching_technology = early_ship_hull_light }
+	has_dlc = "Man the Guns"
+	can_research = early_ship_hull_light
+}
+hcb_tech_122 = {
+	NOT = { has_tech = basic_ship_hull_light }
+	NOT = { is_researching_technology = basic_ship_hull_light }
+	has_dlc = "Man the Guns"
+	has_tech = early_ship_hull_light
+	can_research = basic_ship_hull_light
+}
+hcb_tech_123 = {
+	NOT = { has_tech = sonar }
+	NOT = { is_researching_technology = sonar }
+	has_dlc = "Man the Guns"
+	has_tech = early_ship_hull_light
+	can_research = sonar
+}
+hcb_tech_124 = {
+	NOT = { has_tech = improved_sonar }
+	NOT = { is_researching_technology = improved_sonar }
+	has_dlc = "Man the Guns"
+	has_tech = sonar
+	can_research = improved_sonar
+}
+hcb_tech_125 = {
+	NOT = { has_tech = basic_depth_charges }
+	NOT = { is_researching_technology = basic_depth_charges }
+	has_dlc = "Man the Guns"
+	has_tech = early_ship_hull_light
+	can_research = basic_depth_charges
+}
+hcb_tech_126 = {
+	NOT = { has_tech = improved_depth_charges }
+	NOT = { is_researching_technology = improved_depth_charges }
+	has_dlc = "Man the Guns"
+	has_tech = basic_depth_charges
+	can_research = improved_depth_charges
+}
+hcb_tech_127 = {
+	NOT = { has_tech = improved_ship_hull_light }
+	NOT = { is_researching_technology = improved_ship_hull_light }
+	NOT = { date < 1939.1.1 }
+	has_dlc = "Man the Guns"
+	has_tech = basic_ship_hull_light
+	can_research = improved_ship_hull_light
+}
+hcb_tech_128 = {
+	NOT = { has_tech = damage_control_1 }
+	NOT = { is_researching_technology = damage_control_1 }
+	has_dlc = "Man the Guns"
+	can_research = damage_control_1
+}
+hcb_tech_129 = {
+	NOT = { has_tech = damage_control_2 }
+	NOT = { is_researching_technology = damage_control_2 }
+	has_dlc = "Man the Guns"
+	has_tech = damage_control_1
+	can_research = damage_control_2
+}
+hcb_tech_130 = {
+	NOT = { has_tech = advanced_sonar }
+	NOT = { is_researching_technology = advanced_sonar }
+	NOT = { date < 1939.1.1 }
+	has_dlc = "Man the Guns"
+	has_tech = improved_sonar
+	can_research = advanced_sonar
+}
+hcb_tech_131 = {
+	NOT = { has_tech = advanced_depth_charges }
+	NOT = { is_researching_technology = advanced_depth_charges }
+	NOT = { date < 1939.1.1 }
+	has_dlc = "Man the Guns"
+	has_tech = improved_depth_charges
+	can_research = advanced_depth_charges
+}
+hcb_tech_132 = {
+	NOT = { has_tech = advanced_ship_hull_light }
+	NOT = { is_researching_technology = advanced_ship_hull_light }
+	NOT = { date < 1943.1.1 }
+	has_dlc = "Man the Guns"
+	has_tech = improved_ship_hull_light
+	can_research = advanced_ship_hull_light
+}
+hcb_tech_133 = {
+	NOT = { has_tech = damage_control_3 }
+	NOT = { is_researching_technology = damage_control_3 }
+	has_dlc = "Man the Guns"
+	has_tech = damage_control_2
+	can_research = damage_control_3
+}
+hcb_tech_134 = {
+	NOT = { has_tech = early_destroyer }
+	NOT = { is_researching_technology = early_destroyer }
+	NOT = { has_dlc = "Man the Guns" }
+	can_research = early_destroyer
+}
+hcb_tech_135 = {
+	NOT = { has_tech = basic_destroyer }
+	NOT = { is_researching_technology = basic_destroyer }
+	NOT = { has_dlc = "Man the Guns" }
+	has_tech = early_destroyer
+	can_research = basic_destroyer
+}
+hcb_tech_136 = {
+	NOT = { has_tech = improved_destroyer }
+	NOT = { is_researching_technology = improved_destroyer }
+	NOT = { date < 1940.1.1 }
+	NOT = { has_dlc = "Man the Guns" }
+	has_tech = basic_destroyer
+	can_research = improved_destroyer
+}
+hcb_tech_137 = {
+	NOT = { has_tech = advanced_destroyer }
+	NOT = { is_researching_technology = advanced_destroyer }
+	NOT = { date < 1944.1.1 }
+	NOT = { has_dlc = "Man the Guns" }
+	has_tech = improved_destroyer
+	can_research = advanced_destroyer
+}
+hcb_tech_138 = {
+	NOT = { has_tech = early_ship_hull_carrier }
+	NOT = { is_researching_technology = early_ship_hull_carrier }
+	has_dlc = "Man the Guns"
+	can_research = early_ship_hull_carrier
+}
+hcb_tech_139 = {
+	NOT = { has_tech = basic_ship_hull_carrier }
+	NOT = { is_researching_technology = basic_ship_hull_carrier }
+	has_dlc = "Man the Guns"
+	has_tech = early_ship_hull_carrier
+	can_research = basic_ship_hull_carrier
+}
+hcb_tech_140 = {
+	NOT = { has_tech = improved_ship_hull_carrier }
+	NOT = { is_researching_technology = improved_ship_hull_carrier }
+	NOT = { date < 1939.1.1 }
+	has_dlc = "Man the Guns"
+	has_tech = basic_ship_hull_carrier
+	can_research = improved_ship_hull_carrier
+}
+hcb_tech_141 = {
+	NOT = { has_tech = advanced_ship_hull_carrier }
+	NOT = { is_researching_technology = advanced_ship_hull_carrier }
+	NOT = { date < 1943.1.1 }
+	has_dlc = "Man the Guns"
+	has_tech = improved_ship_hull_carrier
+	can_research = advanced_ship_hull_carrier
+}
+hcb_tech_142 = {
+	NOT = { has_tech = mtg_transport }
+	NOT = { is_researching_technology = mtg_transport }
+	has_dlc = "Man the Guns"
+	can_research = mtg_transport
+}
+hcb_tech_143 = {
+	NOT = { has_tech = mtg_landing_craft }
+	NOT = { is_researching_technology = mtg_landing_craft }
+	NOT = { date < 1940.1.1 }
+	has_dlc = "Man the Guns"
+	has_tech = mtg_transport
+	can_research = mtg_landing_craft
+}
+hcb_tech_144 = {
+	NOT = { has_tech = mtg_tank_landing_craft }
+	NOT = { is_researching_technology = mtg_tank_landing_craft }
+	NOT = { date < 1944.1.1 }
+	has_dlc = "Man the Guns"
+	has_tech = mtg_landing_craft
+	can_research = mtg_tank_landing_craft
+}
+hcb_tech_145 = {
+	NOT = { has_tech = transport }
+	NOT = { is_researching_technology = transport }
+	NOT = { has_dlc = "Man the Guns" }
+	can_research = transport
+}
+hcb_tech_146 = {
+	NOT = { has_tech = landing_craft }
+	NOT = { is_researching_technology = landing_craft }
+	NOT = { date < 1940.1.1 }
+	NOT = { has_dlc = "Man the Guns" }
+	has_tech = transport
+	can_research = landing_craft
+}
+hcb_tech_147 = {
+	NOT = { has_tech = tank_landing_craft }
+	NOT = { is_researching_technology = tank_landing_craft }
+	NOT = { date < 1944.1.1 }
+	NOT = { has_dlc = "Man the Guns" }
+	has_tech = landing_craft
+	can_research = tank_landing_craft
+}
+hcb_tech_148 = {
+	NOT = { has_tech = marines }
+	NOT = { is_researching_technology = marines }
+	can_research = marines
+}
+hcb_tech_149 = {
+	NOT = { has_tech = marines2 }
+	NOT = { is_researching_technology = marines2 }
+	NOT = { date < 1939.1.1 }
+	has_tech = marines
+	can_research = marines2
+}
+hcb_tech_150 = {
+	NOT = { has_tech = marines3 }
+	NOT = { is_researching_technology = marines3 }
+	NOT = { date < 1943.1.1 }
+	has_tech = marines2
+	can_research = marines3
+}
+hcb_tech_151 = {
+	NOT = { has_tech = gwtank_chassis }
+	NOT = { is_researching_technology = gwtank_chassis }
+	has_dlc = "No Step Back"
+	can_research = gwtank_chassis
+}
+hcb_tech_152 = {
+	NOT = { has_tech = basic_light_tank_chassis }
+	NOT = { is_researching_technology = basic_light_tank_chassis }
+	has_dlc = "No Step Back"
+	has_tech = gwtank_chassis
+	can_research = basic_light_tank_chassis
+}
+hcb_tech_153 = {
+	NOT = { has_tech = basic_medium_tank_chassis }
+	NOT = { is_researching_technology = basic_medium_tank_chassis }
+	NOT = { date < 1938.1.1 }
+	has_dlc = "No Step Back"
+	has_tech = gwtank_chassis
+	can_research = basic_medium_tank_chassis
+}
+hcb_tech_154 = {
+	NOT = { has_tech = improved_medium_tank_chassis }
+	NOT = { is_researching_technology = improved_medium_tank_chassis }
+	NOT = { date < 1940.1.1 }
+	has_dlc = "No Step Back"
+	has_tech = basic_medium_tank_chassis
+	can_research = improved_medium_tank_chassis
+}
+hcb_tech_155 = {
+	NOT = { has_tech = advanced_medium_tank_chassis }
+	NOT = { is_researching_technology = advanced_medium_tank_chassis }
+	NOT = { date < 1943.1.1 }
+	has_dlc = "No Step Back"
+	has_tech = improved_medium_tank_chassis
+	can_research = advanced_medium_tank_chassis
+}
+hcb_tech_156 = {
+	NOT = { has_tech = armor_tech_1 }
+	NOT = { is_researching_technology = armor_tech_1 }
+	has_dlc = "No Step Back"
+	can_research = armor_tech_1
+}
+hcb_tech_157 = {
+	NOT = { has_tech = engine_tech_1 }
+	NOT = { is_researching_technology = engine_tech_1 }
+	has_dlc = "No Step Back"
+	can_research = engine_tech_1
+}
+hcb_tech_158 = {
+	NOT = { has_tech = armor_tech_2 }
+	NOT = { is_researching_technology = armor_tech_2 }
+	NOT = { date < 1938.1.1 }
+	has_dlc = "No Step Back"
+	has_tech = armor_tech_1
+	can_research = armor_tech_2
+}
+hcb_tech_159 = {
+	NOT = { has_tech = engine_tech_2 }
+	NOT = { is_researching_technology = engine_tech_2 }
+	NOT = { date < 1938.1.1 }
+	has_dlc = "No Step Back"
+	has_tech = engine_tech_1
+	can_research = engine_tech_2
+}
+hcb_tech_160 = {
+	NOT = { has_tech = armor_tech_3 }
+	NOT = { is_researching_technology = armor_tech_3 }
+	NOT = { date < 1941.1.1 }
+	has_dlc = "No Step Back"
+	has_tech = armor_tech_2
+	can_research = armor_tech_3
+}
+hcb_tech_161 = {
+	NOT = { has_tech = engine_tech_3 }
+	NOT = { is_researching_technology = engine_tech_3 }
+	NOT = { date < 1941.1.1 }
+	has_dlc = "No Step Back"
+	has_tech = engine_tech_2
+	can_research = engine_tech_3
+}
+hcb_tech_162 = {
+	NOT = { has_tech = mechanised_infantry }
+	NOT = { is_researching_technology = mechanised_infantry }
+	NOT = { date < 1940.1.1 }
+	has_tech = motorised_infantry
+	can_research = mechanised_infantry
+}
+hcb_tech_163 = {
+	NOT = { has_tech = mechanised_infantry2 }
+	NOT = { is_researching_technology = mechanised_infantry2 }
+	NOT = { date < 1942.1.1 }
+	has_tech = mechanised_infantry
+	can_research = mechanised_infantry2
+}
+hcb_tech_164 = {
+	NOT = { has_tech = gwtank }
+	NOT = { is_researching_technology = gwtank }
+	NOT = { has_dlc = "No Step Back" }
+	can_research = gwtank
+}
+hcb_tech_165 = {
+	NOT = { has_tech = basic_light_tank }
+	NOT = { is_researching_technology = basic_light_tank }
+	NOT = { has_dlc = "No Step Back" }
+	has_tech = gwtank
+	can_research = basic_light_tank
+}
+hcb_tech_166 = {
+	NOT = { has_tech = improved_light_tank }
+	NOT = { is_researching_technology = improved_light_tank }
+	NOT = { has_dlc = "No Step Back" }
+	has_tech = basic_light_tank
+	can_research = improved_light_tank
+}
+hcb_tech_167 = {
+	NOT = { has_tech = basic_medium_tank }
+	NOT = { is_researching_technology = basic_medium_tank }
+	NOT = { date < 1939.1.1 }
+	NOT = { has_dlc = "No Step Back" }
+	has_tech = improved_light_tank
+	can_research = basic_medium_tank
+}
+hcb_tech_168 = {
+	NOT = { has_tech = improved_medium_tank }
+	NOT = { is_researching_technology = improved_medium_tank }
+	NOT = { date < 1941.1.1 }
+	NOT = { has_dlc = "No Step Back" }
+	OR = {
+		has_tech = basic_medium_tank
+		has_tech = improved_heavy_tank
+	}
+	can_research = improved_medium_tank
+}
+hcb_tech_169 = {
+	NOT = { has_tech = excavation1 }
+	NOT = { is_researching_technology = excavation1 }
+	has_tech = construction1
+	can_research = excavation1
+}
+hcb_tech_170 = {
+	NOT = { has_tech = excavation2 }
+	NOT = { is_researching_technology = excavation2 }
+	NOT = { date < 1937.1.1 }
+	has_tech = construction2
+	can_research = excavation2
+}
+hcb_tech_171 = {
+	NOT = { has_tech = excavation3 }
+	NOT = { is_researching_technology = excavation3 }
+	NOT = { date < 1939.1.1 }
+	has_tech = construction3
+	can_research = excavation3
+}
+hcb_tech_172 = {
+	NOT = { has_tech = excavation4 }
+	NOT = { is_researching_technology = excavation4 }
+	NOT = { date < 1941.1.1 }
+	has_tech = construction4
+	can_research = excavation4
+}
+hcb_tech_173 = {
+	NOT = { has_tech = excavation5 }
+	NOT = { is_researching_technology = excavation5 }
+	NOT = { date < 1943.1.1 }
+	has_tech = construction5
+	can_research = excavation5
+}
+hcb_tech_174 = {
+	NOT = { has_tech = fuel_silos }
+	NOT = { is_researching_technology = fuel_silos }
+	can_research = fuel_silos
+}
+hcb_tech_175 = {
+	NOT = { has_tech = fuel_refining }
+	NOT = { is_researching_technology = fuel_refining }
+	has_tech = fuel_silos
+	can_research = fuel_refining
+}
+hcb_tech_176 = {
+	NOT = { has_tech = fuel_refining2 }
+	NOT = { is_researching_technology = fuel_refining2 }
+	NOT = { date < 1937.1.1 }
+	has_tech = fuel_refining
+	can_research = fuel_refining2
+}
+hcb_tech_177 = {
+	NOT = { has_tech = fuel_refining3 }
+	NOT = { is_researching_technology = fuel_refining3 }
+	NOT = { date < 1939.1.1 }
+	has_tech = fuel_refining2
+	can_research = fuel_refining3
+}
+hcb_tech_178 = {
+	NOT = { has_tech = fuel_refining4 }
+	NOT = { is_researching_technology = fuel_refining4 }
+	NOT = { date < 1941.1.1 }
+	has_tech = fuel_refining3
+	can_research = fuel_refining4
+}
+hcb_tech_179 = {
+	NOT = { has_tech = fuel_refining5 }
+	NOT = { is_researching_technology = fuel_refining5 }
+	NOT = { date < 1943.1.1 }
+	has_tech = fuel_refining4
+	can_research = fuel_refining5
+}
+hcb_tech_180 = {
+	NOT = { has_tech = synth_oil_experiments }
+	NOT = { is_researching_technology = synth_oil_experiments }
+	has_tech = fuel_silos
+	can_research = synth_oil_experiments
+}
+hcb_tech_181 = {
+	NOT = { has_tech = oil_processing }
+	NOT = { is_researching_technology = oil_processing }
+	NOT = { date < 1937.1.1 }
+	has_tech = synth_oil_experiments
+	can_research = oil_processing
+}
+hcb_tech_182 = {
+	NOT = { has_tech = rubber_processing }
+	NOT = { is_researching_technology = rubber_processing }
+	NOT = { date < 1937.1.1 }
+	has_tech = synth_oil_experiments
+	can_research = rubber_processing
+}
+hcb_tech_183 = {
+	NOT = { has_tech = improved_rubber_processing }
+	NOT = { is_researching_technology = improved_rubber_processing }
+	NOT = { date < 1939.1.1 }
+	has_tech = rubber_processing
+	can_research = improved_rubber_processing
+}
+hcb_tech_184 = {
+	NOT = { has_tech = advanced_rubber_processing }
+	NOT = { is_researching_technology = advanced_rubber_processing }
+	NOT = { date < 1941.1.1 }
+	has_tech = improved_rubber_processing
+	can_research = advanced_rubber_processing
+}
+hcb_tech_185 = {
+	NOT = { has_tech = improved_oil_processing }
+	NOT = { is_researching_technology = improved_oil_processing }
+	NOT = { date < 1939.1.1 }
+	has_tech = oil_processing
+	can_research = improved_oil_processing
+}
+hcb_tech_186 = {
+	NOT = { has_tech = advanced_oil_processing }
+	NOT = { is_researching_technology = advanced_oil_processing }
+	NOT = { date < 1941.1.1 }
+	has_tech = improved_oil_processing
+	can_research = advanced_oil_processing
+}
+hcb_tech_187 = {
+	NOT = { has_tech = improved_equipment_conversion }
+	NOT = { is_researching_technology = improved_equipment_conversion }
+	NOT = { date < 1937.1.1 }
+	has_tech = improved_machine_tools
+	can_research = improved_equipment_conversion
+}
+hcb_tech_188 = {
+	NOT = { has_tech = advanced_equipment_conversion }
+	NOT = { is_researching_technology = advanced_equipment_conversion }
+	NOT = { date < 1939.1.1 }
+	has_tech = improved_equipment_conversion
+	can_research = advanced_equipment_conversion
+}
+hcb_tech_189 = {
+	NOT = { has_tech = interwar_antitank }
+	NOT = { is_researching_technology = interwar_antitank }
+	has_tech = gw_artillery
+	can_research = interwar_antitank
+}
+hcb_tech_190 = {
+	NOT = { has_tech = antitank1 }
+	NOT = { is_researching_technology = antitank1 }
+	NOT = { date < 1939.1.1 }
+	has_tech = interwar_antitank
+	can_research = antitank1
+}
+hcb_tech_191 = {
+	NOT = { has_tech = antitank2 }
+	NOT = { is_researching_technology = antitank2 }
+	NOT = { date < 1940.1.1 }
+	has_tech = antitank1
+	can_research = antitank2
+}
+hcb_tech_192 = {
+	NOT = { has_tech = antitank3 }
+	NOT = { is_researching_technology = antitank3 }
+	NOT = { date < 1941.1.1 }
+	has_tech = antitank2
+	can_research = antitank3
+}
+hcb_tech_193 = {
+	NOT = { has_tech = antitank4 }
+	NOT = { is_researching_technology = antitank4 }
+	NOT = { date < 1942.1.1 }
+	has_tech = antitank3
+	can_research = antitank4
+}

@@ -20,7 +20,7 @@ MOD_ID = "fra_cabinet_1936"
 OUTER_MOD = f"{MOD_ID}.mod"
 LICENSE_ENTRY = f"{MOD_ID}/LICENSE"
 
-EXPECTED_RELEASE_FILES = frozenset(
+ORIGINAL_RELEASE_FILES = frozenset(
     {
         OUTER_MOD,
         f"{MOD_ID}/descriptor.mod",
@@ -41,6 +41,25 @@ EXPECTED_RELEASE_FILES = frozenset(
         f"{MOD_ID}/localisation/english/fcb_l_english.yml",
         f"{MOD_ID}/localisation/simp_chinese/fcb_l_simp_chinese.yml",
     }
+)
+HCB_COUNTRY_STEMS = ("common", "research", "usa", "sov", "chi", "prc", "jap", "eng")
+HCB_SINGLE_FILES = frozenset(
+    {
+        f"{MOD_ID}/common/on_actions/hcb_daily.txt",
+        f"{MOD_ID}/common/decisions/hcb_controls.txt",
+        f"{MOD_ID}/common/decisions/categories/hcb_category.txt",
+        f"{MOD_ID}/common/scripted_localisation/hcb_panel.txt",
+    }
+)
+EXPECTED_RELEASE_FILES = (
+    ORIGINAL_RELEASE_FILES
+    | HCB_SINGLE_FILES
+    | frozenset(
+        f"{MOD_ID}/common/scripted_effects/hcb_{country}.txt" for country in HCB_COUNTRY_STEMS
+    )
+    | frozenset(
+        f"{MOD_ID}/common/scripted_triggers/hcb_{country}.txt" for country in HCB_COUNTRY_STEMS
+    )
 )
 EXPECTED_ZIP_ENTRIES = EXPECTED_RELEASE_FILES | frozenset({LICENSE_ENTRY})
 LOCALISATION_FILES = (
@@ -67,18 +86,16 @@ class PackContractTests(unittest.TestCase):
         self._temp_dir = tempfile.TemporaryDirectory(prefix="fcb-pack-test-")
         self.addCleanup(self._temp_dir.cleanup)
         self.tmp_path = Path(self._temp_dir.name)
-        self.source_copy = self.tmp_path / "release"
         self.output = self.tmp_path / "fra_cabinet_1936-install.zip"
-        self._copy_release()
 
     def _copy_release(self) -> None:
-        if self.source_copy.exists():
-            shutil.rmtree(self.source_copy)
-        shutil.copytree(
-            RELEASE_DIR,
-            self.source_copy,
-            copy_function=shutil.copyfile,
-        )
+        # copytree propagates Windows read-only directory attributes even with
+        # copy_function=copyfile. Give each mutation a fresh, writable tree.
+        self.source_copy = Path(tempfile.mkdtemp(prefix="release-", dir=self.tmp_path))
+        for name in release_file_names(RELEASE_DIR):
+            target = self.source_copy / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(RELEASE_DIR / name, target)
 
     def _write_existing_output(self) -> None:
         self.output.write_bytes(SENTINEL_BYTES)
@@ -89,10 +106,10 @@ class PackContractTests(unittest.TestCase):
             pack(self.source_copy, self.output, LICENSE_PATH)
         self.assertEqual(self.output.read_bytes(), before)
 
-    def test_project_release_fixture_has_eighteen_expected_files(self) -> None:
+    def test_project_release_fixture_has_thirty_eight_expected_files(self) -> None:
         self.assertTrue(RELEASE_DIR.is_dir())
         self.assertTrue(LICENSE_PATH.is_file())
-        self.assertEqual(len(EXPECTED_RELEASE_FILES), 18)
+        self.assertEqual(len(EXPECTED_RELEASE_FILES), 38)
         self.assertEqual(
             release_file_names(RELEASE_DIR),
             set(EXPECTED_RELEASE_FILES),
@@ -117,7 +134,7 @@ class PackContractTests(unittest.TestCase):
             self.assertIsNone(archive.testzip())
             names = archive.namelist()
 
-            self.assertEqual(len(names), 19)
+            self.assertEqual(len(names), 39)
             self.assertEqual(len(names), len(set(names)))
             self.assertEqual(set(names), set(EXPECTED_ZIP_ENTRIES))
 
@@ -191,9 +208,24 @@ class PackContractTests(unittest.TestCase):
                 self._write_existing_output()
                 self._assert_rejected_preserving_output()
 
+    def test_missing_hcb_country_trigger_or_effect_is_rejected_and_preserves_existing_output(
+        self,
+    ) -> None:
+        for country in HCB_COUNTRY_STEMS:
+            for folder in ("scripted_effects", "scripted_triggers"):
+                relative_entry = f"{MOD_ID}/common/{folder}/hcb_{country}.txt"
+                with self.subTest(country=country, folder=folder):
+                    self._copy_release()
+                    entry = self.source_copy / relative_entry
+                    self.assertTrue(entry.is_file())
+                    entry.unlink()
+                    self._write_existing_output()
+                    self._assert_rejected_preserving_output()
+
     def test_wrong_outer_mod_path_is_rejected_and_preserves_existing_output(
         self,
     ) -> None:
+        self._copy_release()
         mod_file = self.source_copy / OUTER_MOD
         original = mod_file.read_bytes()
         self.assertIn(EXPECTED_OUTER_MOD_PATH, original)
@@ -208,6 +240,7 @@ class PackContractTests(unittest.TestCase):
     def test_mismatched_descriptor_version_is_rejected_and_preserves_existing_output(
         self,
     ) -> None:
+        self._copy_release()
         descriptor = self.source_copy / MOD_ID / "descriptor.mod"
         original = descriptor.read_bytes()
         match = DESCRIPTOR_VERSION_RE.search(original)

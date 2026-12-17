@@ -1,5 +1,6 @@
 """Generate La Résistance automation with a visible, expiring civilian factory reservation."""
 
+from campaigns import TREES
 from engine import (
     add,
     block,
@@ -232,7 +233,17 @@ def agency_code():
                 neg(flag("agency_recruit_delay")),
             ),
             tm("agents_before", "num_of_operatives"),
-            "create_operative_leader = { bypass_recruitment = yes nationalities = { FRA } }",
+            cases(
+                [
+                    (
+                        "tag = " + t,
+                        "create_operative_leader = { bypass_recruitment = yes nationalities = { "
+                        + t
+                        + " } }",
+                    )
+                    for t in ("FRA", *TREES)
+                ]
+            ),
             cond(
                 "num_of_operatives > fcb_agents_before",
                 cool("agency_recruit_delay", 30),

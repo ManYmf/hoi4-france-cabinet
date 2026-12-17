@@ -20,13 +20,15 @@ from engine import (
 )
 from management import construction_code, politics_code, production_code
 from panel import panel
+from world import world
+from world_panel import panel as international_panel
 
 HERE = Path(__file__).resolve().parent
 GAME = Path(os.environ["HOI4_GAME"]).expanduser() if os.environ.get("HOI4_GAME") else None
 SLUG = "fra_cabinet_1936"
 DIST = HERE / "release"
-TITLE = "France Cabinet 1936 - 法国内政托管"
-VERSION = "1.1.0"
+TITLE = "France Cabinet 1936-1944 - 七国史实内政托管"
+VERSION = "2.0.0"
 
 
 def descriptor(external=False):
@@ -85,7 +87,18 @@ def build(root=GAME, dest=DIST):
         "common/decisions/categories/fcb_category.txt": cat,
         "common/decisions/fcb_controls.txt": dec,
     }
-    files.update({f"localisation/{lang}/fcb_l_{lang}.yml": text for lang, text in langs.items()})
+    other, agenda = world(root, tech)
+    files.update(other)
+    category, controls, selectors, extra = international_panel(agenda, tech)
+    files["common/decisions/categories/hcb_category.txt"] = category
+    files["common/decisions/hcb_controls.txt"] = controls
+    files["common/scripted_localisation/hcb_panel.txt"] = selectors
+    files.update(
+        {
+            f"localisation/{lang}/fcb_l_{lang}.yml": text + extra[lang]
+            for lang, text in langs.items()
+        }
+    )
     hashes = {}
     for name, s in files.items():
         if not name.endswith(".yml"):

@@ -14,8 +14,10 @@ from plan import ADVISORS, AGENCY_PROJECTS, AVIATION, EQUIPMENT, FOCI, LAWS, STA
 MOD = DIST / SLUG / "common"
 
 
-def scripts(folder):
-    return {k: v for file in sorted((MOD / folder).glob("*.txt")) for k, op, v in read(file)}
+def scripts(folder, prefix="fcb"):
+    return {
+        k: v for file in sorted((MOD / folder).glob(prefix + "_*.txt")) for k, op, v in read(file)
+    }
 
 
 TRIGGERS = scripts("scripted_triggers")
@@ -76,6 +78,11 @@ def world():
 
 
 class Trial:
+    hooks = DAILY
+    buttons = BUTTONS
+    prefix = "fcb_"
+    effects = EFFECTS
+
     def __init__(self):
         self.d = 0
         self.tag = "FRA"
@@ -120,6 +127,7 @@ class Trial:
         self.orders = []
         self.lines = []
         self.queue = {}
+        self.queue_type = {}
         self.regions = world()
         self.control = set(self.regions) | {735, 32}
         self.owned = set(self.control)
@@ -255,16 +263,20 @@ class Trial:
         if k in ("is_controlled_by", "is_fully_controlled_by"):
             return scope in self.control
         if k == "can_construct_building":
+            if v == "infrastructure":
+                return scope in self.regions and self.regions[scope][0] < 5
             return self.regions.get(scope, (0, 0))[1] > 0
         if k == "infrastructure":
             return test(self.regions.get(scope, (0, 0))[0], op, float(v))
         if k == "free_building_slots":
-            n = self.regions.get(scope, (0, 0))[1]
-            if v.get("include_constructions") == "yes":
-                n -= int(scope in self.queue)
+            kind = v.get("building")
+            infra, room = self.regions.get(scope, (5, 0))
+            n = 5 - infra if kind == "infrastructure" else room
+            if v.get("include_constructions") == "yes" and scope in self.queue:
+                n -= int(self.queue_type.get(scope, "arms_factory") == kind)
             if v.get("include_locked") == "yes":
                 n += 2
-            return test(n, ">", int(v.get("size")))
+            return test(n, next(x.op for x in v if x.key == "size"), int(v.get("size")))
         conditions = {
             "always": True,
             "is_ai": self.ai,
@@ -380,9 +392,9 @@ class Trial:
             matched = None
             if k in ("limit", "custom_effect_tooltip", "log"):
                 continue
-            if k.startswith("fcb_"):
+            if k.startswith(("fcb_", self.prefix)):
                 assert v == "yes"
-                self.effect(EFFECTS[k], scope)
+                self.effect(self.effects[k], scope)
             elif k == "hidden_effect":
                 self.effect(v, scope)
             elif k.isdigit():
@@ -469,7 +481,10 @@ class Trial:
                     self.events.append((self.d, "operative", self.operatives))
             elif k == "add_building_construction":
                 assert scope in self.control and scope in self.owned and scope not in self.queue
-                assert self.regions[scope][1] > 0
+                kind = v.get("type")
+                infra, room = self.regions[scope]
+                assert (infra < 5) if kind == "infrastructure" else (room > 0)
+                self.queue_type[scope] = kind
                 self.orders.append((self.d, scope))
                 self.queue[scope] = self.d + 130  # illustrative external completion
             elif k == "add_equipment_production":
@@ -477,10 +492,13 @@ class Trial:
                     (self.d, v.get("equipment").get("type"), int(v.get("requested_factories")))
                 )
             else:
-                raise ValueError("Unknown effect " + str(node)[:100])
+                self.other_effect(node, scope)
+
+    def other_effect(self, node, scope):
+        raise ValueError("Unknown effect " + str(node)[:100])
 
     def click(self, name):
-        button = BUTTONS["fcb_" + name]
+        button = self.buttons[self.prefix + name]
         self.tmp = {}
         if not all(self.condition(button.get(k)) for k in ("allowed", "visible", "available")):
             raise ValueError("Button not available " + name)
@@ -504,19 +522,25 @@ class Trial:
                 del self.expiring[idea]
         for name, t in list(self.active.items()):
             if t <= self.d:
-                short = next(
-                    s for r, s, _ in AVIATION if name == "FRA_reorganize_aviation_industry_" + r
-                )
-                self.flags["FRA_" + short + "_formed"] = None
-                self.mil += 1
+                self.end_decision(name)
                 del self.active[name]
         for state, t in list(self.queue.items()):
             if t <= self.d:
                 infra, room = self.regions[state]
-                self.regions[state] = (infra, room - 1)
+                kind = self.queue_type.pop(state, "arms_factory")
+                if kind == "infrastructure":
+                    self.regions[state] = (infra + 1, room)
+                else:
+                    self.regions[state] = (infra, room - 1)
+                    self.mil += kind == "arms_factory"
+                    self.civ += kind == "industrial_complex"
                 del self.queue[state]
-                self.mil += 1
-        self.effect(DAILY)
+        self.effect(self.hooks)
+
+    def end_decision(self, name):
+        short = next(s for r, s, _ in AVIATION if name == "FRA_reorganize_aviation_industry_" + r)
+        self.flags["FRA_" + short + "_formed"] = None
+        self.mil += 1
 
     def days(self, n, pp=0):
         for _ in range(n):

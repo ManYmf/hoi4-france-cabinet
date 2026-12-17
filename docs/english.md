@@ -1,47 +1,68 @@
-# France Cabinet 1936
+# France Cabinet 1936–1944
 
-[Download v1.1.0](https://github.com/ManYmf/hoi4-france-cabinet/releases/download/v1.1.0/HOI4-France-Cabinet-1936-1.1.0.zip) · [简体中文](../README.md) · [MIT license](../LICENSE)
+[Download v2.0.0](https://github.com/ManYmf/hoi4-france-cabinet/releases/download/v2.0.0/HOI4-France-Cabinet-1936-2.0.0.zip) · [简体中文](../README.md) · [MIT license](../LICENSE)
 
-Play democratic France in 1936 and delegate domestic management through the Decisions menu. The cabinet runs on daily game ticks. You retain control of your units, recruitment, division templates, combat, events and decisions about entering a war. No external application or keyboard and mouse control is required.
+Delegate domestic management through the HOI4 Decisions menu. This unofficial mod runs entirely on game ticks. No external app, keyboard or mouse control is needed. You command your forces and handle native event choices.
 
 ## Start a game
 
-1. Close HOI4 and the launcher. Extract the player ZIP into the `mod` directory in your HOI4 user data folder. On Windows this is usually under `Documents\Paradox Interactive\Hearts of Iron IV\mod`. If you downloaded a source archive, copy the two items inside `release`.
-2. Verify that `mod/fra_cabinet_1936.mod` sits beside the folder containing `mod/fra_cabinet_1936/descriptor.mod`. Neither item should be inside an extra ZIP or repository folder.
-3. Open the launcher. Under **Playsets → Add mods**, find **France Cabinet 1936**, add it to the playset you will launch and enable it. For a first test use a playset with just this mod.
-4. Start a new 1936 single-player game as democratic France with historical AI enabled and Ironman disabled. This release targets the vanilla French focus tree. It was tested on 1.20.2 and declares support for `1.20.*`.
-5. Open **Decisions → France Cabinet**. Choose **Start historical cabinet** for full management, or **Economy and production only** to keep focuses, research and intelligence manual. Unpause and check the day counter after midnight.
+1. Close HOI4 and its launcher. Extract the player ZIP into the `mod` directory of the HOI4 user data folder. On Windows this is normally under `Documents\Paradox Interactive\Hearts of Iron IV\mod`. In a GitHub source archive, the installable files are inside `release`.
+2. Check that `fra_cabinet_1936.mod` and the `fra_cabinet_1936` folder sit side by side in `mod`. The folder should contain `descriptor.mod`. Retain the original names when upgrading. Back up old files and saves first.
+3. Under **Playsets → Add mods**, search for **France Cabinet**, add it to your chosen playset and enable it. Check which playset the launcher will actually start. For the first test, use a playset with just this mod.
+4. Start a fresh 1936 single-player game with historical AI on and Ironman off. The mod targets the vanilla trees on HOI4 1.20.2 and declares support for `1.20.*`. The Chinese routes target `china_nationalist_focus` and `china_communist_focus`. Alternative Chinese trees supplied by **No Compromise, No Surrender** are outside this release.
+5. Open **Decisions → Historical cabinet · 1936–1944**. Choose a preset and let one or two days pass. Check progress in the decision category. France has its own **France Cabinet** category and retains its 26-focus democratic plan and manual war entry.
 
-Trade remains under vanilla control. You can enable auto-import and start with a budget of two civilian factories. Naval production, equipment upgrades, edits to existing lines and diplomatic prompts still need your attention.
+**Playing Communist China** · For the United Front, choose cooperation against Japan in the Xi’an Incident event. If you consult the USSR first and it refuses, respond to the follow-up as well. Letting the event expire can lead to civil war even with historical AI enabled.
 
-## Intelligence agency
+## Presets and permissions
 
-The agency requires **La Résistance**. A new full start turns it on automatically. Existing cabinets from v1.0.0 and economy-only games keep it off until you choose **Settings and research details → Enable agency**. If you are updating a save, keep a backup.
+| Preset | What it enables |
+| --- | --- |
+| **Full cabinet · automatic war entry** | All modules. Historical focuses and direct actions can start or join wars when their conditions are met. |
+| **Domestic cabinet · manual war entry** | Domestic modules with major diplomacy, escalation focuses and direct entry disabled. |
+| **Focus, research and construction only** | Three domestic modules. You also handle government spending, production and intelligence. |
 
-The default plan creates the agency and stops at five upgrade levels, including existing progress. It prioritizes the army, air force, economy, navy and passive defense. Each of those initial steps uses five civilian factories for a base 30 days, keeping at least five more available for other projects. **Continue beyond 5 upgrades** enables further eligible projects at 5–15 factories each.
+Open **Settings and research details** to control modules, war permissions, the 150 PP reserve and intelligence. Hover over **Current plan and war entry** or **Inspect research slots** for details. Disabling war entry cannot undo existing wars, native events, declarations by other countries or prior commitments.
 
-Recruitment waits for a recruitable vacancy. It generates regular French operatives up to two in service. Pick **Choose operatives myself** to use the vanilla candidate list instead. You still handle assignments, networks, operations and decryption targets.
+**Foreign aid outreach** is a separate switch for both Chinese programs. The first two presets enable it. The cabinet can improve relations with the USSR, UK or US to pursue eligible aid focuses, one country at a time. It uses the normal diplomatic action with a 10 PP opening charge plus native daily upkeep. It observes opinion over four days before starting, aims for 95 and stops after at most 45 days. It needs 40 PP to start, or 190 with the reserve. It does not grant aid, sign a pact or enter a war. Pause this module before managing relations manually. Its outreach ends in 1945.
 
-Check progress in Decisions. The native agency panel may still appear idle. Pause the module before starting a manual project and finish it before resuming. The cabinet can detect completed changes but cannot read the progress of a vanilla project in flight. Pausing releases factories and retains the cabinet timer.
+## Campaigns
 
-## What to expect
+Each of the six new programs extends through the end of 1944. Priorities respond to wars and the available branches. The cabinet looks for another eligible focus during a cooldown. Dates are windows for consideration, with no guarantee of a specific outcome.
 
-The cabinet follows the Popular Front route. Open **Settings and research details** to pause individual modules, choose early army reform, leave British alignment to yourself or reserve 150 political power for manual purchases. Joining a faction does not answer a call to war.
+| Country | Program and possible war entry |
+| --- | --- |
+| United States | New Deal and congressional lobbying, then mobilization and industry. From December 1941, check defensive wars involving the Philippines and Britain. Existing ties and the European and Pacific situation matter. |
+| Soviet Union | Centre path, five-year plans, eastern development and wartime recovery. From 30 Nov 1939 to 12 Mar 1940, the Finnish option requires the Leningrad focus, a matching goal and an eligible target. The cabinet never initiates war with Germany. |
+| Nationalist China | Early research slot, army reform, the united front, relocation and foreign aid. Each native reform needs 75 army XP. From 7 July 1937, support an allied Communist China under attack by Japan. |
+| Communist China | Base development, united resistance, military commission, Hundred Regiments from June 1940 and rectification from 1942. From 7 July 1937, support an allied Nationalist China under attack by Japan. |
+| Japan | Historical cabinet changes, the North China event chain from spring 1937 and the southern route. Up to three additional civilian factory orders from January 1938 to May 1940 help sustain RIKEN’s 35-factory requirement. From 7–8 Dec 1941 through 1942, declarations require the corresponding focus, war goals, subject relationships and permission. Handle faction and cabinet events yourself. |
+| United Kingdom | Early industry, home defense, air production, escorts and the Commonwealth. From 3 Sep 1939 through that year, support Poland when appropriate. From 8 Dec 1941 through 1942, check Malaya. |
 
-- **Focus** uses a 26-item plan. Each entry takes 70 days and costs 1 PP per day. A regular manual focus with recorded progress takes priority. Pause the module for continuous focuses.
-- **Research** draws from 71 candidates, subject to the year, prerequisites and the number of free slots. Hover over the research control to see current projects.
-- **Politics** handles advisors, economic mobilization and selected French decisions. The PP reserve applies to these purchases. The daily focus cost is separate.
-- **Construction** queues military factories in eligible controlled core states, favouring good infrastructure. The game builds them normally.
-- **Production** requests new lines in response to available capacity, leaving existing lines alone. Requests can remain partially staffed.
+France's **Start historical cabinet** manages focuses, research, government spending, construction, new lines and intelligence. **Economy and production only** leaves focuses, research and intelligence to you. France's focus schedule is shorter than the new programs.
 
-Focus and research have their own progress counters. Empty-slot alerts can persist. The research estimate uses technology cost multiplied by 110 and the general speed modifier. It does not reproduce every bonus, research coupon, industrial organization or overflow rule. Manual and cabinet progress are separate. Pick economy-only mode if you want vanilla timing for both.
+## How the cabinet accounts for resources
 
-**Pause cabinet** stops new purchases, timers and orders. Previously committed orders continue. The cabinet stops when the country loses eligibility. Save separately before disabling the mod. Completed changes persist in the save.
+- **Focus and research clocks** are independent of the vanilla screens. Empty-slot notifications may remain. Each eligible focus day costs 1 PP. Manual focus progress takes priority. Pause this module before a continuous focus. Skipped focuses pay no completion rewards. Native speed adjustments, refunds and overflow cannot all be reproduced.
+- **Research** uses up to eight unoccupied slots in the new programs. The base time is technology cost times 110, adjusted for general research speed. Bonuses, specializations and industrial organizations may differ from vanilla. Manual projects and cabinet projects do not exchange progress.
+- **Politics** covers economic laws, advisers and selected country-specific decisions. The reserve limits purchases. Focus days and ongoing lobbying still draw PP. Some policies use fixed budgets. Under wartime manpower pressure the cabinet can raise recruitment up to Extensive Conscription. It considers only the first war bond issue.
+- **Construction and production** submit normal orders and leave existing lines intact. Counters track orders, which may be queued or understaffed. Both Chinese programs can invest in infrastructure and seek more slots on full cores when both politics and construction are active.
+- **Naval orders** have a separate switch. A convoy run requests 10 ships with 1–3 idle yards, at least 150 days apart, up to 16 runs. The US, UK, Japan and USSR can also use their starting destroyer designs for batches of 3 with 5 free yards, at least 60 days apart. Their caps are 32, 22, 18 and 8 batches respectively. If idle capacity stays level or rises both immediately and at the next check, destroyer requests wait up to 120 days for new screen ship output. An increase allows one follow-up after another 7 days and the original 60-day interval. Total output cannot identify a particular order. If the new assignment is also unconfirmed, or the review times out, the cabinet pauses destroyer orders. Convoys continue. Inspect your queue and model names before toggling this module off and back on.
+- **Intelligence** requires La Résistance. The default goal is five upgrades and up to two ordinary operatives when eligible slots exist. Initial work uses five civilian factories and requires five more in reserve. Larger upgrades can use up to 15. Pause cabinet intelligence before manual construction or upgrades. The cabinet cannot inspect native work in progress. Finish it before resuming.
+- **You** handle trade, army recruitment, templates, new equipment designs, changes to existing lines, operations and assignments, pop-ups, uncovered diplomatic calls and combat. Consider automatic importing in Trade.
 
-If the mod appears in the library but is absent in-game, check which playset the launcher actually started. For problems, [open an issue](https://github.com/ManYmf/hoi4-france-cabinet/issues) with the game version, DLC, chosen mode, in-game date and steps to reproduce. Omit private file paths and account details.
+Pause stops new purchases, orders and timers and releases agency factories. Previously submitted orders continue. The cabinet suspends on lost eligibility, including capitulation, civil war, exile, dependency or an incompatible political path. Save separately before disabling the mod. Existing projects may continue after 1944. There is no dedicated postwar route.
+
+If something fails, check `game.log` for `HCB` or `FCB` and `error.log` for `hcb_` or `fcb_`. [Report issues](https://github.com/ManYmf/hoi4-france-cabinet/issues) with the game version, DLC, country, mode, in-game date and reproduction steps. Omit private paths and account details.
+
+## What the campaign tests covered
+
+All six 1936 historical-AI worlds reached January 1945 without player battle orders. Only the US cabinet stayed active through the end of 1944 in the original runs. Once another country capitulated or its player seat was handed over ahead of defeat, further observations counted only toward the world clock.
+
+Five additional runs limited some enemy attacks and naval invasions against the test country to exercise late-game management. All five cabinets reached the end of 1944 in these conditions. The Communist China test also simulated choosing cooperation at Xi’an. The player ZIP contains none of these test changes.
+
+The original Japan run crashed twice during peace conferences and resumed from monthly saves. The cause is unresolved. Keep separate saves before major settlements. See [campaign records and limitations](testing.md) for the original results, controlled runs and offline schedules.
 
 ## Development
 
-With Python 3.10+ and the standard library, run `python -X utf8 -m unittest test_runtime test_agency test_package` from the repository root. To rebuild against a local HOI4 1.20 installation, set `HOI4_GAME` to the directory containing `launcher-settings.json`, then run `python -X utf8 build.py` and `python -X utf8 -m unittest discover -v`. Run `python -X utf8 package_mod.py` to create the player ZIP in `dist`.
-
-This is an unofficial fan project. The MIT license applies to the original project work. It does not grant rights to the game, trademarks or third-party assets.
+Use Python 3.10+ and the standard library. Run `python -X utf8 -m unittest discover -v` from the repository root. Database checks are skipped when `HOI4_GAME` is unset. To rebuild, set it to a local HOI4 1.20 directory containing `launcher-settings.json`, then run `python -X utf8 build.py` and the tests again. Run `python -X utf8 package_mod.py` to create the player ZIP in `dist`. See [development notes](development.md) and [test evidence](testing.md).

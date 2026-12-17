@@ -1,0 +1,1706 @@
+hcb_jap_route = {
+	NOT = { has_completed_focus = JAP_support_the_kodoha_faction }
+	NOT = { has_completed_focus = JAP_strengthen_civilian_government }
+	NOT = { has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors }
+}
+hcb_jap_manual = {
+	OR = {
+		AND = { NOT = { has_completed_focus = JAP_the_unthinkable_option } focus_progress = { focus = JAP_the_unthinkable_option progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_approach_the_young_officers } focus_progress = { focus = JAP_approach_the_young_officers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_exchange_the_exiles } focus_progress = { focus = JAP_exchange_the_exiles progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_open_up_the_universities } focus_progress = { focus = JAP_open_up_the_universities progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_cast_the_die } focus_progress = { focus = JAP_cast_the_die progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_fate_of_the_imperial_family } focus_progress = { focus = JAP_the_fate_of_the_imperial_family progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_rebuild_the_civil_service } focus_progress = { focus = JAP_rebuild_the_civil_service progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reeducation_campaign } focus_progress = { focus = JAP_reeducation_campaign progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_finish_the_fight } focus_progress = { focus = JAP_finish_the_fight progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_join_comintern } focus_progress = { focus = JAP_join_comintern progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_red_brigades } focus_progress = { focus = JAP_red_brigades progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_communist_volunteers } focus_progress = { focus = JAP_communist_volunteers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_asian_communist_solidarity } focus_progress = { focus = JAP_asian_communist_solidarity progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_nationalize_the_zaibatsus } focus_progress = { focus = JAP_nationalize_the_zaibatsus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_people_owned_mines } focus_progress = { focus = JAP_people_owned_mines progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_public_works } focus_progress = { focus = JAP_public_works progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_tokyo_aluminum_plant } focus_progress = { focus = JAP_tokyo_aluminum_plant progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strengthen_civilian_government } focus_progress = { focus = JAP_strengthen_civilian_government progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_support_the_kodoha_faction } focus_progress = { focus = JAP_support_the_kodoha_faction progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_challenge_the_zaibatsus } focus_progress = { focus = JAP_challenge_the_zaibatsus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_national_mobilization_law } focus_progress = { focus = JAP_national_mobilization_law progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_national_research_policy } focus_progress = { focus = JAP_national_research_policy progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_imperial_arsenals } focus_progress = { focus = JAP_imperial_arsenals progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_national_defense_state } focus_progress = { focus = JAP_national_defense_state progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_spiritual_mobilization } focus_progress = { focus = JAP_spiritual_mobilization progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_warrior_spirit } focus_progress = { focus = JAP_warrior_spirit progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strengthen_the_divine_wind } focus_progress = { focus = JAP_strengthen_the_divine_wind progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_showa_restoration } focus_progress = { focus = JAP_showa_restoration progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_modern_shogunate } focus_progress = { focus = JAP_modern_shogunate progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_prepare_for_war_with_the_soviet_union } focus_progress = { focus = JAP_prepare_for_war_with_the_soviet_union progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_join_the_london_naval_treaty } focus_progress = { focus = JAP_join_the_london_naval_treaty progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_build_up_the_manchurian_army } focus_progress = { focus = JAP_build_up_the_manchurian_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_create_a_manchurian_imperial_air_force } focus_progress = { focus = JAP_create_a_manchurian_imperial_air_force progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_non_aggression_pact_with_china } focus_progress = { focus = JAP_non_aggression_pact_with_china progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_technological_exchange } focus_progress = { focus = JAP_technological_exchange progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_preemptive_war } focus_progress = { focus = JAP_preemptive_war progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_the_northern_resource_area } focus_progress = { focus = JAP_establish_the_northern_resource_area progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_german_rocketry } focus_progress = { focus = JAP_german_rocketry progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ally_with_the_zaibatsus } focus_progress = { focus = JAP_ally_with_the_zaibatsus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_research_spending } focus_progress = { focus = JAP_research_spending progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_pre_emptive_coup } focus_progress = { focus = JAP_pre_emptive_coup progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_purge_the_militarists } focus_progress = { focus = JAP_purge_the_militarists progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_showa_constitution } focus_progress = { focus = JAP_the_showa_constitution progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_west_pacific_treaty_organization } focus_progress = { focus = JAP_west_pacific_treaty_organization progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_rekindle_the_old_alliance } focus_progress = { focus = JAP_rekindle_the_old_alliance progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_pacific_guardian } focus_progress = { focus = JAP_pacific_guardian progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_anti_communist_bulwark } focus_progress = { focus = JAP_anti_communist_bulwark progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_anti_communist_volunteers } focus_progress = { focus = JAP_anti_communist_volunteers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_korean_question } focus_progress = { focus = JAP_the_korean_question progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_liberate_manchuria } focus_progress = { focus = JAP_liberate_manchuria progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ultimate_deterrence } focus_progress = { focus = JAP_ultimate_deterrence progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_full_sovereignty_for_the_philippines } focus_progress = { focus = JAP_full_sovereignty_for_the_philippines progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_okadas_military_purge_speech } focus_progress = { focus = JAP_okadas_military_purge_speech progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors } focus_progress = { focus = JAP_revere_the_emperor_destroy_the_traitors progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_the_gunbatsu } focus_progress = { focus = JAP_establish_the_gunbatsu progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_authorize_aid_to_ethiopia } focus_progress = { focus = JAP_authorize_aid_to_ethiopia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_grand_army_purge } focus_progress = { focus = JAP_grand_army_purge progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_remove_the_weeds_from_the_crop } focus_progress = { focus = JAP_remove_the_weeds_from_the_crop progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_the_showa_restoration } focus_progress = { focus = JAP_sea_the_showa_restoration progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_an_ode_to_showa_restoration } focus_progress = { focus = JAP_an_ode_to_showa_restoration progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ikki_kitas_state_socialist_ideals } focus_progress = { focus = JAP_ikki_kitas_state_socialist_ideals progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_oppose_the_zaibatsus } focus_progress = { focus = JAP_oppose_the_zaibatsus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_give_it_your_all_for_the_emperor } focus_progress = { focus = JAP_give_it_your_all_for_the_emperor progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_revitalize_rural_areas } focus_progress = { focus = JAP_revitalize_rural_areas progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_nationalize_western_corporations } focus_progress = { focus = JAP_nationalize_western_corporations progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ally_the_league_of_blood } focus_progress = { focus = JAP_ally_the_league_of_blood progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_integrate_the_kenkokutai } focus_progress = { focus = JAP_integrate_the_kenkokutai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_contact_the_masterless_samurai } focus_progress = { focus = JAP_contact_the_masterless_samurai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_contact_former_sakurakai_members } focus_progress = { focus = JAP_contact_former_sakurakai_members progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_great_spiritual_evil } focus_progress = { focus = JAP_the_great_spiritual_evil progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strike_down_the_enemy_of_the_people } focus_progress = { focus = JAP_strike_down_the_enemy_of_the_people progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_prepare_for_the_final_war } focus_progress = { focus = JAP_prepare_for_the_final_war progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_indoctrination_in_the_military_academy } focus_progress = { focus = JAP_indoctrination_in_the_military_academy progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_supremacy_of_will } focus_progress = { focus = JAP_sea_supremacy_of_will progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_tennoheika_banzai } focus_progress = { focus = JAP_tennoheika_banzai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_truly_righteous_army } focus_progress = { focus = JAP_a_truly_righteous_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_supremacy_of_the_kempeitai } focus_progress = { focus = JAP_supremacy_of_the_kempeitai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sonnou_joui } focus_progress = { focus = JAP_sonnou_joui progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_subdue_the_kwantung_army } focus_progress = { focus = JAP_subdue_the_kwantung_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_hasten_the_integration_of_taiwan } focus_progress = { focus = JAP_hasten_the_integration_of_taiwan progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_integrate_the_government_general } focus_progress = { focus = JAP_integrate_the_government_general progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_align_the_concordia_association } focus_progress = { focus = JAP_align_the_concordia_association progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_integrate_the_great_empire_of_manchuria } focus_progress = { focus = JAP_integrate_the_great_empire_of_manchuria progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_embrace_kokutai } focus_progress = { focus = JAP_embrace_kokutai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_empower_the_shogun } focus_progress = { focus = JAP_empower_the_shogun progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_empower_the_emperor } focus_progress = { focus = JAP_empower_the_emperor progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_worthy_succssor_of_meiji } focus_progress = { focus = JAP_a_worthy_succssor_of_meiji progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_art_of_warfare } focus_progress = { focus = JAP_the_art_of_warfare progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_imperial_colors } focus_progress = { focus = JAP_the_imperial_colors progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_utilize_our_polish_friendship } focus_progress = { focus = JAP_utilize_our_polish_friendship progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_return_to_sakoku_ron } focus_progress = { focus = JAP_return_to_sakoku_ron progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_enemy_of_our_enemy } focus_progress = { focus = JAP_the_enemy_of_our_enemy progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_societal_bushido } focus_progress = { focus = JAP_societal_bushido progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_politicize_the_education_system } focus_progress = { focus = JAP_politicize_the_education_system progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_spirit_of_the_imperial_nation } focus_progress = { focus = JAP_the_spirit_of_the_imperial_nation progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_propagandize_the_nihon_shoki } focus_progress = { focus = JAP_propagandize_the_nihon_shoki progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_yamato_spirit } focus_progress = { focus = JAP_the_yamato_spirit progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_children_of_the_sun } focus_progress = { focus = JAP_children_of_the_sun progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_footsteps_of_jimmu } focus_progress = { focus = JAP_the_footsteps_of_jimmu progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_yatagarasus_guidance } focus_progress = { focus = JAP_yatagarasus_guidance progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_jeweled_spear_has_struck } focus_progress = { focus = JAP_the_jeweled_spear_has_struck progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_hakko_ichiu } focus_progress = { focus = JAP_hakko_ichiu progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_embodying_empress_jinguu } focus_progress = { focus = JAP_embodying_empress_jinguu progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_to_reach_princess_kaguya } focus_progress = { focus = JAP_to_reach_princess_kaguya progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_to_rival_zheng_yi_sao } focus_progress = { focus = JAP_to_rival_zheng_yi_sao progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_amaterasus_aramitama } focus_progress = { focus = JAP_amaterasus_aramitama progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_purge_the_kodoha_faction } focus_progress = { focus = JAP_sea_purge_the_kodoha_faction progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_promulgate_the_military_ministers_system } focus_progress = { focus = JAP_promulgate_the_military_ministers_system progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_east_asian_cooperative_society } focus_progress = { focus = JAP_east_asian_cooperative_society progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_imperial_headquarters_liasion_conference } focus_progress = { focus = JAP_imperial_headquarters_liasion_conference progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reprimand_hamada_kunimatsu } focus_progress = { focus = JAP_reprimand_hamada_kunimatsu progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_harakiri_debate } focus_progress = { focus = JAP_the_harakiri_debate progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_konoes_first_cabinet } focus_progress = { focus = JAP_konoes_first_cabinet progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_new_order_in_east_asia } focus_progress = { focus = JAP_new_order_in_east_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reiterate_the_three_principles_of_hirota } focus_progress = { focus = JAP_reiterate_the_three_principles_of_hirota progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_formalize_japan_china_manchukuo_alliance } focus_progress = { focus = JAP_formalize_japan_china_manchukuo_alliance progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_national_spiritual_mobliization_movement } focus_progress = { focus = JAP_sea_national_spiritual_mobliization_movement progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_cabinet_intelligence_bureau } focus_progress = { focus = JAP_form_cabinet_intelligence_bureau progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_crackdown_on_foreign_agents } focus_progress = { focus = JAP_crackdown_on_foreign_agents progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_found_the_great_japan_press_association } focus_progress = { focus = JAP_found_the_great_japan_press_association progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_empower_the_thought_police } focus_progress = { focus = JAP_empower_the_thought_police progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_the_central_economic_council } focus_progress = { focus = JAP_form_the_central_economic_council progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_expand_the_showa_research_association } focus_progress = { focus = JAP_expand_the_showa_research_association progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_the_great_japan_industrial_patriotic_association } focus_progress = { focus = JAP_form_the_great_japan_industrial_patriotic_association progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_guide_the_zaibatsus } focus_progress = { focus = JAP_sea_guide_the_zaibatsus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_state_general_mobilization_law } focus_progress = { focus = JAP_sea_state_general_mobilization_law progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_issue_the_ten_commandments_for_marriage } focus_progress = { focus = JAP_issue_the_ten_commandments_for_marriage progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_enact_religious_organizations_law } focus_progress = { focus = JAP_enact_religious_organizations_law progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_new_order_movement } focus_progress = { focus = JAP_new_order_movement progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_tripartite_pact } focus_progress = { focus = JAP_sea_tripartite_pact progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_mil_tech_coop_with_germany } focus_progress = { focus = JAP_sea_mil_tech_coop_with_germany progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_imperial_rule_assistance_association } focus_progress = { focus = JAP_imperial_rule_assistance_association progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_the_yokusan_sonendan } focus_progress = { focus = JAP_form_the_yokusan_sonendan progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_integrate_the_great_japan_youth_party } focus_progress = { focus = JAP_integrate_the_great_japan_youth_party progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_national_defense_state } focus_progress = { focus = JAP_sea_national_defense_state progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_formalize_the_tonarigumi } focus_progress = { focus = JAP_formalize_the_tonarigumi progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ichioku_isshin } focus_progress = { focus = JAP_ichioku_isshin progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_issue_the_senjinkun_military_code } focus_progress = { focus = JAP_issue_the_senjinkun_military_code progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_issue_the_shinmin_no_michi_manifesto } focus_progress = { focus = JAP_issue_the_shinmin_no_michi_manifesto progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere } focus_progress = { focus = JAP_sea_greater_east_asian_co_properity_sphere progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_expand_japan_manchukuo_economic_bloc } focus_progress = { focus = JAP_expand_japan_manchukuo_economic_bloc progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_develop_the_yen_bloc } focus_progress = { focus = JAP_develop_the_yen_bloc progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_flying_geese } focus_progress = { focus = JAP_the_flying_geese progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_greater_east_asia_railroad } focus_progress = { focus = JAP_greater_east_asia_railroad progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_east_asia_development_board } focus_progress = { focus = JAP_east_asia_development_board progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ministry_of_greater_east_asia } focus_progress = { focus = JAP_ministry_of_greater_east_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_promote_pan_asianism } focus_progress = { focus = JAP_promote_pan_asianism progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_tojos_premiership } focus_progress = { focus = JAP_tojos_premiership progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_yamamotos_premiership } focus_progress = { focus = JAP_yamamotos_premiership progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_crysanthemum_throne } focus_progress = { focus = JAP_the_crysanthemum_throne progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_solidify_tohokai_rule } focus_progress = { focus = JAP_solidify_tohokai_rule progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_national_defense_brotherhood } focus_progress = { focus = JAP_national_defense_brotherhood progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_supreme_council_for_direction_of_war } focus_progress = { focus = JAP_supreme_council_for_direction_of_war progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_found_the_boeitai } focus_progress = { focus = JAP_found_the_boeitai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_advance_one_hundred_million_fireballs } focus_progress = { focus = JAP_advance_one_hundred_million_fireballs progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_joshi_teishin_tai } focus_progress = { focus = JAP_joshi_teishin_tai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_metal_collection_order } focus_progress = { focus = JAP_the_metal_collection_order progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_the_dai_nippon_fujinkai } focus_progress = { focus = JAP_form_the_dai_nippon_fujinkai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_fund_propaganda_films } focus_progress = { focus = JAP_fund_propaganda_films progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_eternal_kingdom } focus_progress = { focus = JAP_the_eternal_kingdom progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_found_the_air_defense_surveilance_corps } focus_progress = { focus = JAP_found_the_air_defense_surveilance_corps progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_koiso_cabinet } focus_progress = { focus = JAP_the_koiso_cabinet progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_war_has_not_necessarily_developed_focus } focus_progress = { focus = JAP_the_war_has_not_necessarily_developed_focus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_japans_longest_day } focus_progress = { focus = JAP_japans_longest_day progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_surrender_broadcast } focus_progress = { focus = JAP_the_surrender_broadcast progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_revisit_the_thirteen_demands } focus_progress = { focus = JAP_revisit_the_thirteen_demands progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_invest_in_senbu } focus_progress = { focus = JAP_invest_in_senbu progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_mongol_military_government } focus_progress = { focus = JAP_establish_mongol_military_government progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_launch_the_suiyuan_campaign } focus_progress = { focus = JAP_launch_the_suiyuan_campaign progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reorganize_the_united_autonomous_government } focus_progress = { focus = JAP_reorganize_the_united_autonomous_government progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_mengjiang_united_autonomous_government } focus_progress = { focus = JAP_mengjiang_united_autonomous_government progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_mongol_autonomous_state } focus_progress = { focus = JAP_mongol_autonomous_state progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reinforce_the_beijing_garrison } focus_progress = { focus = JAP_reinforce_the_beijing_garrison progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strategic_offensives } focus_progress = { focus = JAP_strategic_offensives progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_intensify_anti_guerilla_operations } focus_progress = { focus = JAP_intensify_anti_guerilla_operations progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reorganized_national_government } focus_progress = { focus = JAP_reorganized_national_government progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_occupy_macau } focus_progress = { focus = JAP_occupy_macau progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_develop_the_chinese_resources } focus_progress = { focus = JAP_develop_the_chinese_resources progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_the_jikyoku_iinkai } focus_progress = { focus = JAP_form_the_jikyoku_iinkai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_an_expedition_to_tibet } focus_progress = { focus = JAP_an_expedition_to_tibet progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ally_the_dragon_king } focus_progress = { focus = JAP_ally_the_dragon_king progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_claim_the_raven_crown } focus_progress = { focus = JAP_claim_the_raven_crown progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ally_the_gorkhas } focus_progress = { focus = JAP_ally_the_gorkhas progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_claim_the_scripech } focus_progress = { focus = JAP_claim_the_scripech progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ally_afghanistan } focus_progress = { focus = JAP_ally_afghanistan progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_best_the_graveyard } focus_progress = { focus = JAP_best_the_graveyard progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_nanshin_ron } focus_progress = { focus = JAP_nanshin_ron progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_soviet_japanese_neutrality_pact } focus_progress = { focus = JAP_soviet_japanese_neutrality_pact progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_unsinkable_aircraft_carriers } focus_progress = { focus = JAP_unsinkable_aircraft_carriers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_isolate_oceania } focus_progress = { focus = JAP_isolate_oceania progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_battle_for_australia } focus_progress = { focus = JAP_battle_for_australia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_operation_take_australia } focus_progress = { focus = JAP_operation_take_australia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_exploit_southern_resource_area } focus_progress = { focus = JAP_sea_exploit_southern_resource_area progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_demand_tonkinese_bases } focus_progress = { focus = JAP_demand_tonkinese_bases progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_occupy_indochina } focus_progress = { focus = JAP_occupy_indochina progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_pressure_siam } focus_progress = { focus = JAP_sea_pressure_siam progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_occupy_siam } focus_progress = { focus = JAP_occupy_siam progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strike_the_southern_road } focus_progress = { focus = JAP_strike_the_southern_road progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_occupy_east_timor } focus_progress = { focus = JAP_occupy_east_timor progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_hokushin_ron } focus_progress = { focus = JAP_hokushin_ron progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ensure_temporary_peace_with_china } focus_progress = { focus = JAP_ensure_temporary_peace_with_china progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_mongol_volunteer_army } focus_progress = { focus = JAP_a_mongol_volunteer_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strenghten_manchukuo_imperial_army } focus_progress = { focus = JAP_strenghten_manchukuo_imperial_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strenghten_manchukuo_imperial_airforce } focus_progress = { focus = JAP_strenghten_manchukuo_imperial_airforce progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_utilize_ainu_expertise } focus_progress = { focus = JAP_utilize_ainu_expertise progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_kantokuen } focus_progress = { focus = JAP_kantokuen progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_green_persimmon } focus_progress = { focus = JAP_a_green_persimmon progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_persimmon_has_ripened } focus_progress = { focus = JAP_the_persimmon_has_ripened progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_establish_the_northern_resource_area } focus_progress = { focus = JAP_sea_establish_the_northern_resource_area progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_seek_yakuza_support } focus_progress = { focus = JAP_seek_yakuza_support progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_expand_the_metropolitan_police } focus_progress = { focus = JAP_expand_the_metropolitan_police progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_secretly_rebuild_the_party } focus_progress = { focus = JAP_secretly_rebuild_the_party progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_build_an_anti_army_coalition } focus_progress = { focus = JAP_build_an_anti_army_coalition progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ensure_cross_party_support } focus_progress = { focus = JAP_ensure_cross_party_support progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_gather_royal_pacifists_support } focus_progress = { focus = JAP_gather_royal_pacifists_support progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_limit_military_power } focus_progress = { focus = JAP_limit_military_power progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sway_the_navy_moderates } focus_progress = { focus = JAP_sway_the_navy_moderates progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_divert_military_funds } focus_progress = { focus = JAP_divert_military_funds progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_bribe_generals } focus_progress = { focus = JAP_bribe_generals progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_appoint_new_generals } focus_progress = { focus = JAP_appoint_new_generals progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_implement_army_reforms } focus_progress = { focus = JAP_implement_army_reforms progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_new_take_on_state_shintoism } focus_progress = { focus = JAP_a_new_take_on_state_shintoism progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_crush_the_spirit_of_gekokujo } focus_progress = { focus = JAP_crush_the_spirit_of_gekokujo progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_anti_militarist_speeches_in_the_diet } focus_progress = { focus = JAP_anti_militarist_speeches_in_the_diet progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sway_disillusioned_young_officers } focus_progress = { focus = JAP_sway_disillusioned_young_officers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_organize_the_student_movements } focus_progress = { focus = JAP_organize_the_student_movements progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_raise_support_within_the_proletarian_class } focus_progress = { focus = JAP_raise_support_within_the_proletarian_class progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_organize_underground_resistance } focus_progress = { focus = JAP_organize_underground_resistance progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_mountain_village_operation_units } focus_progress = { focus = JAP_mountain_village_operation_units progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_return_of_the_manchukuo_exiles } focus_progress = { focus = JAP_return_of_the_manchukuo_exiles progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_organize_the_fifth_column } focus_progress = { focus = JAP_organize_the_fifth_column progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_revoke_the_peace_preservation_law } focus_progress = { focus = JAP_revoke_the_peace_preservation_law progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_red_sun_rises_for_a_new_era } focus_progress = { focus = JAP_a_red_sun_rises_for_a_new_era progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_lecture_group_ascendant } focus_progress = { focus = JAP_the_lecture_group_ascendant progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_labor_farmer_faction_ascendant } focus_progress = { focus = JAP_the_labor_farmer_faction_ascendant progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_fate_of_the_imperial_family } focus_progress = { focus = JAP_sea_fate_of_the_imperial_family progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_hold_a_peoples_tribunal } focus_progress = { focus = JAP_hold_a_peoples_tribunal progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_social_and_cultural_revolution } focus_progress = { focus = JAP_social_and_cultural_revolution progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_overhaul_the_education_system } focus_progress = { focus = JAP_overhaul_the_education_system progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_nationalize_the_zaibatsus } focus_progress = { focus = JAP_sea_nationalize_the_zaibatsus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_functionalist_housing_policy } focus_progress = { focus = JAP_a_functionalist_housing_policy progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_redistribute_land_and_wealth } focus_progress = { focus = JAP_redistribute_land_and_wealth progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ganbarou } focus_progress = { focus = JAP_ganbarou progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_cooperate_with_anarchists } focus_progress = { focus = JAP_cooperate_with_anarchists progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_ie_system_and_socialism } focus_progress = { focus = JAP_the_ie_system_and_socialism progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_fukumotoism } focus_progress = { focus = JAP_fukumotoism progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_modern_ashigaru } focus_progress = { focus = JAP_the_modern_ashigaru progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_learn_from_the_nkvd } focus_progress = { focus = JAP_learn_from_the_nkvd progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_further_urban_investments } focus_progress = { focus = JAP_further_urban_investments progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_first_five_year_plan } focus_progress = { focus = JAP_the_first_five_year_plan progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_pioneer_organizations } focus_progress = { focus = JAP_form_pioneer_organizations progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_war_communism } focus_progress = { focus = JAP_war_communism progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_uno_school_of_economics } focus_progress = { focus = JAP_the_uno_school_of_economics progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_incorporate_buddhist_socialism } focus_progress = { focus = JAP_incorporate_buddhist_socialism progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_spirit_of_the_ikko_ikki } focus_progress = { focus = JAP_the_spirit_of_the_ikko_ikki progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_achieving_joubukkokudo } focus_progress = { focus = JAP_achieving_joubukkokudo progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_uplift_ainu_revolution_theory } focus_progress = { focus = JAP_uplift_ainu_revolution_theory progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_kikues_new_model } focus_progress = { focus = JAP_kikues_new_model progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_women_in_industry } focus_progress = { focus = JAP_women_in_industry progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_national_cooperatives } focus_progress = { focus = JAP_form_national_cooperatives progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_further_rural_investments } focus_progress = { focus = JAP_further_rural_investments progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_adopt_syndicalist_ideas } focus_progress = { focus = JAP_adopt_syndicalist_ideas progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_raise_the_red_flag_high } focus_progress = { focus = JAP_raise_the_red_flag_high progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_guide_the_lesser_states } focus_progress = { focus = JAP_guide_the_lesser_states progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_socialism_in_one_state } focus_progress = { focus = JAP_socialism_in_one_state progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_courage_to_defend_the_revolution } focus_progress = { focus = JAP_the_courage_to_defend_the_revolution progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_demand_submission_from_breawakay_states } focus_progress = { focus = JAP_demand_submission_from_breawakay_states progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ignite_the_korean_peninsula } focus_progress = { focus = JAP_ignite_the_korean_peninsula progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_protect_the_manchurians } focus_progress = { focus = JAP_protect_the_manchurians progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_guide_the_chinese } focus_progress = { focus = JAP_guide_the_chinese progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_guide_the_mongols } focus_progress = { focus = JAP_guide_the_mongols progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_spread_the_revolutuon_south } focus_progress = { focus = JAP_spread_the_revolutuon_south progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_free_asians_from_soviet_opression } focus_progress = { focus = JAP_free_asians_from_soviet_opression progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_go_after_the_capitalists } focus_progress = { focus = JAP_go_after_the_capitalists progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_free_asia_pacific } focus_progress = { focus = JAP_a_free_asia_pacific progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_pan_asian_revolutionary_front } focus_progress = { focus = JAP_the_pan_asian_revolutionary_front progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_educate_the_peasants } focus_progress = { focus = JAP_educate_the_peasants progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_common_currency_for_all_of_asia } focus_progress = { focus = JAP_a_common_currency_for_all_of_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_minitry_of_pan_asian_development } focus_progress = { focus = JAP_the_minitry_of_pan_asian_development progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_development_for_the_undeveloped } focus_progress = { focus = JAP_development_for_the_undeveloped progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_pan_asian_diet } focus_progress = { focus = JAP_a_pan_asian_diet progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_extensive_navy_maneuvers } focus_progress = { focus = JAP_extensive_navy_maneuvers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_extensive_army_maneuvers } focus_progress = { focus = JAP_extensive_army_maneuvers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reclaim_lost_territories } focus_progress = { focus = JAP_reclaim_lost_territories progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_conquer_the_army_remnants } focus_progress = { focus = JAP_conquer_the_army_remnants progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_put_an_end_to_chinese_feudalism } focus_progress = { focus = JAP_put_an_end_to_chinese_feudalism progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_mobilize_the_proletariat } focus_progress = { focus = JAP_mobilize_the_proletariat progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_long_march_to_victory } focus_progress = { focus = JAP_the_long_march_to_victory progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_pacific_union_of_soviet_socialist_republics } focus_progress = { focus = JAP_the_pacific_union_of_soviet_socialist_republics progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_indochinese_soviet } focus_progress = { focus = JAP_the_indochinese_soviet progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_transformation_of_nature } focus_progress = { focus = JAP_transformation_of_nature progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_south_pacific_soviet } focus_progress = { focus = JAP_the_south_pacific_soviet progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_oceanian_soviet } focus_progress = { focus = JAP_the_oceanian_soviet progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strike_down_the_great_pretender } focus_progress = { focus = JAP_strike_down_the_great_pretender progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_a_red_dawn_over_asia } focus_progress = { focus = JAP_a_red_dawn_over_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_to_rival_the_comintern } focus_progress = { focus = JAP_to_rival_the_comintern progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_wrestle_mongolia_from_the_soviets } focus_progress = { focus = JAP_wrestle_mongolia_from_the_soviets progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_wrestle_tuva_from_the_soviets } focus_progress = { focus = JAP_wrestle_tuva_from_the_soviets progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_spread_revolutionary_flames_to_south_asia } focus_progress = { focus = JAP_spread_revolutionary_flames_to_south_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_spread_revolutionary_flames_to_west_asia } focus_progress = { focus = JAP_spread_revolutionary_flames_to_west_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_trans_pacific_influence } focus_progress = { focus = JAP_trans_pacific_influence progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_organize_a_general_election } focus_progress = { focus = JAP_organize_a_general_election progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_rikken_minseito_victory } focus_progress = { focus = JAP_rikken_minseito_victory progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_rikken_seiyukai_victory } focus_progress = { focus = JAP_rikken_seiyukai_victory progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_promote_meritocracy } focus_progress = { focus = JAP_promote_meritocracy progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_experimental_housing_solutions } focus_progress = { focus = JAP_experimental_housing_solutions progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_minshu_shugi } focus_progress = { focus = JAP_minshu_shugi progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_embrace_amakudari } focus_progress = { focus = JAP_embrace_amakudari progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_agricultural_protectionism } focus_progress = { focus = JAP_agricultural_protectionism progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_minpon_shugi } focus_progress = { focus = JAP_minpon_shugi progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_machida_chuuji_focus } focus_progress = { focus = JAP_machida_chuuji_focus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_abe_isoo_focus } focus_progress = { focus = JAP_abe_isoo_focus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_uplift_labor_unions } focus_progress = { focus = JAP_uplift_labor_unions progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_tokugawa_iesato_focus } focus_progress = { focus = JAP_tokugawa_iesato_focus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ichiro_hatoyama_focus } focus_progress = { focus = JAP_ichiro_hatoyama_focus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_the_ldp } focus_progress = { focus = JAP_form_the_ldp progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_mitsumasa_yonai_focus } focus_progress = { focus = JAP_mitsumasa_yonai_focus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_draft_the_showa_constitution } focus_progress = { focus = JAP_draft_the_showa_constitution progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_limit_the_emperors_power } focus_progress = { focus = JAP_limit_the_emperors_power progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ensure_civil_liberties } focus_progress = { focus = JAP_ensure_civil_liberties progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_crush_the_internal_factions } focus_progress = { focus = JAP_crush_the_internal_factions progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_democratic_war_with_manchukuo } focus_progress = { focus = JAP_democratic_war_with_manchukuo progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_democratic_war_with_china } focus_progress = { focus = JAP_democratic_war_with_china progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_closer_ties_with_the_usa } focus_progress = { focus = JAP_closer_ties_with_the_usa progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ally_the_philippines } focus_progress = { focus = JAP_ally_the_philippines progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strike_the_soviets } focus_progress = { focus = JAP_strike_the_soviets progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_free_colonized_asian_countries } focus_progress = { focus = JAP_free_colonized_asian_countries progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_fund_resistance_groups_in_asia } focus_progress = { focus = JAP_fund_resistance_groups_in_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_rekindle_the_old_alliance } focus_progress = { focus = JAP_sea_rekindle_the_old_alliance progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_guardian_of_the_pacific } focus_progress = { focus = JAP_guardian_of_the_pacific progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_create_greater_east_asian_treaty_organization } focus_progress = { focus = JAP_create_greater_east_asian_treaty_organization progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_greater_east_asian_customs_union } focus_progress = { focus = JAP_form_greater_east_asian_customs_union progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_greater_east_asian_currency_union } focus_progress = { focus = JAP_form_greater_east_asian_currency_union progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_an_integrated_union } focus_progress = { focus = JAP_an_integrated_union progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_greater_east_asian_federation } focus_progress = { focus = JAP_greater_east_asian_federation progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_democratic_womens_suffrage } focus_progress = { focus = JAP_democratic_womens_suffrage progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_launch_the_income_doubling_plan } focus_progress = { focus = JAP_launch_the_income_doubling_plan progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reform_the_education_system } focus_progress = { focus = JAP_reform_the_education_system progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_democratic_women_in_the_workforce } focus_progress = { focus = JAP_democratic_women_in_the_workforce progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_taiheyo_belt } focus_progress = { focus = JAP_taiheyo_belt progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_shinkansen } focus_progress = { focus = JAP_shinkansen progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_pursue_international_trade } focus_progress = { focus = JAP_pursue_international_trade progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_seek_foreign_investments } focus_progress = { focus = JAP_seek_foreign_investments progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_invest_in_foreign_industries } focus_progress = { focus = JAP_invest_in_foreign_industries progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_democratic_foreign_exchange_allocation_policy } focus_progress = { focus = JAP_democratic_foreign_exchange_allocation_policy progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_democratic_research_slot } focus_progress = { focus = JAP_democratic_research_slot progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_offshore_coal } focus_progress = { focus = JAP_offshore_coal progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_democratic_nationalize_zaibatsus } focus_progress = { focus = JAP_democratic_nationalize_zaibatsus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_split_uo_zaibatsu_monopolies } focus_progress = { focus = JAP_split_uo_zaibatsu_monopolies progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_democratic_work_with_the_zaibatsus } focus_progress = { focus = JAP_democratic_work_with_the_zaibatsus progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_lifetime_employment } focus_progress = { focus = JAP_lifetime_employment progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_modernize_agriculture } focus_progress = { focus = JAP_modernize_agriculture progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_civilian_nuclear_reactor_investments } focus_progress = { focus = JAP_civilian_nuclear_reactor_investments progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ministry_of_commerce_and_industry } focus_progress = { focus = JAP_ministry_of_commerce_and_industry progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_continue_takahashi_korekiyos_policies } focus_progress = { focus = JAP_continue_takahashi_korekiyos_policies progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_increase_armament_spending } focus_progress = { focus = JAP_increase_armament_spending progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_approach_mitsui } focus_progress = { focus = JAP_approach_mitsui progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_approach_mitsubishi } focus_progress = { focus = JAP_approach_mitsubishi progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_approach_sumitomo } focus_progress = { focus = JAP_approach_sumitomo progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_approach_yasuda } focus_progress = { focus = JAP_approach_yasuda progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_fund_the_riken_institute } focus_progress = { focus = JAP_fund_the_riken_institute progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_build_the_nishotaki_and_miyanaka_dams } focus_progress = { focus = JAP_build_the_nishotaki_and_miyanaka_dams progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_synthetic_fuel_joint_venture } focus_progress = { focus = JAP_establish_synthetic_fuel_joint_venture progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_nippon_hassoden } focus_progress = { focus = JAP_establish_nippon_hassoden progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_new_industrial_city_development_policy } focus_progress = { focus = JAP_new_industrial_city_development_policy progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ship_management_committee } focus_progress = { focus = JAP_ship_management_committee progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_housing_corporation } focus_progress = { focus = JAP_establish_housing_corporation progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_danganressha } focus_progress = { focus = JAP_danganressha progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_central_agricultural_association } focus_progress = { focus = JAP_central_agricultural_association progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_five_great_cities } focus_progress = { focus = JAP_the_five_great_cities progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_resource_security } focus_progress = { focus = JAP_resource_security progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ministry_of_colonial_affairs } focus_progress = { focus = JAP_ministry_of_colonial_affairs progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_manchuria_five_year_plan } focus_progress = { focus = JAP_manchuria_five_year_plan progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_manchuria_airplane_manufacturing_company } focus_progress = { focus = JAP_establish_manchuria_airplane_manufacturing_company progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_eastern_road_and_steel_expansion } focus_progress = { focus = JAP_eastern_road_and_steel_expansion progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_promote_japanese_settlement } focus_progress = { focus = JAP_sea_promote_japanese_settlement progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_construct_the_sui_ho_dam } focus_progress = { focus = JAP_construct_the_sui_ho_dam progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_shuilikeng_power_plant } focus_progress = { focus = JAP_the_shuilikeng_power_plant progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_improve_agricultural_output } focus_progress = { focus = JAP_improve_agricultural_output progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_develop_the_south_seas_mandate } focus_progress = { focus = JAP_develop_the_south_seas_mandate progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_increase_crop_yields } focus_progress = { focus = JAP_increase_crop_yields progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_upgrade_the_oriental_development_company } focus_progress = { focus = JAP_upgrade_the_oriental_development_company progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_build_up_korean_industries } focus_progress = { focus = JAP_build_up_korean_industries progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_increase_agricultural_export } focus_progress = { focus = JAP_increase_agricultural_export progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_hydroelectric_dams_in_korea } focus_progress = { focus = JAP_hydroelectric_dams_in_korea progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_prepare_for_peninsular_warfare } focus_progress = { focus = JAP_prepare_for_peninsular_warfare progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_the_japanese_korean_army } focus_progress = { focus = JAP_establish_the_japanese_korean_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_imperial_defense_plan } focus_progress = { focus = JAP_the_imperial_defense_plan progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_expand_kawagoe_army_arsenal } focus_progress = { focus = JAP_expand_kawagoe_army_arsenal progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_reform_the_army } focus_progress = { focus = JAP_reform_the_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_rethink_armor_doctrine } focus_progress = { focus = JAP_rethink_armor_doctrine progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_foreign_tank_modernization_cooperation } focus_progress = { focus = JAP_foreign_tank_modernization_cooperation progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_domestic_tank_modernization_program } focus_progress = { focus = JAP_domestic_tank_modernization_program progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_ultimate_tank } focus_progress = { focus = JAP_the_ultimate_tank progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_rely_on_supremacy_of_the_will } focus_progress = { focus = JAP_rely_on_supremacy_of_the_will progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_adopt_new_assault_doctrine } focus_progress = { focus = JAP_adopt_new_assault_doctrine progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_develop_lethal_infantry_equipment } focus_progress = { focus = JAP_develop_lethal_infantry_equipment progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_develop_sophisticated_artillery_equipment } focus_progress = { focus = JAP_develop_sophisticated_artillery_equipment progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_expand_the_irago_proving_ground } focus_progress = { focus = JAP_expand_the_irago_proving_ground progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_prepare_the_northern_front } focus_progress = { focus = JAP_prepare_the_northern_front progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_enact_the_national_conscription_law } focus_progress = { focus = JAP_enact_the_national_conscription_law progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_instill_the_spirit_of_bushido } focus_progress = { focus = JAP_instill_the_spirit_of_bushido progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_mountaineers } focus_progress = { focus = JAP_sea_mountaineers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_jungle_adaptation } focus_progress = { focus = JAP_jungle_adaptation progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_army_weapons_administration_headquarters } focus_progress = { focus = JAP_army_weapons_administration_headquarters progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_divert_naval_guns_to_the_army } focus_progress = { focus = JAP_divert_naval_guns_to_the_army progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_pivot_towards_defensive_measures } focus_progress = { focus = JAP_pivot_towards_defensive_measures progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_strenghten_the_supply_lines } focus_progress = { focus = JAP_strenghten_the_supply_lines progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_ni_go_nuclear_project } focus_progress = { focus = JAP_ni_go_nuclear_project progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_showa_aircraft_idnsutry } focus_progress = { focus = JAP_establish_showa_aircraft_idnsutry progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_develop_new_fighters } focus_progress = { focus = JAP_develop_new_fighters progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_7075_aluminium_alloy } focus_progress = { focus = JAP_7075_aluminium_alloy progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_modern_bombers } focus_progress = { focus = JAP_modern_bombers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_improve_the_type_91_aerial_torpedo } focus_progress = { focus = JAP_improve_the_type_91_aerial_torpedo progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_escort_efficiency } focus_progress = { focus = JAP_escort_efficiency progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_sturdy_aircraft } focus_progress = { focus = JAP_sea_sturdy_aircraft progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_long_operational_range } focus_progress = { focus = JAP_sea_long_operational_range progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_project_z_bomber_project } focus_progress = { focus = JAP_project_z_bomber_project progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_adopt_new_air_doctrine } focus_progress = { focus = JAP_adopt_new_air_doctrine progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_unify_the_air_forces } focus_progress = { focus = JAP_sea_unify_the_air_forces progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_improved_radio_communications } focus_progress = { focus = JAP_improved_radio_communications progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_combined_arms } focus_progress = { focus = JAP_combined_arms progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_the_divine_wind } focus_progress = { focus = JAP_the_divine_wind progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_jet_prototypes } focus_progress = { focus = JAP_sea_jet_prototypes progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_rockets_development } focus_progress = { focus = JAP_rockets_development progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_expand_hiratsuka_navy_arsenal } focus_progress = { focus = JAP_expand_hiratsuka_navy_arsenal progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_expand_navy_technical_department } focus_progress = { focus = JAP_expand_navy_technical_department progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_prepare_the_southern_front } focus_progress = { focus = JAP_prepare_the_southern_front progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_focus_on_aircraft_carriers } focus_progress = { focus = JAP_focus_on_aircraft_carriers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_yokosuka_naval_air_technical_arsenal } focus_progress = { focus = JAP_yokosuka_naval_air_technical_arsenal progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_establish_the_mine_warfare_force } focus_progress = { focus = JAP_establish_the_mine_warfare_force progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_balanced_naval_approach } focus_progress = { focus = JAP_balanced_naval_approach progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_battleship_initiative } focus_progress = { focus = JAP_sea_battleship_initiative progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_bigger_better_yamato } focus_progress = { focus = JAP_sea_bigger_better_yamato progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_akizuki_class_destroyers } focus_progress = { focus = JAP_akizuki_class_destroyers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_form_the_kido_butai } focus_progress = { focus = JAP_form_the_kido_butai progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_sea_heavier_naval_guns } focus_progress = { focus = JAP_sea_heavier_naval_guns progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_naval_armaments_program } focus_progress = { focus = JAP_naval_armaments_program progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_radio_guided_missiles } focus_progress = { focus = JAP_radio_guided_missiles progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_assure_superior_naval_quality } focus_progress = { focus = JAP_assure_superior_naval_quality progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_seek_strength_in_numbers } focus_progress = { focus = JAP_seek_strength_in_numbers progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_nationalize_suzuka_naval_arsenal } focus_progress = { focus = JAP_nationalize_suzuka_naval_arsenal progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_nationalize_fujinagata_shipyards } focus_progress = { focus = JAP_nationalize_fujinagata_shipyards progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_secure_the_sea_lanes } focus_progress = { focus = JAP_secure_the_sea_lanes progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_fix_flawed_naval_designs } focus_progress = { focus = JAP_fix_flawed_naval_designs progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_f_go_nuclear_project } focus_progress = { focus = JAP_f_go_nuclear_project progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_combined_nuclear_research_efforts } focus_progress = { focus = JAP_combined_nuclear_research_efforts progress > 0 } }
+		AND = { NOT = { has_completed_focus = JAP_end_the_interservice_rivalry } focus_progress = { focus = JAP_end_the_interservice_rivalry progress > 0 } }
+	}
+}
+hcb_jap_1_path = {
+	NOT = { has_completed_focus = JAP_reinforce_the_beijing_garrison }
+	has_completed_focus = JAP_revisit_the_thirteen_demands
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_1_skip = {
+	OR = { AND = { 608 = { NOT = { is_controlled_by = CHI is_controlled_by = PRC is_controlled_by = SHX is_controlled_by = SND is_controlled_by = HBC is_controlled_by = XIC } } 597 = { NOT = { is_controlled_by = CHI is_controlled_by = PRC is_controlled_by = SHX is_controlled_by = SND is_controlled_by = HBC is_controlled_by = XIC } } 614 = { NOT = { is_controlled_by = CHI is_controlled_by = PRC is_controlled_by = SHX is_controlled_by = SND is_controlled_by = HBC is_controlled_by = XIC } } } has_war_with = CHI has_subject = CHI }
+}
+hcb_jap_1_ready = {
+	hcb_jap_1_path = yes
+	is_subject = no NOT = { has_war_with = CHI is_ally_with = CHI } OR = { NOT = { has_completed_focus = JAP_ensure_temporary_peace_with_china } has_country_flag = JAP_chinese_japanese_neutrality_pact_refused_flag AND = { has_country_flag = { flag = JAP_chinese_japanese_neutrality_pact_flag days > 365 } AND = { has_country_flag = { flag = JAP_chinese_japanese_neutrality_pact_flag days > 365 } } } }
+	NOT = { hcb_jap_1_skip = yes }
+}
+hcb_jap_2_path = {
+	NOT = { has_completed_focus = JAP_strike_the_southern_road }
+	OR = {
+		has_completed_focus = JAP_occupy_siam
+		has_completed_focus = JAP_sea_pressure_siam
+	}
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_2_skip = {
+	OR = { has_wargoal_against = INS has_war_with = INS } OR = { has_wargoal_against = MAL has_war_with = MAL } OR = { has_wargoal_against = PHI has_war_with = PHI } OR = { AND = { 671 = { NOT = { is_controlled_by = FRA } } 670 = { NOT = { is_controlled_by = FRA } } 286 = { NOT = { is_controlled_by = FRA } } 741 = { NOT = { is_controlled_by = FRA } } } has_wargoal_against = FRA has_war_with = FRA }
+}
+hcb_jap_2_ready = {
+	hcb_jap_2_path = yes
+	is_subject = no IF = { limit = { is_ai = no } JAP_naval_faction_is_at_least_influential = yes } OR = { has_government = fascism AND = { has_war_support > 0.95 has_army_manpower = { size > 999999 } } }
+	NOT = { hcb_jap_2_skip = yes }
+}
+hcb_jap_3_path = {
+	NOT = { has_completed_focus = JAP_ministry_of_commerce_and_industry }
+}
+hcb_jap_3_ready = {
+	hcb_jap_3_path = yes
+}
+hcb_jap_4_path = {
+	NOT = { has_completed_focus = JAP_increase_armament_spending }
+	has_completed_focus = JAP_ministry_of_commerce_and_industry
+	NOT = { has_completed_focus = JAP_continue_takahashi_korekiyos_policies }
+}
+hcb_jap_4_ready = {
+	hcb_jap_4_path = yes
+}
+hcb_jap_5_path = {
+	NOT = { has_completed_focus = JAP_promulgate_the_military_ministers_system }
+	has_completed_focus = JAP_sea_purge_the_kodoha_faction
+}
+hcb_jap_5_skip = {
+	has_government = fascism
+}
+hcb_jap_5_ready = {
+	hcb_jap_5_path = yes
+	has_government = neutrality
+	NOT = { hcb_jap_5_skip = yes }
+}
+hcb_jap_6_path = {
+	NOT = { has_completed_focus = JAP_the_imperial_defense_plan }
+}
+hcb_jap_6_skip = {
+	OR = { is_subject = yes has_completed_focus = JAP_implement_army_reforms }
+}
+hcb_jap_6_ready = {
+	hcb_jap_6_path = yes
+	is_subject = no
+	NOT = { hcb_jap_6_skip = yes }
+}
+hcb_jap_7_path = {
+	NOT = { has_completed_focus = JAP_the_harakiri_debate }
+	has_completed_focus = JAP_promulgate_the_military_ministers_system
+	NOT = { has_completed_focus = JAP_reprimand_hamada_kunimatsu }
+}
+hcb_jap_7_ready = {
+	hcb_jap_7_path = yes
+	has_country_flag = JAP_harakiri_debate_has_taken_place_flag
+}
+hcb_jap_8_path = {
+	NOT = { has_completed_focus = JAP_konoes_first_cabinet }
+	has_completed_focus = JAP_the_harakiri_debate
+}
+hcb_jap_8_ready = {
+	hcb_jap_8_path = yes
+	OR = { has_government = neutrality has_government = fascism }
+}
+hcb_jap_9_path = {
+	NOT = { has_completed_focus = JAP_revisit_the_thirteen_demands }
+	OR = {
+		has_completed_focus = JAP_sea_purge_the_kodoha_faction
+		has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors
+	}
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_9_skip = {
+	OR = { has_war_with = CHI has_subject = CHI }
+}
+hcb_jap_9_ready = {
+	hcb_jap_9_path = yes
+	JAP_army_faction_is_not_subdued = yes
+	NOT = { hcb_jap_9_skip = yes }
+}
+hcb_jap_10_path = {
+	NOT = { has_completed_focus = JAP_establish_mongol_military_government }
+	has_completed_focus = JAP_revisit_the_thirteen_demands
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_10_skip = {
+	MEN = { is_ally_with = ROOT }
+}
+hcb_jap_10_ready = {
+	hcb_jap_10_path = yes
+	MEN = { exists = yes is_subject = no NOT = { has_war_with = ROOT } }
+	NOT = { hcb_jap_10_skip = yes }
+}
+hcb_jap_11_path = {
+	NOT = { has_completed_focus = JAP_hokushin_ron }
+	OR = {
+		has_completed_focus = JAP_sea_purge_the_kodoha_faction
+		has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors
+	}
+}
+hcb_jap_11_ready = {
+	hcb_jap_11_path = yes
+	JAP_army_faction_is_not_subdued = yes OR = { NOT = { has_completed_focus = JAP_nanshin_ron } AND = { has_country_flag = { flag = JAP_nanshin_ron_started_flag days > 180 } AND = { has_country_flag = { flag = JAP_nanshin_ron_started_flag days > 180 } } } }
+}
+hcb_jap_12_path = {
+	NOT = { has_completed_focus = JAP_expand_kawagoe_army_arsenal }
+	has_completed_focus = JAP_the_imperial_defense_plan
+}
+hcb_jap_12_ready = {
+	hcb_jap_12_path = yes
+}
+hcb_jap_13_path = {
+	NOT = { has_completed_focus = JAP_establish_showa_aircraft_idnsutry }
+	has_completed_focus = JAP_the_imperial_defense_plan
+}
+hcb_jap_13_ready = {
+	hcb_jap_13_path = yes
+}
+hcb_jap_14_path = {
+	NOT = { has_completed_focus = JAP_expand_hiratsuka_navy_arsenal }
+	has_completed_focus = JAP_the_imperial_defense_plan
+}
+hcb_jap_14_ready = {
+	hcb_jap_14_path = yes
+}
+hcb_jap_15_path = {
+	NOT = { has_completed_focus = JAP_imperial_headquarters_liasion_conference }
+	has_completed_focus = JAP_sea_purge_the_kodoha_faction
+}
+hcb_jap_15_ready = {
+	hcb_jap_15_path = yes
+	OR = { has_government = neutrality has_government = fascism } JAP_naval_faction_is_not_subdued = yes JAP_army_faction_is_not_subdued = yes
+}
+hcb_jap_16_path = {
+	NOT = { has_completed_focus = JAP_rely_on_supremacy_of_the_will }
+	has_completed_focus = JAP_expand_kawagoe_army_arsenal
+	NOT = { has_completed_focus = JAP_reform_the_army }
+}
+hcb_jap_16_ready = {
+	hcb_jap_16_path = yes
+}
+hcb_jap_17_path = {
+	NOT = { has_completed_focus = JAP_enact_the_national_conscription_law }
+	OR = {
+		has_completed_focus = JAP_reform_the_army
+		has_completed_focus = JAP_rely_on_supremacy_of_the_will
+	}
+}
+hcb_jap_17_ready = {
+	hcb_jap_17_path = yes
+}
+hcb_jap_18_path = {
+	NOT = { has_completed_focus = JAP_sea_national_spiritual_mobliization_movement }
+	OR = {
+		has_completed_focus = JAP_reiterate_the_three_principles_of_hirota
+		has_completed_focus = JAP_konoes_first_cabinet
+	}
+}
+hcb_jap_18_ready = {
+	hcb_jap_18_path = yes
+}
+hcb_jap_19_path = {
+	NOT = { has_completed_focus = JAP_sea_state_general_mobilization_law }
+	has_completed_focus = JAP_sea_national_spiritual_mobliization_movement
+}
+hcb_jap_19_ready = {
+	hcb_jap_19_path = yes
+	has_war = yes
+}
+hcb_jap_20_path = {
+	NOT = { has_completed_focus = JAP_form_the_central_economic_council }
+	has_completed_focus = JAP_sea_national_spiritual_mobliization_movement
+}
+hcb_jap_20_ready = {
+	hcb_jap_20_path = yes
+}
+hcb_jap_21_path = {
+	NOT = { has_completed_focus = JAP_expand_the_showa_research_association }
+	has_completed_focus = JAP_form_the_central_economic_council
+}
+hcb_jap_21_ready = {
+	hcb_jap_21_path = yes
+}
+hcb_jap_22_path = {
+	NOT = { has_completed_focus = JAP_ministry_of_colonial_affairs }
+	has_completed_focus = JAP_ministry_of_commerce_and_industry
+}
+hcb_jap_22_ready = {
+	hcb_jap_22_path = yes
+	OR = { has_subject = MAN has_subject = KOR has_subject = MEN has_subject = FOR has_subject = PLU 524 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 647 = { state_is_fully_controlled_by_ROOT_or_subject = yes } }
+}
+hcb_jap_23_path = {
+	NOT = { has_completed_focus = JAP_new_order_in_east_asia }
+	has_completed_focus = JAP_konoes_first_cabinet
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_23_ready = {
+	hcb_jap_23_path = yes
+	is_subject = no OR = { is_in_faction = no is_faction_leader = yes }
+}
+hcb_jap_24_path = {
+	NOT = { has_completed_focus = JAP_strategic_offensives }
+	has_completed_focus = JAP_reinforce_the_beijing_garrison
+}
+hcb_jap_24_skip = {
+	OR = { owns_state = 613 CHI = { is_subject_of = ROOT } }
+}
+hcb_jap_24_ready = {
+	hcb_jap_24_path = yes
+	any_enemy_country = { is_literally_china = yes } NOT = { has_idea = JAP_surprise_invasion_idea }
+	NOT = { hcb_jap_24_skip = yes }
+}
+hcb_jap_25_path = {
+	NOT = { has_completed_focus = JAP_enact_religious_organizations_law }
+	OR = {
+		has_completed_focus = JAP_issue_the_ten_commandments_for_marriage
+		has_completed_focus = JAP_sea_state_general_mobilization_law
+	}
+}
+hcb_jap_25_ready = {
+	hcb_jap_25_path = yes
+}
+hcb_jap_26_path = {
+	NOT = { has_completed_focus = JAP_new_order_movement }
+	has_completed_focus = JAP_enact_religious_organizations_law
+}
+hcb_jap_26_ready = {
+	hcb_jap_26_path = yes
+}
+hcb_jap_27_path = {
+	NOT = { has_completed_focus = JAP_nanshin_ron }
+	OR = {
+		has_completed_focus = JAP_sea_purge_the_kodoha_faction
+		has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors
+	}
+}
+hcb_jap_27_ready = {
+	hcb_jap_27_path = yes
+	JAP_naval_faction_is_not_subdued = yes OR = { NOT = { has_completed_focus = JAP_hokushin_ron } AND = { has_country_flag = { flag = JAP_hokushin_ron_started_flag days > 180 } AND = { has_country_flag = { flag = JAP_hokushin_ron_started_flag days > 180 } } } }
+}
+hcb_jap_28_path = {
+	NOT = { has_completed_focus = JAP_demand_tonkinese_bases }
+	has_completed_focus = JAP_nanshin_ron
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_28_skip = {
+	671 = { CONTROLLER = { OR = { has_war_with = ROOT is_ally_with = ROOT } } }
+}
+hcb_jap_28_ready = {
+	hcb_jap_28_path = yes
+	is_subject = no 671 = { CONTROLLER = { NOT = { has_war_with = ROOT is_ally_with = ROOT } } } OR = { AND = { AND = { 671 = { CONTROLLER = { OR = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } } OR = { AND = { has_army_manpower = { size > 799999 } has_war_support > 0.9 } 16 = { NOT = { is_controlled_by = FRA } } } } AND = { 671 = { CONTROLLER = { NOT = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } } } 1033 = { CONTROLLER = { OR = { has_war_with = ROOT is_ally_with = ROOT } } }
+	NOT = { hcb_jap_28_skip = yes }
+}
+hcb_jap_29_path = {
+	NOT = { has_completed_focus = JAP_sea_tripartite_pact }
+	has_completed_focus = JAP_new_order_movement
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_29_skip = {
+	OR = { AND = { OR = { NOT = { any_country_with_original_tag = { exists = yes original_tag_to_check = GER has_government = fascism } } any_country_with_original_tag = { exists = yes original_tag_to_check = GER has_government = fascism has_war_with = ROOT } NOT = { any_country_with_original_tag = { exists = yes original_tag_to_check = ITA has_government = fascism } } any_country_with_original_tag = { exists = yes original_tag_to_check = ITA has_government = fascism has_war_with = ROOT } } } AND = { GER = { has_government = fascism has_war_with = ITA } ITA = { has_government = fascism has_war_with = GER } } }
+}
+hcb_jap_29_ready = {
+	hcb_jap_29_path = yes
+	is_subject = no any_country_with_original_tag = { exists = yes original_tag_to_check = GER has_government = fascism NOT = { has_war_with = ROOT } } any_country_with_original_tag = { exists = yes original_tag_to_check = ITA has_government = fascism NOT = { has_war_with = ROOT } }
+	NOT = { hcb_jap_29_skip = yes }
+}
+hcb_jap_30_path = {
+	NOT = { has_completed_focus = JAP_imperial_rule_assistance_association }
+	has_completed_focus = JAP_new_order_movement
+}
+hcb_jap_30_ready = {
+	hcb_jap_30_path = yes
+	is_subject = no
+}
+hcb_jap_31_path = {
+	NOT = { has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere }
+	has_completed_focus = JAP_imperial_rule_assistance_association
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_31_ready = {
+	hcb_jap_31_path = yes
+	is_subject = no OR = { is_faction_leader = yes is_in_faction = no } NOT = { has_country_flag = JAP_CHI_pact_is_active_flag }
+}
+hcb_jap_32_path = {
+	NOT = { has_completed_focus = JAP_soviet_japanese_neutrality_pact }
+	has_completed_focus = JAP_nanshin_ron
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_32_ready = {
+	hcb_jap_32_path = yes
+	SOV = { exists = yes } NOT = { has_war_with = SOV }
+}
+hcb_jap_33_path = {
+	NOT = { has_completed_focus = JAP_occupy_indochina }
+	has_completed_focus = JAP_demand_tonkinese_bases
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_33_ready = {
+	hcb_jap_33_path = yes
+	is_subject = no OR = { 286 = { CONTROLLER = { NOT = { has_war_with = ROOT is_ally_with = ROOT } } } 670 = { CONTROLLER = { NOT = { has_war_with = ROOT is_ally_with = ROOT } } } 1017 = { CONTROLLER = { NOT = { has_war_with = ROOT is_ally_with = ROOT } } } 741 = { CONTROLLER = { NOT = { has_war_with = ROOT is_ally_with = ROOT } } } } OR = { AND = { 16 = { NOT = { is_controlled_by = FRA } } AND = { OR = { 286 = { CONTROLLER = { OR = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } 670 = { CONTROLLER = { OR = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } 741 = { CONTROLLER = { OR = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } 1017 = { CONTROLLER = { OR = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } } } } AND = { OR = { 286 = { CONTROLLER = { NOT = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } 670 = { CONTROLLER = { NOT = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } 741 = { CONTROLLER = { NOT = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } 1017 = { CONTROLLER = { NOT = { tag = FRA tag = VIC is_subject_of = FRA is_subject_of = VIC } } } } } } AND = { IF = { limit = { is_ai = yes } OR = { NOT = { 286 = { CONTROLLER = { original_tag = SIA } } 670 = { CONTROLLER = { original_tag = SIA } } 1017 = { CONTROLLER = { original_tag = SIA } } 741 = { CONTROLLER = { original_tag = SIA } } } AND = { OR = { 286 = { CONTROLLER = { original_tag = SIA } } 670 = { CONTROLLER = { original_tag = SIA } } 1017 = { CONTROLLER = { original_tag = SIA } } 741 = { CONTROLLER = { original_tag = SIA } } } OR = { has_completed_focus = JAP_sea_pressure_siam has_completed_focus = JAP_occupy_siam } } } } }
+}
+hcb_jap_34_path = {
+	NOT = { has_completed_focus = JAP_sea_pressure_siam }
+	has_completed_focus = JAP_demand_tonkinese_bases
+	NOT = { has_completed_focus = JAP_occupy_siam }
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_34_skip = {
+	SIA = { is_ally_with = ROOT }
+}
+hcb_jap_34_ready = {
+	hcb_jap_34_path = yes
+	if = { limit = { has_dlc = "Thunder at Our Gates" } is_ai = no } is_subject = no is_faction_leader = yes SIA = { exists = yes is_subject = no is_in_faction = no NOT = { has_war_with = ROOT } has_rule = can_join_factions }
+	NOT = { hcb_jap_34_skip = yes }
+}
+hcb_jap_35_path = {
+	NOT = { has_completed_focus = JAP_expand_navy_technical_department }
+	has_completed_focus = JAP_expand_hiratsuka_navy_arsenal
+}
+hcb_jap_35_ready = {
+	hcb_jap_35_path = yes
+}
+hcb_jap_36_path = {
+	NOT = { has_completed_focus = JAP_prepare_the_southern_front }
+	has_completed_focus = JAP_expand_hiratsuka_navy_arsenal
+}
+hcb_jap_36_ready = {
+	hcb_jap_36_path = yes
+}
+hcb_jap_37_path = {
+	NOT = { has_completed_focus = JAP_balanced_naval_approach }
+	OR = {
+		has_completed_focus = JAP_expand_navy_technical_department
+		has_completed_focus = JAP_prepare_the_southern_front
+	}
+	NOT = { has_completed_focus = JAP_focus_on_aircraft_carriers }
+	NOT = { has_completed_focus = JAP_sea_battleship_initiative }
+}
+hcb_jap_37_ready = {
+	hcb_jap_37_path = yes
+	JAP_naval_faction_is_not_subdued = yes
+}
+hcb_jap_38_path = {
+	NOT = { has_completed_focus = JAP_form_the_kido_butai }
+	OR = {
+		has_completed_focus = JAP_focus_on_aircraft_carriers
+		has_completed_focus = JAP_balanced_naval_approach
+	}
+}
+hcb_jap_38_ready = {
+	hcb_jap_38_path = yes
+	AND = { NOT = { has_idea = MTG_naval_treaty_adherent } }
+}
+hcb_jap_39_path = {
+	NOT = { has_completed_focus = JAP_naval_armaments_program }
+	OR = {
+		has_completed_focus = JAP_form_the_kido_butai
+		has_completed_focus = JAP_sea_heavier_naval_guns
+	}
+}
+hcb_jap_39_ready = {
+	hcb_jap_39_path = yes
+	JAP_naval_faction_is_at_least_influential = yes OR = { AND = { has_tech = improved_ship_hull_carrier has_completed_focus = JAP_focus_on_aircraft_carriers } AND = { has_tech = improved_ship_hull_carrier is_special_project_completed = sp:sp_naval_super_heavy_battleship has_completed_focus = JAP_balanced_naval_approach } AND = { is_special_project_completed = sp:sp_naval_super_heavy_battleship has_completed_focus = JAP_sea_battleship_initiative } }
+}
+hcb_jap_40_path = {
+	NOT = { has_completed_focus = JAP_approach_mitsubishi }
+	OR = {
+		has_completed_focus = JAP_continue_takahashi_korekiyos_policies
+		has_completed_focus = JAP_increase_armament_spending
+	}
+}
+hcb_jap_40_skip = {
+	has_idea = JAP_zaibatsu_faction_tier_1
+}
+hcb_jap_40_ready = {
+	hcb_jap_40_path = yes
+	JAP_zaibatsu_faction_is_not_subdued = yes
+	NOT = { hcb_jap_40_skip = yes }
+}
+hcb_jap_41_path = {
+	NOT = { has_completed_focus = JAP_approach_yasuda }
+	OR = {
+		has_completed_focus = JAP_continue_takahashi_korekiyos_policies
+		has_completed_focus = JAP_increase_armament_spending
+	}
+}
+hcb_jap_41_skip = {
+	has_idea = JAP_zaibatsu_faction_tier_1
+}
+hcb_jap_41_ready = {
+	hcb_jap_41_path = yes
+	JAP_zaibatsu_faction_is_not_subdued = yes
+	NOT = { hcb_jap_41_skip = yes }
+}
+hcb_jap_42_path = {
+	NOT = { has_completed_focus = JAP_fund_the_riken_institute }
+	OR = {
+		has_completed_focus = JAP_approach_yasuda
+		has_completed_focus = JAP_approach_mitsui
+		has_completed_focus = JAP_approach_sumitomo
+		has_completed_focus = JAP_approach_mitsubishi
+	}
+}
+hcb_jap_42_ready = {
+	hcb_jap_42_path = yes
+	num_of_civilian_factories > 34
+}
+hcb_jap_43_path = {
+	NOT = { has_completed_focus = JAP_sea_guide_the_zaibatsus }
+	has_completed_focus = JAP_form_the_central_economic_council
+}
+hcb_jap_43_ready = {
+	hcb_jap_43_path = yes
+	JAP_zaibatsu_faction_is_at_most_meddling = yes
+}
+hcb_jap_44_path = {
+	NOT = { has_completed_focus = JAP_form_the_great_japan_industrial_patriotic_association }
+	has_completed_focus = JAP_form_the_central_economic_council
+}
+hcb_jap_44_ready = {
+	hcb_jap_44_path = yes
+	NOT = { has_idea = JAP_central_economic_council_idea }
+}
+hcb_jap_45_path = {
+	NOT = { has_completed_focus = JAP_manchuria_five_year_plan }
+	has_completed_focus = JAP_ministry_of_colonial_affairs
+}
+hcb_jap_45_ready = {
+	hcb_jap_45_path = yes
+	OR = { has_subject = MAN any_controlled_state = { is_core_of = MAN is_fully_controlled_by = ROOT } }
+}
+hcb_jap_46_path = {
+	NOT = { has_completed_focus = JAP_establish_manchuria_airplane_manufacturing_company }
+	has_completed_focus = JAP_manchuria_five_year_plan
+}
+hcb_jap_46_ready = {
+	hcb_jap_46_path = yes
+	OR = { has_subject = MAN any_controlled_state = { is_core_of = MAN } }
+}
+hcb_jap_47_path = {
+	NOT = { has_completed_focus = JAP_develop_new_fighters }
+	has_completed_focus = JAP_establish_showa_aircraft_idnsutry
+}
+hcb_jap_47_ready = {
+	hcb_jap_47_path = yes
+}
+hcb_jap_48_path = {
+	NOT = { has_completed_focus = JAP_modern_bombers }
+	has_completed_focus = JAP_establish_showa_aircraft_idnsutry
+}
+hcb_jap_48_ready = {
+	hcb_jap_48_path = yes
+}
+hcb_jap_49_path = {
+	NOT = { has_completed_focus = JAP_form_cabinet_intelligence_bureau }
+	has_completed_focus = JAP_sea_national_spiritual_mobliization_movement
+}
+hcb_jap_49_ready = {
+	hcb_jap_49_path = yes
+}
+hcb_jap_50_path = {
+	NOT = { has_completed_focus = JAP_crackdown_on_foreign_agents }
+	has_completed_focus = JAP_form_cabinet_intelligence_bureau
+}
+hcb_jap_50_ready = {
+	hcb_jap_50_path = yes
+	OR = { has_government = neutrality has_government = fascism }
+}
+hcb_jap_51_path = {
+	NOT = { has_completed_focus = JAP_intensify_anti_guerilla_operations }
+	has_completed_focus = JAP_strategic_offensives
+}
+hcb_jap_51_ready = {
+	hcb_jap_51_path = yes
+	any_controlled_state = { OR = { has_dynamic_modifier = { modifier = PRC_guerilla_cells_active_1 } has_dynamic_modifier = { modifier = PRC_guerilla_cells_active_2 } has_dynamic_modifier = { modifier = PRC_anti_japanese_base } } }
+}
+hcb_jap_52_path = {
+	NOT = { has_completed_focus = JAP_reorganize_the_united_autonomous_government }
+	has_completed_focus = JAP_establish_mongol_military_government
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_52_ready = {
+	hcb_jap_52_path = yes
+	has_subject = MEN
+}
+hcb_jap_53_path = {
+	NOT = { has_completed_focus = JAP_mengjiang_united_autonomous_government }
+	has_completed_focus = JAP_reorganize_the_united_autonomous_government
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_53_ready = {
+	hcb_jap_53_path = yes
+	has_subject = MEN IF = { limit = { has_dlc = "No Compromise, No Surrender" } OR = { has_completed_focus = JAP_the_imperial_colors has_completed_focus = JAP_imperial_rule_assistance_association } } ELSE = { has_completed_focus = JAP_imperial_rule_assistance_association }
+}
+hcb_jap_54_path = {
+	NOT = { has_completed_focus = JAP_reorganized_national_government }
+	has_completed_focus = JAP_strategic_offensives
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_54_skip = {
+	MAN = { has_completed_focus = MAN_tsr_national_cooperation_government }
+}
+hcb_jap_54_ready = {
+	hcb_jap_54_path = yes
+	is_subject = no OR = { has_government = neutrality has_government = fascism } 613 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+	NOT = { hcb_jap_54_skip = yes }
+}
+hcb_jap_55_path = {
+	NOT = { has_completed_focus = JAP_invest_in_senbu }
+	has_completed_focus = JAP_revisit_the_thirteen_demands
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_jap_55_ready = {
+	hcb_jap_55_path = yes
+}
+hcb_jap_56_path = {
+	NOT = { has_completed_focus = JAP_develop_the_chinese_resources }
+	has_completed_focus = JAP_reinforce_the_beijing_garrison
+}
+hcb_jap_56_ready = {
+	hcb_jap_56_path = yes
+	has_tech = excavation1 605 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 325 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 597 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 614 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 602 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+}
+hcb_jap_57_path = {
+	NOT = { has_completed_focus = JAP_formalize_the_tonarigumi }
+	has_completed_focus = JAP_imperial_rule_assistance_association
+}
+hcb_jap_57_ready = {
+	hcb_jap_57_path = yes
+}
+hcb_jap_58_path = {
+	NOT = { has_completed_focus = JAP_ichioku_isshin }
+	OR = {
+		has_completed_focus = JAP_formalize_the_tonarigumi
+		has_completed_focus = JAP_sea_national_defense_state
+		has_completed_focus = JAP_form_the_yokusan_sonendan
+	}
+}
+hcb_jap_58_ready = {
+	hcb_jap_58_path = yes
+	OR = { has_government = neutrality has_government = fascism }
+}
+hcb_jap_59_path = {
+	NOT = { has_completed_focus = JAP_tojos_premiership }
+	has_completed_focus = JAP_ichioku_isshin
+	NOT = { has_completed_focus = JAP_yamamotos_premiership }
+	NOT = { has_completed_focus = JAP_the_crysanthemum_throne }
+	NOT = { has_completed_focus = JAP_solidify_tohokai_rule }
+}
+hcb_jap_59_ready = {
+	hcb_jap_59_path = yes
+	OR = { AND = { JAP_army_faction_is_at_least_influential = yes JAP_army_faction_is_greater_than_navy = yes } AND = { any_enemy_country = { is_major = yes AND = { NOT = { is_literally_china = yes } } } has_war_support > 0.9 } }
+}
+hcb_jap_60_path = {
+	NOT = { has_completed_focus = JAP_sea_national_defense_state }
+	has_completed_focus = JAP_imperial_rule_assistance_association
+}
+hcb_jap_60_ready = {
+	hcb_jap_60_path = yes
+	has_war_with_major = yes OR = { has_war_support > 0.79 surrender_progress > 0 } any_enemy_country = { ic_ratio = { tag = ROOT ratio > 0.3 } }
+}
+hcb_jap_61_path = {
+	NOT = { has_completed_focus = JAP_issue_the_senjinkun_military_code }
+	has_completed_focus = JAP_imperial_rule_assistance_association
+}
+hcb_jap_61_ready = {
+	hcb_jap_61_path = yes
+}
+hcb_jap_62_path = {
+	NOT = { has_completed_focus = JAP_issue_the_shinmin_no_michi_manifesto }
+	has_completed_focus = JAP_issue_the_senjinkun_military_code
+}
+hcb_jap_62_ready = {
+	hcb_jap_62_path = yes
+}
+hcb_jap_63_path = {
+	NOT = { has_completed_focus = JAP_fund_propaganda_films }
+	OR = {
+		has_completed_focus = JAP_tojos_premiership
+		has_completed_focus = JAP_yamamotos_premiership
+		has_completed_focus = JAP_the_crysanthemum_throne
+		has_completed_focus = JAP_solidify_tohokai_rule
+	}
+}
+hcb_jap_63_ready = {
+	hcb_jap_63_path = yes
+}
+hcb_jap_64_path = {
+	NOT = { has_completed_focus = JAP_unsinkable_aircraft_carriers }
+	has_completed_focus = JAP_nanshin_ron
+}
+hcb_jap_64_ready = {
+	hcb_jap_64_path = yes
+	OR = { 647 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 684 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 633 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 646 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 725 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 639 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 643 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 734 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 636 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 635 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 1071 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 648 = { state_is_fully_controlled_by_ROOT_or_subject = yes } 645 = { state_is_fully_controlled_by_ROOT_or_subject = yes } }
+}
+hcb_jap_65_path = {
+	NOT = { has_completed_focus = JAP_isolate_oceania }
+	has_completed_focus = JAP_unsinkable_aircraft_carriers
+}
+hcb_jap_65_ready = {
+	hcb_jap_65_path = yes
+	JAP_naval_faction_is_not_subdued = yes
+}
+hcb_jap_66_path = {
+	NOT = { has_completed_focus = JAP_7075_aluminium_alloy }
+	has_completed_focus = JAP_develop_new_fighters
+}
+hcb_jap_66_ready = {
+	hcb_jap_66_path = yes
+}
+hcb_jap_67_path = {
+	NOT = { has_completed_focus = JAP_escort_efficiency }
+	OR = {
+		has_completed_focus = JAP_develop_new_fighters
+		has_completed_focus = JAP_modern_bombers
+	}
+}
+hcb_jap_67_ready = {
+	hcb_jap_67_path = yes
+	has_war = yes
+}
+hcb_jap_68_path = {
+	NOT = { has_completed_focus = JAP_sea_long_operational_range }
+	has_completed_focus = JAP_escort_efficiency
+	NOT = { has_completed_focus = JAP_sea_sturdy_aircraft }
+}
+hcb_jap_68_ready = {
+	hcb_jap_68_path = yes
+}
+hcb_jap_69_path = {
+	NOT = { has_completed_focus = JAP_adopt_new_air_doctrine }
+	OR = {
+		has_completed_focus = JAP_sea_long_operational_range
+		has_completed_focus = JAP_sea_sturdy_aircraft
+	}
+}
+hcb_jap_69_ready = {
+	hcb_jap_69_path = yes
+	has_war_with_major = yes
+}
+hcb_jap_70_path = {
+	NOT = { has_completed_focus = JAP_akizuki_class_destroyers }
+	OR = {
+		has_completed_focus = JAP_focus_on_aircraft_carriers
+		has_completed_focus = JAP_balanced_naval_approach
+		has_completed_focus = JAP_sea_battleship_initiative
+	}
+}
+hcb_jap_70_ready = {
+	hcb_jap_70_path = yes
+	has_tech = basic_ship_hull_light
+}
+hcb_jap_71_path = {
+	NOT = { has_completed_focus = JAP_assure_superior_naval_quality }
+	OR = {
+		has_completed_focus = JAP_form_the_kido_butai
+		has_completed_focus = JAP_sea_heavier_naval_guns
+	}
+	NOT = { has_completed_focus = JAP_seek_strength_in_numbers }
+}
+hcb_jap_71_ready = {
+	hcb_jap_71_path = yes
+	has_war_with_major = yes JAP_naval_faction_is_at_least_influential = yes
+}
+hcb_jap_72_path = {
+	NOT = { has_completed_focus = JAP_secure_the_sea_lanes }
+	OR = {
+		has_completed_focus = JAP_naval_armaments_program
+		has_completed_focus = JAP_assure_superior_naval_quality
+		has_completed_focus = JAP_seek_strength_in_numbers
+		has_completed_focus = JAP_nationalize_suzuka_naval_arsenal
+	}
+}
+hcb_jap_72_ready = {
+	hcb_jap_72_path = yes
+	has_war_with_major = yes
+}
+hcb_jap_73_path = {
+	NOT = { has_completed_focus = JAP_fix_flawed_naval_designs }
+	OR = {
+		has_completed_focus = JAP_naval_armaments_program
+		has_completed_focus = JAP_assure_superior_naval_quality
+		has_completed_focus = JAP_seek_strength_in_numbers
+		has_completed_focus = JAP_nationalize_suzuka_naval_arsenal
+	}
+}
+hcb_jap_73_ready = {
+	hcb_jap_73_path = yes
+	has_war_with_major = yes
+}
+hcb_jap_74_path = {
+	NOT = { has_completed_focus = JAP_nationalize_suzuka_naval_arsenal }
+	OR = {
+		has_completed_focus = JAP_form_the_kido_butai
+		has_completed_focus = JAP_sea_heavier_naval_guns
+	}
+}
+hcb_jap_74_ready = {
+	hcb_jap_74_path = yes
+	JAP_naval_faction_is_at_least_influential = yes
+}
+hcb_jap_75_path = {
+	NOT = { has_completed_focus = JAP_nationalize_fujinagata_shipyards }
+	has_completed_focus = JAP_nationalize_suzuka_naval_arsenal
+}
+hcb_jap_75_ready = {
+	hcb_jap_75_path = yes
+}
+hcb_jap_76_path = {
+	NOT = { has_completed_focus = JAP_approach_sumitomo }
+	OR = {
+		has_completed_focus = JAP_continue_takahashi_korekiyos_policies
+		has_completed_focus = JAP_increase_armament_spending
+	}
+}
+hcb_jap_76_skip = {
+	has_idea = JAP_zaibatsu_faction_tier_1
+}
+hcb_jap_76_ready = {
+	hcb_jap_76_path = yes
+	JAP_zaibatsu_faction_is_not_subdued = yes
+	NOT = { hcb_jap_76_skip = yes }
+}
+hcb_jap_77_path = {
+	NOT = { has_completed_focus = JAP_approach_mitsui }
+	OR = {
+		has_completed_focus = JAP_continue_takahashi_korekiyos_policies
+		has_completed_focus = JAP_increase_armament_spending
+	}
+}
+hcb_jap_77_skip = {
+	has_idea = JAP_zaibatsu_faction_tier_1
+}
+hcb_jap_77_ready = {
+	hcb_jap_77_path = yes
+	JAP_zaibatsu_faction_is_not_subdued = yes
+	NOT = { hcb_jap_77_skip = yes }
+}
+hcb_jap_78_path = {
+	NOT = { has_completed_focus = JAP_establish_nippon_hassoden }
+	has_completed_focus = JAP_fund_the_riken_institute
+}
+hcb_jap_78_ready = {
+	hcb_jap_78_path = yes
+	has_war = yes
+}
+hcb_jap_79_path = {
+	NOT = { has_completed_focus = JAP_build_the_nishotaki_and_miyanaka_dams }
+	has_completed_focus = JAP_fund_the_riken_institute
+}
+hcb_jap_79_ready = {
+	hcb_jap_79_path = yes
+	534 = { is_fully_controlled_by = ROOT }
+}
+hcb_jap_80_path = {
+	NOT = { has_completed_focus = JAP_establish_synthetic_fuel_joint_venture }
+	has_completed_focus = JAP_fund_the_riken_institute
+}
+hcb_jap_80_ready = {
+	hcb_jap_80_path = yes
+	has_tech = rubber_processing
+}
+hcb_jap_81_path = {
+	NOT = { has_completed_focus = JAP_new_industrial_city_development_policy }
+	OR = {
+		has_completed_focus = JAP_establish_nippon_hassoden
+		has_completed_focus = JAP_establish_synthetic_fuel_joint_venture
+		has_completed_focus = JAP_build_the_nishotaki_and_miyanaka_dams
+	}
+}
+hcb_jap_81_skip = {
+	NOT = { any_core_state = { is_owned_by = ROOT has_state_category = city } }
+}
+hcb_jap_81_ready = {
+	hcb_jap_81_path = yes
+	any_core_state = { is_owned_by = ROOT has_state_category = city }
+	NOT = { hcb_jap_81_skip = yes }
+}
+hcb_jap_82_path = {
+	NOT = { has_completed_focus = JAP_build_up_korean_industries }
+	has_completed_focus = JAP_ministry_of_colonial_affairs
+}
+hcb_jap_82_ready = {
+	hcb_jap_82_path = yes
+	OR = { has_subject = KOR any_controlled_state = { is_core_of = KOR is_fully_controlled_by = ROOT } }
+}
+hcb_jap_83_path = {
+	NOT = { has_completed_focus = JAP_instill_the_spirit_of_bushido }
+	OR = {
+		has_completed_focus = JAP_prepare_the_northern_front
+		has_completed_focus = JAP_enact_the_national_conscription_law
+	}
+}
+hcb_jap_83_ready = {
+	hcb_jap_83_path = yes
+	OR = { has_war_support > 0.79 surrender_progress > 0 }
+}
+hcb_jap_84_path = {
+	NOT = { has_completed_focus = JAP_army_weapons_administration_headquarters }
+	has_completed_focus = JAP_instill_the_spirit_of_bushido
+}
+hcb_jap_84_ready = {
+	hcb_jap_84_path = yes
+	has_war_with_major = yes
+}
+hcb_jap_85_path = {
+	NOT = { has_completed_focus = JAP_adopt_new_assault_doctrine }
+	has_completed_focus = JAP_rely_on_supremacy_of_the_will
+}
+hcb_jap_85_ready = {
+	hcb_jap_85_path = yes
+	JAP_army_faction_is_at_least_influential = yes
+}
+hcb_jap_86_path = {
+	NOT = { has_completed_focus = JAP_develop_lethal_infantry_equipment }
+	has_completed_focus = JAP_adopt_new_assault_doctrine
+}
+hcb_jap_86_ready = {
+	hcb_jap_86_path = yes
+}
+hcb_jap_87_path = {
+	NOT = { has_completed_focus = JAP_develop_sophisticated_artillery_equipment }
+	has_completed_focus = JAP_adopt_new_assault_doctrine
+}
+hcb_jap_87_ready = {
+	hcb_jap_87_path = yes
+}
+hcb_jap_88_path = {
+	NOT = { has_completed_focus = JAP_expand_the_irago_proving_ground }
+	has_completed_focus = JAP_develop_sophisticated_artillery_equipment
+	has_completed_focus = JAP_develop_lethal_infantry_equipment
+}
+hcb_jap_88_ready = {
+	hcb_jap_88_path = yes
+	JAP_army_faction_is_at_least_influential = yes
+}
+hcb_jap_89_path = {
+	NOT = { has_completed_focus = JAP_prepare_the_northern_front }
+	OR = {
+		has_completed_focus = JAP_reform_the_army
+		has_completed_focus = JAP_rely_on_supremacy_of_the_will
+	}
+}
+hcb_jap_89_ready = {
+	hcb_jap_89_path = yes
+	714 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+}
+hcb_jap_90_path = {
+	NOT = { has_completed_focus = JAP_utilize_ainu_expertise }
+	has_completed_focus = JAP_hokushin_ron
+}
+hcb_jap_90_ready = {
+	hcb_jap_90_path = yes
+}
+hcb_jap_91_path = {
+	NOT = { has_completed_focus = JAP_strenghten_manchukuo_imperial_army }
+	has_completed_focus = JAP_hokushin_ron
+}
+hcb_jap_91_ready = {
+	hcb_jap_91_path = yes
+	MAN = { exists = yes is_ally_with = ROOT }
+}
+hcb_jap_valid = {
+	OR = {
+		AND = {
+			check_variable = { fcb_work = 1 }
+			hcb_jap_1_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 2 }
+			hcb_jap_2_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 3 }
+			hcb_jap_3_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 4 }
+			hcb_jap_4_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 5 }
+			hcb_jap_5_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 6 }
+			hcb_jap_6_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 7 }
+			hcb_jap_7_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 8 }
+			hcb_jap_8_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 9 }
+			hcb_jap_9_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 10 }
+			hcb_jap_10_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 11 }
+			hcb_jap_11_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 12 }
+			hcb_jap_12_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 13 }
+			hcb_jap_13_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 14 }
+			hcb_jap_14_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 15 }
+			hcb_jap_15_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 16 }
+			hcb_jap_16_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 17 }
+			hcb_jap_17_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 18 }
+			hcb_jap_18_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 19 }
+			hcb_jap_19_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 20 }
+			hcb_jap_20_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 21 }
+			hcb_jap_21_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 22 }
+			hcb_jap_22_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 23 }
+			hcb_jap_23_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 24 }
+			hcb_jap_24_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 25 }
+			hcb_jap_25_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 26 }
+			hcb_jap_26_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 27 }
+			hcb_jap_27_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 28 }
+			hcb_jap_28_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 29 }
+			hcb_jap_29_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 30 }
+			hcb_jap_30_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 31 }
+			hcb_jap_31_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 32 }
+			hcb_jap_32_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 33 }
+			hcb_jap_33_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 34 }
+			hcb_jap_34_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 35 }
+			hcb_jap_35_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 36 }
+			hcb_jap_36_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 37 }
+			hcb_jap_37_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 38 }
+			hcb_jap_38_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 39 }
+			hcb_jap_39_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 40 }
+			hcb_jap_40_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 41 }
+			hcb_jap_41_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 42 }
+			hcb_jap_42_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 43 }
+			hcb_jap_43_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 44 }
+			hcb_jap_44_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 45 }
+			hcb_jap_45_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 46 }
+			hcb_jap_46_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 47 }
+			hcb_jap_47_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 48 }
+			hcb_jap_48_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 49 }
+			hcb_jap_49_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 50 }
+			hcb_jap_50_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 51 }
+			hcb_jap_51_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 52 }
+			hcb_jap_52_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 53 }
+			hcb_jap_53_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 54 }
+			hcb_jap_54_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 55 }
+			hcb_jap_55_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 56 }
+			hcb_jap_56_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 57 }
+			hcb_jap_57_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 58 }
+			hcb_jap_58_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 59 }
+			hcb_jap_59_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 60 }
+			hcb_jap_60_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 61 }
+			hcb_jap_61_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 62 }
+			hcb_jap_62_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 63 }
+			hcb_jap_63_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 64 }
+			hcb_jap_64_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 65 }
+			hcb_jap_65_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 66 }
+			hcb_jap_66_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 67 }
+			hcb_jap_67_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 68 }
+			hcb_jap_68_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 69 }
+			hcb_jap_69_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 70 }
+			hcb_jap_70_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 71 }
+			hcb_jap_71_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 72 }
+			hcb_jap_72_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 73 }
+			hcb_jap_73_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 74 }
+			hcb_jap_74_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 75 }
+			hcb_jap_75_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 76 }
+			hcb_jap_76_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 77 }
+			hcb_jap_77_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 78 }
+			hcb_jap_78_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 79 }
+			hcb_jap_79_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 80 }
+			hcb_jap_80_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 81 }
+			hcb_jap_81_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 82 }
+			hcb_jap_82_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 83 }
+			hcb_jap_83_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 84 }
+			hcb_jap_84_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 85 }
+			hcb_jap_85_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 86 }
+			hcb_jap_86_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 87 }
+			hcb_jap_87_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 88 }
+			hcb_jap_88_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 89 }
+			hcb_jap_89_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 90 }
+			hcb_jap_90_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 91 }
+			hcb_jap_91_ready = yes
+		}
+	}
+}

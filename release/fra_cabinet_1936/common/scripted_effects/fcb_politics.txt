@@ -15,6 +15,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_decision = FRA_revoke_the_matignon_agreements
@@ -22,13 +23,15 @@ fcb_politics_day = {
 				limit = {
 					NOT = { has_idea = FRA_matignon_agreements }
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -50
 				}
-				add_to_variable = { fcb_paid = 50 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 1 }
 				log = "FCB | Policy Matignon | cost 50"
 			}
@@ -64,6 +67,7 @@ fcb_politics_day = {
 						}
 					}
 				}
+				set_temp_variable = { fcb_debit = political_power }
 				set_temp_variable = { fcb_before_cutoff = political_power }
 				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 				if = {
@@ -97,13 +101,15 @@ fcb_politics_day = {
 					limit = {
 						has_idea = war_economy
 					}
+					set_temp_variable = { fcb_balance_now = political_power }
 					if = {
 						limit = {
-							has_political_power > fcb_before_cutoff
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
 						}
 						add_political_power = -75
 					}
-					add_to_variable = { fcb_paid = 75 }
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
 					set_variable = { fcb_last_action = 4 }
 					log = "FCB | Policy war_economy | cost 75"
 				}
@@ -125,6 +131,7 @@ fcb_politics_day = {
 						}
 					}
 				}
+				set_temp_variable = { fcb_debit = political_power }
 				set_temp_variable = { fcb_before_cutoff = political_power }
 				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 				if = {
@@ -158,13 +165,15 @@ fcb_politics_day = {
 					limit = {
 						has_idea = war_economy
 					}
+					set_temp_variable = { fcb_balance_now = political_power }
 					if = {
 						limit = {
-							has_political_power > fcb_before_cutoff
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
 						}
 						add_political_power = -150
 					}
-					add_to_variable = { fcb_paid = 150 }
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
 					set_variable = { fcb_last_action = 4 }
 					log = "FCB | Policy war_economy | cost 150"
 				}
@@ -198,6 +207,7 @@ fcb_politics_day = {
 						}
 					}
 				}
+				set_temp_variable = { fcb_debit = political_power }
 				set_temp_variable = { fcb_before_cutoff = political_power }
 				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 				if = {
@@ -222,13 +232,15 @@ fcb_politics_day = {
 					limit = {
 						has_idea = partial_economic_mobilisation
 					}
+					set_temp_variable = { fcb_balance_now = political_power }
 					if = {
 						limit = {
-							has_political_power > fcb_before_cutoff
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
 						}
 						add_political_power = -75
 					}
-					add_to_variable = { fcb_paid = 75 }
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
 					set_variable = { fcb_last_action = 3 }
 					log = "FCB | Policy partial_economic_mobilisation | cost 75"
 				}
@@ -250,6 +262,7 @@ fcb_politics_day = {
 						}
 					}
 				}
+				set_temp_variable = { fcb_debit = political_power }
 				set_temp_variable = { fcb_before_cutoff = political_power }
 				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 				if = {
@@ -274,13 +287,15 @@ fcb_politics_day = {
 					limit = {
 						has_idea = partial_economic_mobilisation
 					}
+					set_temp_variable = { fcb_balance_now = political_power }
 					if = {
 						limit = {
-							has_political_power > fcb_before_cutoff
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
 						}
 						add_political_power = -150
 					}
-					add_to_variable = { fcb_paid = 150 }
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
 					set_variable = { fcb_last_action = 3 }
 					log = "FCB | Policy partial_economic_mobilisation | cost 150"
 				}
@@ -311,6 +326,7 @@ fcb_politics_day = {
 						}
 					}
 				}
+				set_temp_variable = { fcb_debit = political_power }
 				set_temp_variable = { fcb_before_cutoff = political_power }
 				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 				if = {
@@ -326,13 +342,15 @@ fcb_politics_day = {
 					limit = {
 						has_idea = low_economic_mobilisation
 					}
+					set_temp_variable = { fcb_balance_now = political_power }
 					if = {
 						limit = {
-							has_political_power > fcb_before_cutoff
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
 						}
 						add_political_power = -75
 					}
-					add_to_variable = { fcb_paid = 75 }
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
 					set_variable = { fcb_last_action = 2 }
 					log = "FCB | Policy low_economic_mobilisation | cost 75"
 				}
@@ -354,6 +372,7 @@ fcb_politics_day = {
 						}
 					}
 				}
+				set_temp_variable = { fcb_debit = political_power }
 				set_temp_variable = { fcb_before_cutoff = political_power }
 				subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 				if = {
@@ -369,13 +388,15 @@ fcb_politics_day = {
 					limit = {
 						has_idea = low_economic_mobilisation
 					}
+					set_temp_variable = { fcb_balance_now = political_power }
 					if = {
 						limit = {
-							has_political_power > fcb_before_cutoff
+							check_variable = { fcb_balance_now > fcb_before_cutoff }
 						}
 						add_political_power = -150
 					}
-					add_to_variable = { fcb_paid = 150 }
+					subtract_from_temp_variable = { fcb_debit = political_power }
+					add_to_variable = { fcb_paid = fcb_debit }
 					set_variable = { fcb_last_action = 2 }
 					log = "FCB | Policy low_economic_mobilisation | cost 150"
 				}
@@ -405,6 +426,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_advisor = FRA_gaston_henry_haye
@@ -415,13 +437,15 @@ fcb_politics_day = {
 						FRA_gaston_henry_haye = { is_hired_as_advisor = yes }
 					}
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -150
 				}
-				add_to_variable = { fcb_paid = 150 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 5 }
 				set_country_flag = fcb_hired_0
 				log = "FCB | Policy FRA_gaston_henry_haye | cost 150"
@@ -452,6 +476,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_advisor = FRA_vincent_auriol
@@ -462,13 +487,15 @@ fcb_politics_day = {
 						FRA_vincent_auriol = { is_hired_as_advisor = yes }
 					}
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -150
 				}
-				add_to_variable = { fcb_paid = 150 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 6 }
 				set_country_flag = fcb_hired_1
 				log = "FCB | Policy FRA_vincent_auriol | cost 150"
@@ -507,6 +534,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_decision = FRA_reorganize_aviation_industry_north
@@ -517,13 +545,15 @@ fcb_politics_day = {
 						has_country_flag = FRA_SNCAN_formed
 					}
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -50
 				}
-				add_to_variable = { fcb_paid = 50 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 8 }
 				set_country_flag = fcb_sent_SNCAN
 				add_to_variable = { fcb_flight = 1 }
@@ -562,6 +592,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_decision = FRA_reorganize_aviation_industry_west
@@ -572,13 +603,15 @@ fcb_politics_day = {
 						has_country_flag = FRA_SNCAO_formed
 					}
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -50
 				}
-				add_to_variable = { fcb_paid = 50 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 9 }
 				set_country_flag = fcb_sent_SNCAO
 				add_to_variable = { fcb_flight = 1 }
@@ -619,6 +652,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_decision = FRA_reorganize_aviation_industry_center
@@ -629,13 +663,15 @@ fcb_politics_day = {
 						has_country_flag = FRA_SNCAC_formed
 					}
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -50
 				}
-				add_to_variable = { fcb_paid = 50 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 10 }
 				set_country_flag = fcb_sent_SNCAC
 				add_to_variable = { fcb_flight = 1 }
@@ -676,6 +712,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_decision = FRA_reorganize_aviation_industry_south_east
@@ -686,13 +723,15 @@ fcb_politics_day = {
 						has_country_flag = FRA_SNCASE_formed
 					}
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -50
 				}
-				add_to_variable = { fcb_paid = 50 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 11 }
 				set_country_flag = fcb_sent_SNCASE
 				add_to_variable = { fcb_flight = 1 }
@@ -732,6 +771,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_decision = FRA_reorganize_aviation_industry_south_west
@@ -742,13 +782,15 @@ fcb_politics_day = {
 						has_country_flag = FRA_SNCASO_formed
 					}
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -50
 				}
-				add_to_variable = { fcb_paid = 50 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 12 }
 				set_country_flag = fcb_sent_SNCASO
 				add_to_variable = { fcb_flight = 1 }
@@ -779,6 +821,7 @@ fcb_politics_day = {
 					}
 				}
 			}
+			set_temp_variable = { fcb_debit = political_power }
 			set_temp_variable = { fcb_before_cutoff = political_power }
 			subtract_from_temp_variable = { fcb_before_cutoff = 0.5 }
 			activate_advisor = FRA_zivony_peshkov
@@ -789,13 +832,15 @@ fcb_politics_day = {
 						FRA_zivony_peshkov = { is_hired_as_advisor = yes }
 					}
 				}
+				set_temp_variable = { fcb_balance_now = political_power }
 				if = {
 					limit = {
-						has_political_power > fcb_before_cutoff
+						check_variable = { fcb_balance_now > fcb_before_cutoff }
 					}
 					add_political_power = -150
 				}
-				add_to_variable = { fcb_paid = 150 }
+				subtract_from_temp_variable = { fcb_debit = political_power }
+				add_to_variable = { fcb_paid = fcb_debit }
 				set_variable = { fcb_last_action = 7 }
 				set_country_flag = fcb_hired_2
 				log = "FCB | Policy FRA_zivony_peshkov | cost 150"

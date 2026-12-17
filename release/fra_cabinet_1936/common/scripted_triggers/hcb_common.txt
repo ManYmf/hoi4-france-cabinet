@@ -1,0 +1,85 @@
+hcb_civ_here = {
+	is_owned_by = ROOT
+	is_fully_controlled_by = ROOT
+	is_core_of = ROOT
+	can_construct_building = industrial_complex
+	free_building_slots = { building = industrial_complex size > 0 include_constructions = yes }
+	fcb_queued_in_state = no
+}
+hcb_player = {
+	is_ai = no
+	OR = {
+		AND = {
+			tag = USA
+			original_tag = USA
+			has_focus_tree = usa_focus
+		}
+		AND = {
+			tag = SOV
+			original_tag = SOV
+			has_focus_tree = soviet_focus
+		}
+		AND = {
+			tag = CHI
+			original_tag = CHI
+			has_focus_tree = china_nationalist_focus
+		}
+		AND = {
+			tag = PRC
+			original_tag = PRC
+			has_focus_tree = china_communist_focus
+		}
+		AND = {
+			tag = JAP
+			original_tag = JAP
+			has_focus_tree = japan_wtt_focus
+		}
+		AND = {
+			tag = ENG
+			original_tag = ENG
+			has_focus_tree = british_focus
+		}
+	}
+}
+hcb_eligible = {
+	hcb_player = yes
+	has_capitulated = no
+	has_civil_war = no
+	is_subject = no
+	is_government_in_exile = no
+	OR = {
+		AND = {
+			tag = USA
+			hcb_usa_route = yes
+			has_government = democratic
+		}
+		AND = {
+			tag = SOV
+			hcb_sov_route = yes
+			has_government = communism
+		}
+		AND = {
+			tag = CHI
+			hcb_chi_route = yes
+			has_government = neutrality
+		}
+		AND = {
+			tag = PRC
+			hcb_prc_route = yes
+			has_government = communism
+		}
+		AND = {
+			tag = JAP
+			hcb_jap_route = yes
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+		AND = {
+			tag = ENG
+			hcb_eng_route = yes
+			has_government = democratic
+		}
+	}
+}

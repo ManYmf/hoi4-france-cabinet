@@ -100,6 +100,246 @@ fcb_queued_in_state = {
 			free_building_slots = { building = arms_factory size > 19 include_constructions = no }
 			NOT = { free_building_slots = { building = arms_factory size > 19 include_constructions = yes } }
 		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 20 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 20 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 21 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 21 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 22 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 22 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 23 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 23 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 24 include_constructions = no }
+			NOT = { free_building_slots = { building = arms_factory size > 24 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 0 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 0 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 1 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 1 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 2 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 2 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 3 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 3 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 4 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 4 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 5 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 5 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 6 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 6 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 7 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 7 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 8 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 8 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 9 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 9 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 10 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 10 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 11 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 11 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 12 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 12 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 13 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 13 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 14 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 14 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 15 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 15 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 16 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 16 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 17 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 17 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 18 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 18 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 19 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 19 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 20 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 20 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 21 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 21 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 22 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 22 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 23 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 23 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 24 include_constructions = no }
+			NOT = { free_building_slots = { building = industrial_complex size > 24 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 0 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 0 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 1 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 1 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 2 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 2 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 3 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 3 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 4 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 4 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 5 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 5 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 6 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 6 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 7 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 7 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 8 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 8 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 9 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 9 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 10 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 10 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 11 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 11 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 12 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 12 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 13 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 13 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 14 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 14 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 15 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 15 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 16 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 16 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 17 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 17 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 18 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 18 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 19 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 19 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 20 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 20 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 21 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 21 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 22 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 22 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 23 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 23 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = dockyard size > 24 include_constructions = no }
+			NOT = { free_building_slots = { building = dockyard size > 24 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = infrastructure size > 0 include_constructions = no }
+			NOT = { free_building_slots = { building = infrastructure size > 0 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = infrastructure size > 1 include_constructions = no }
+			NOT = { free_building_slots = { building = infrastructure size > 1 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = infrastructure size > 2 include_constructions = no }
+			NOT = { free_building_slots = { building = infrastructure size > 2 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = infrastructure size > 3 include_constructions = no }
+			NOT = { free_building_slots = { building = infrastructure size > 3 include_constructions = yes } }
+		}
+		AND = {
+			free_building_slots = { building = infrastructure size > 4 include_constructions = no }
+			NOT = { free_building_slots = { building = infrastructure size > 4 include_constructions = yes } }
+		}
 	}
 }
 fcb_build_here = {

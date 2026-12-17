@@ -1,0 +1,116 @@
+on_actions = {
+	on_daily_USA = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = fcb_running
+				}
+				if = {
+					limit = {
+						hcb_eligible = yes
+					}
+					hcb_usa_day = yes
+				}
+				else = {
+					hcb_pause = yes
+					log = "HCB | [ROOT.GetTag] | Player, government or route no longer eligible"
+				}
+			}
+		}
+	}
+	on_daily_SOV = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = fcb_running
+				}
+				if = {
+					limit = {
+						hcb_eligible = yes
+					}
+					hcb_sov_day = yes
+				}
+				else = {
+					hcb_pause = yes
+					log = "HCB | [ROOT.GetTag] | Player, government or route no longer eligible"
+				}
+			}
+		}
+	}
+	on_daily_CHI = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = fcb_running
+				}
+				if = {
+					limit = {
+						hcb_eligible = yes
+					}
+					hcb_chi_day = yes
+				}
+				else = {
+					hcb_pause = yes
+					log = "HCB | [ROOT.GetTag] | Player, government or route no longer eligible"
+				}
+			}
+		}
+	}
+	on_daily_PRC = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = fcb_running
+				}
+				if = {
+					limit = {
+						hcb_eligible = yes
+					}
+					hcb_prc_day = yes
+				}
+				else = {
+					hcb_pause = yes
+					log = "HCB | [ROOT.GetTag] | Player, government or route no longer eligible"
+				}
+			}
+		}
+	}
+	on_daily_JAP = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = fcb_running
+				}
+				if = {
+					limit = {
+						hcb_eligible = yes
+					}
+					hcb_jap_day = yes
+				}
+				else = {
+					hcb_pause = yes
+					log = "HCB | [ROOT.GetTag] | Player, government or route no longer eligible"
+				}
+			}
+		}
+	}
+	on_daily_ENG = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = fcb_running
+				}
+				if = {
+					limit = {
+						hcb_eligible = yes
+					}
+					hcb_eng_day = yes
+				}
+				else = {
+					hcb_pause = yes
+					log = "HCB | [ROOT.GetTag] | Player, government or route no longer eligible"
+				}
+			}
+		}
+	}
+}

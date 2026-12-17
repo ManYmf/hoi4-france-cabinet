@@ -1,0 +1,860 @@
+hcb_usa_route = {
+	NOT = { has_completed_focus = USA_reestablish_the_gold_standard }
+	NOT = { has_completed_focus = USA_limited_intervention }
+	NOT = { has_completed_focus = USA_suspend_the_presecution }
+}
+hcb_usa_manual = {
+	OR = {
+		AND = { NOT = { has_completed_focus = USA_continue_the_new_deal } focus_progress = { focus = USA_continue_the_new_deal progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_suspend_the_presecution } focus_progress = { focus = USA_suspend_the_presecution progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_desegregate_the_armed_forces } focus_progress = { focus = USA_desegregate_the_armed_forces progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_full_desegregation } focus_progress = { focus = USA_full_desegregation progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_democratic_socialism } focus_progress = { focus = USA_democratic_socialism progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_liberty_for_the_philippines } focus_progress = { focus = USA_liberty_for_the_philippines progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_pacific_decolonisation } focus_progress = { focus = USA_pacific_decolonisation progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_union_representation_act } focus_progress = { focus = USA_union_representation_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_old_age_pension_act } focus_progress = { focus = USA_old_age_pension_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_accumulated_wealth_tax_act } focus_progress = { focus = USA_accumulated_wealth_tax_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_guarantee_the_american_dream } focus_progress = { focus = USA_guarantee_the_american_dream progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_worker_management_act } focus_progress = { focus = USA_worker_management_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_militia_organization_act } focus_progress = { focus = USA_militia_organization_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_communal_property_act } focus_progress = { focus = USA_communal_property_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_reintegration } focus_progress = { focus = USA_reintegration progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_reach_out_to_the_ware_group } focus_progress = { focus = USA_reach_out_to_the_ware_group progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_us_ussr_economic_cooperation } focus_progress = { focus = USA_us_ussr_economic_cooperation progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_unholy_alliance } focus_progress = { focus = USA_unholy_alliance progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_secure_china } focus_progress = { focus = USA_secure_china progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_end_monarchism } focus_progress = { focus = USA_end_monarchism progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_shatter_the_empires } focus_progress = { focus = USA_shatter_the_empires progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_wpa } focus_progress = { focus = USA_wpa progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_agricultural_adjustment_act } focus_progress = { focus = USA_agricultural_adjustment_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_fair_labour_standards_act } focus_progress = { focus = USA_fair_labour_standards_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_federal_housing_act } focus_progress = { focus = USA_federal_housing_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_office_of_scientific_research_and_development } focus_progress = { focus = USA_office_of_scientific_research_and_development progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_rubber_reserve_company } focus_progress = { focus = USA_rubber_reserve_company progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_limited_intervention } focus_progress = { focus = USA_limited_intervention progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_propaganda } focus_progress = { focus = USA_war_propaganda progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_focus_on_europe } focus_progress = { focus = USA_focus_on_europe progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_office_of_strategic_services } focus_progress = { focus = USA_office_of_strategic_services progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_focus_on_asia } focus_progress = { focus = USA_focus_on_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_magic } focus_progress = { focus = USA_magic progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_black_chamber } focus_progress = { focus = USA_black_chamber progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_scientist_haven } focus_progress = { focus = USA_scientist_haven progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_manhattan_project } focus_progress = { focus = USA_manhattan_project progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_neutrality_act } focus_progress = { focus = USA_neutrality_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_lend_lease_act } focus_progress = { focus = USA_lend_lease_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_arsenal_of_democracy } focus_progress = { focus = USA_arsenal_of_democracy progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_the_giant_wakes } focus_progress = { focus = USA_the_giant_wakes progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_wartime_industry } focus_progress = { focus = USA_wartime_industry progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_military_construction } focus_progress = { focus = USA_military_construction progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_USACE_projects } focus_progress = { focus = USA_USACE_projects progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_reestablish_the_gold_standard } focus_progress = { focus = USA_reestablish_the_gold_standard progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_adjusted_compensation_act } focus_progress = { focus = USA_adjusted_compensation_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_labour_management_relations_act } focus_progress = { focus = USA_labour_management_relations_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_protectionist_tariffs } focus_progress = { focus = USA_protectionist_tariffs progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_income_tax_reform } focus_progress = { focus = USA_income_tax_reform progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_institute_of_american_sciences } focus_progress = { focus = USA_institute_of_american_sciences progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_america_first } focus_progress = { focus = USA_america_first progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_extend_the_chinese_exclusion_acts } focus_progress = { focus = USA_extend_the_chinese_exclusion_acts progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_empower_the_huac } focus_progress = { focus = USA_empower_the_huac progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_voter_registration_act } focus_progress = { focus = USA_voter_registration_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_ally_with_the_silver_shirts } focus_progress = { focus = USA_ally_with_the_silver_shirts progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_national_prosperity_program } focus_progress = { focus = USA_national_prosperity_program progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_privatize_the_TVA } focus_progress = { focus = USA_privatize_the_TVA progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_de_regulate_the_banking_sector } focus_progress = { focus = USA_de_regulate_the_banking_sector progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_national_employment_strategy } focus_progress = { focus = USA_national_employment_strategy progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_invite_foreign_support } focus_progress = { focus = USA_invite_foreign_support progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_send_lindbergh_to_germany } focus_progress = { focus = USA_send_lindbergh_to_germany progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_work_with_the_bund } focus_progress = { focus = USA_work_with_the_bund progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_recruit_the_free_corps } focus_progress = { focus = USA_recruit_the_free_corps progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_honor_the_confederacy } focus_progress = { focus = USA_honor_the_confederacy progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_powers_act } focus_progress = { focus = USA_war_powers_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_seize_cuba } focus_progress = { focus = USA_seize_cuba progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_manifest_destiny } focus_progress = { focus = USA_manifest_destiny progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_eliminate_the_southern_threat } focus_progress = { focus = USA_eliminate_the_southern_threat progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_the_canadian_corridor } focus_progress = { focus = USA_the_canadian_corridor progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_north_american_dominion } focus_progress = { focus = USA_north_american_dominion progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_strategic_interests } focus_progress = { focus = USA_strategic_interests progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_protect_south_america } focus_progress = { focus = USA_protect_south_america progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_pacific_pacification } focus_progress = { focus = USA_pacific_pacification progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_secure_asia } focus_progress = { focus = USA_secure_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_global_hegemony } focus_progress = { focus = USA_global_hegemony progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plans_division } focus_progress = { focus = USA_war_plans_division progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_intervention_in_the_americas } focus_progress = { focus = USA_intervention_in_the_americas progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_green } focus_progress = { focus = USA_war_plan_green progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_crimson } focus_progress = { focus = USA_war_plan_crimson progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_reinforce_monroe_doctrine } focus_progress = { focus = USA_reinforce_monroe_doctrine progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_gray } focus_progress = { focus = USA_war_plan_gray progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_hemisphere_defense } focus_progress = { focus = USA_hemisphere_defense progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_intervention_in_europe } focus_progress = { focus = USA_intervention_in_europe progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_gold } focus_progress = { focus = USA_war_plan_gold progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_silver } focus_progress = { focus = USA_war_plan_silver progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_black } focus_progress = { focus = USA_war_plan_black progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_destroyers_for_bases } focus_progress = { focus = USA_destroyers_for_bases progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_white } focus_progress = { focus = USA_war_plan_white progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_anti_bolshevist_aid } focus_progress = { focus = USA_anti_bolshevist_aid progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_red } focus_progress = { focus = USA_war_plan_red progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_ruby } focus_progress = { focus = USA_war_plan_ruby progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_scarlet_garnet } focus_progress = { focus = USA_war_plan_scarlet_garnet progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_intervention_in_asia } focus_progress = { focus = USA_intervention_in_asia progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_orange } focus_progress = { focus = USA_war_plan_orange progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_plan_yellow } focus_progress = { focus = USA_war_plan_yellow progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_defense_of_the_pacific } focus_progress = { focus = USA_defense_of_the_pacific progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_war_department } focus_progress = { focus = USA_war_department progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_selective_training_act } focus_progress = { focus = USA_selective_training_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_first_special_service_force } focus_progress = { focus = USA_first_special_service_force progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_louisiana_maneuvers } focus_progress = { focus = USA_louisiana_maneuvers progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_airborne_divisions } focus_progress = { focus = USA_airborne_divisions progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_army_of_the_united_states } focus_progress = { focus = USA_army_of_the_united_states progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_womens_armed_service_integration_act } focus_progress = { focus = USA_womens_armed_service_integration_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_support_rock_island } focus_progress = { focus = USA_support_rock_island progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_tank_experiments } focus_progress = { focus = USA_tank_experiments progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_tank_destroyer_doctrine } focus_progress = { focus = USA_tank_destroyer_doctrine progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_main_battle_tanks } focus_progress = { focus = USA_main_battle_tanks progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_armored_infantry } focus_progress = { focus = USA_armored_infantry progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_build_the_pentagon } focus_progress = { focus = USA_build_the_pentagon progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_department_of_defense } focus_progress = { focus = USA_department_of_defense progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_air_war_plans_division } focus_progress = { focus = USA_air_war_plans_division progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_air_support } focus_progress = { focus = USA_air_support progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_strategic_bombing } focus_progress = { focus = USA_strategic_bombing progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_TAC } focus_progress = { focus = USA_TAC progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_CAS } focus_progress = { focus = USA_CAS progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_combined_bomber_offensive } focus_progress = { focus = USA_combined_bomber_offensive progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_escort_fighters } focus_progress = { focus = USA_escort_fighters progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_us_army_airforce } focus_progress = { focus = USA_us_army_airforce progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_us_air_force } focus_progress = { focus = USA_us_air_force progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_two_ocean_navy_act } focus_progress = { focus = USA_two_ocean_navy_act progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_maritime_commission } focus_progress = { focus = USA_maritime_commission progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_liberty_ships } focus_progress = { focus = USA_liberty_ships progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_bureau_of_ships } focus_progress = { focus = USA_bureau_of_ships progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_battleship_primacy } focus_progress = { focus = USA_battleship_primacy progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_advanced_mahanian_doctrine } focus_progress = { focus = USA_advanced_mahanian_doctrine progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_advanced_basing } focus_progress = { focus = USA_advanced_basing progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_carrier_primacy } focus_progress = { focus = USA_carrier_primacy progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_bureau_of_aeronautics } focus_progress = { focus = USA_bureau_of_aeronautics progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_naval_radar } focus_progress = { focus = USA_naval_radar progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_escort_effort } focus_progress = { focus = USA_escort_effort progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_convoy_tactics } focus_progress = { focus = USA_convoy_tactics progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_fleet_submarines } focus_progress = { focus = USA_fleet_submarines progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_unrestricted_submarine_warfare } focus_progress = { focus = USA_unrestricted_submarine_warfare progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_fund_the_navy } focus_progress = { focus = USA_fund_the_navy progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_expand_the_USMC } focus_progress = { focus = USA_expand_the_USMC progress > 0 } }
+		AND = { NOT = { has_completed_focus = USA_amphibious_operations } focus_progress = { focus = USA_amphibious_operations progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_abdacom } focus_progress = { focus = ABDA_abdacom progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_fortress_singapore } focus_progress = { focus = ABDA_fortress_singapore progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_corps_expeditionnaire } focus_progress = { focus = ABDA_corps_expeditionnaire progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_maintain_strategic_flexibility } focus_progress = { focus = ABDA_maintain_strategic_flexibility progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_the_malay_barrier } focus_progress = { focus = ABDA_the_malay_barrier progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_develop_naval_infrastructure } focus_progress = { focus = ABDA_develop_naval_infrastructure progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_unified_naval_command } focus_progress = { focus = ABDA_unified_naval_command progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_ship_a_day_sinking_quotas } focus_progress = { focus = ABDA_ship_a_day_sinking_quotas progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_naval_procurement } focus_progress = { focus = ABDA_naval_procurement progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_keep_trade_open } focus_progress = { focus = ABDA_keep_trade_open progress > 0 } }
+		AND = { NOT = { has_completed_focus = ABDA_expand_the_command } focus_progress = { focus = ABDA_expand_the_command progress > 0 } }
+	}
+}
+hcb_usa_1_path = {
+	NOT = { has_completed_focus = USA_continue_the_new_deal }
+	NOT = { has_completed_focus = USA_reestablish_the_gold_standard }
+	if = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = USA_reestablish_the_gold_standard } }
+}
+hcb_usa_1_ready = {
+	hcb_usa_1_path = yes
+	has_government = democratic
+}
+hcb_usa_2_path = {
+	NOT = { has_completed_focus = USA_wpa }
+	has_completed_focus = USA_continue_the_new_deal
+}
+hcb_usa_2_ready = {
+	hcb_usa_2_path = yes
+}
+hcb_usa_3_path = {
+	NOT = { has_completed_focus = USA_agricultural_adjustment_act }
+	has_completed_focus = USA_wpa
+}
+hcb_usa_3_skip = {
+	not = { OR = { has_idea = great_depression has_idea = great_depression_2 has_idea = great_depression_3 } }
+}
+hcb_usa_3_ready = {
+	hcb_usa_3_path = yes
+	congress_medium_support_trigger = yes has_government = democratic
+	NOT = { hcb_usa_3_skip = yes }
+}
+hcb_usa_4_path = {
+	NOT = { has_completed_focus = USA_fair_labour_standards_act }
+	has_completed_focus = USA_agricultural_adjustment_act
+}
+hcb_usa_4_skip = {
+	not = { OR = { has_idea = great_depression has_idea = great_depression_2 has_idea = great_depression_3 } }
+}
+hcb_usa_4_ready = {
+	hcb_usa_4_path = yes
+	congress_medium_support_trigger = yes has_government = democratic not = { has_country_flag = USA_great_depression_cooldown }
+	NOT = { hcb_usa_4_skip = yes }
+}
+hcb_usa_5_path = {
+	NOT = { has_completed_focus = USA_federal_housing_act }
+	has_completed_focus = USA_fair_labour_standards_act
+}
+hcb_usa_5_ready = {
+	hcb_usa_5_path = yes
+	congress_medium_support_trigger = yes has_government = democratic not = { has_country_flag = USA_great_depression_cooldown }
+}
+hcb_usa_6_path = {
+	NOT = { has_completed_focus = USA_neutrality_act }
+	OR = {
+		has_completed_focus = USA_continue_the_new_deal
+		has_completed_focus = USA_reestablish_the_gold_standard
+	}
+	NOT = { has_completed_focus = USA_limited_intervention }
+	if = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = USA_limited_intervention } }
+}
+hcb_usa_6_ready = {
+	hcb_usa_6_path = yes
+	congress_low_support_trigger = yes democratic > 0.95 NOT = { has_idea_with_trait = fascist_demagogue } NOT = { has_idea_with_trait = communist_revolutionary }
+}
+hcb_usa_7_path = {
+	NOT = { has_completed_focus = USA_arsenal_of_democracy }
+	has_completed_focus = USA_neutrality_act
+}
+hcb_usa_7_skip = {
+	AND = { AND = { all_owned_state = { free_building_slots = { building = industrial_complex size < 3 include_locked = yes } } } AND = { all_owned_state = { free_building_slots = { building = dockyard size < 3 include_locked = yes } } } }
+}
+hcb_usa_7_ready = {
+	hcb_usa_7_path = yes
+	democratic > 0.95
+	NOT = { hcb_usa_7_skip = yes }
+}
+hcb_usa_8_path = {
+	NOT = { has_completed_focus = USA_scientist_haven }
+	OR = {
+		has_completed_focus = USA_black_chamber
+		has_completed_focus = USA_arsenal_of_democracy
+	}
+}
+hcb_usa_8_ready = {
+	hcb_usa_8_path = yes
+	has_government = democratic
+}
+hcb_usa_9_path = {
+	NOT = { has_completed_focus = USA_the_giant_wakes }
+	has_completed_focus = USA_arsenal_of_democracy
+}
+hcb_usa_9_skip = {
+	has_idea = USA_homeland_defense
+}
+hcb_usa_9_ready = {
+	hcb_usa_9_path = yes
+	OR = { has_war = yes has_war_support > 0.3 } democratic > 0.95
+	NOT = { hcb_usa_9_skip = yes }
+}
+hcb_usa_10_path = {
+	NOT = { has_completed_focus = USA_wartime_industry }
+	has_completed_focus = USA_the_giant_wakes
+}
+hcb_usa_10_ready = {
+	hcb_usa_10_path = yes
+	democratic > 0.95
+}
+hcb_usa_11_path = {
+	NOT = { has_completed_focus = USA_office_of_scientific_research_and_development }
+	has_completed_focus = USA_wpa
+}
+hcb_usa_11_ready = {
+	hcb_usa_11_path = yes
+}
+hcb_usa_12_path = {
+	NOT = { has_completed_focus = USA_war_department }
+}
+hcb_usa_12_ready = {
+	hcb_usa_12_path = yes
+}
+hcb_usa_13_path = {
+	NOT = { has_completed_focus = USA_war_plans_division }
+}
+hcb_usa_13_ready = {
+	hcb_usa_13_path = yes
+}
+hcb_usa_14_path = {
+	NOT = { has_completed_focus = USA_intervention_in_asia }
+	has_completed_focus = USA_war_plans_division
+}
+hcb_usa_14_ready = {
+	hcb_usa_14_path = yes
+}
+hcb_usa_15_path = {
+	NOT = { has_completed_focus = USA_war_plan_orange }
+	has_completed_focus = USA_intervention_in_asia
+}
+hcb_usa_15_ready = {
+	hcb_usa_15_path = yes
+}
+hcb_usa_16_path = {
+	NOT = { has_completed_focus = USA_air_war_plans_division }
+	has_completed_focus = USA_war_department
+}
+hcb_usa_16_ready = {
+	hcb_usa_16_path = yes
+}
+hcb_usa_17_path = {
+	NOT = { has_completed_focus = USA_intervention_in_europe }
+	has_completed_focus = USA_war_plans_division
+}
+hcb_usa_17_ready = {
+	hcb_usa_17_path = yes
+}
+hcb_usa_18_path = {
+	NOT = { has_completed_focus = USA_war_plan_black }
+	has_completed_focus = USA_intervention_in_europe
+}
+hcb_usa_18_ready = {
+	hcb_usa_18_path = yes
+}
+hcb_usa_19_path = {
+	NOT = { has_completed_focus = USA_selective_training_act }
+	has_completed_focus = USA_war_department
+}
+hcb_usa_19_ready = {
+	hcb_usa_19_path = yes
+	if = { limit = { threat < 0.5 has_war = no } congress_high_support_trigger = yes } else = { congress_low_support_trigger = yes }
+}
+hcb_usa_20_path = {
+	NOT = { has_completed_focus = USA_two_ocean_navy_act }
+	has_completed_focus = USA_war_department
+}
+hcb_usa_20_ready = {
+	hcb_usa_20_path = yes
+	if = { limit = { threat < 0.5 has_war = no } congress_high_support_trigger = yes } else = { congress_low_support_trigger = yes } controls_state = 378 controls_state = 358
+}
+hcb_usa_21_path = {
+	NOT = { has_completed_focus = USA_lend_lease_act }
+	OR = {
+		has_completed_focus = USA_neutrality_act
+		has_completed_focus = USA_limited_intervention
+	}
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_usa_21_ready = {
+	hcb_usa_21_path = yes
+	if = { limit = { has_war_support > 0.4 } congress_medium_support_trigger = yes } else = { congress_high_support_trigger = yes } democratic > 0.95 if = { limit = { has_completed_focus = USA_neutrality_act } any_other_country = { is_major = yes has_government = ROOT has_war = yes surrender_progress > 0 } }
+}
+hcb_usa_22_path = {
+	NOT = { has_completed_focus = USA_destroyers_for_bases }
+	has_completed_focus = USA_war_plan_black
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_usa_22_skip = {
+	NOT = { 696 = { is_controlled_by = ENG } } NOT = { 331 = { is_controlled_by = ENG } } NOT = { 308 = { is_controlled_by = ENG } } NOT = { 693 = { is_controlled_by = ENG } } NOT = { 689 = { is_controlled_by = ENG } } NOT = { 691 = { is_controlled_by = ENG } } ENG = { exists = no }
+}
+hcb_usa_22_ready = {
+	hcb_usa_22_path = yes
+	country_exists = GER is_subject = no ENG = { NOT = { is_in_faction_with = GER } } ENG = { has_government = ROOT has_war = yes not = { has_war_with = ROOT } any_enemy_country = { is_major = yes } }
+	NOT = { hcb_usa_22_skip = yes }
+}
+hcb_usa_23_path = {
+	NOT = { has_completed_focus = USA_military_construction }
+	has_completed_focus = USA_arsenal_of_democracy
+}
+hcb_usa_23_ready = {
+	hcb_usa_23_path = yes
+	OR = { has_war = yes has_war_support > 0.3 }
+}
+hcb_usa_24_path = {
+	NOT = { has_completed_focus = USA_USACE_projects }
+	has_completed_focus = USA_military_construction
+}
+hcb_usa_24_ready = {
+	hcb_usa_24_path = yes
+	OR = { has_war_support > 0.3 has_war = yes }
+}
+hcb_usa_25_path = {
+	NOT = { has_completed_focus = USA_defense_of_the_pacific }
+	has_completed_focus = USA_war_plan_yellow
+	has_completed_focus = USA_war_plan_orange
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_usa_25_ready = {
+	hcb_usa_25_path = yes
+	JAP = { exists = yes NOT = { has_government = ROOT } } any_state_of = { target = { 650 631 532 638 642 } is_fully_controlled_by = ROOT }
+}
+hcb_usa_26_path = {
+	NOT = { has_completed_focus = USA_war_plan_yellow }
+	has_completed_focus = USA_intervention_in_asia
+}
+hcb_usa_26_ready = {
+	hcb_usa_26_path = yes
+}
+hcb_usa_27_path = {
+	NOT = { has_completed_focus = USA_strategic_bombing }
+	has_completed_focus = USA_air_war_plans_division
+	NOT = { has_completed_focus = USA_air_support }
+}
+hcb_usa_27_ready = {
+	hcb_usa_27_path = yes
+}
+hcb_usa_28_path = {
+	NOT = { has_completed_focus = USA_escort_fighters }
+	OR = {
+		has_completed_focus = USA_air_support
+		has_completed_focus = USA_strategic_bombing
+	}
+}
+hcb_usa_28_ready = {
+	hcb_usa_28_path = yes
+}
+hcb_usa_29_path = {
+	NOT = { has_completed_focus = USA_maritime_commission }
+	has_completed_focus = USA_two_ocean_navy_act
+}
+hcb_usa_29_ready = {
+	hcb_usa_29_path = yes
+}
+hcb_usa_30_path = {
+	NOT = { has_completed_focus = USA_liberty_ships }
+	has_completed_focus = USA_maritime_commission
+}
+hcb_usa_30_ready = {
+	hcb_usa_30_path = yes
+}
+hcb_usa_31_path = {
+	NOT = { has_completed_focus = USA_louisiana_maneuvers }
+	has_completed_focus = USA_selective_training_act
+}
+hcb_usa_31_ready = {
+	hcb_usa_31_path = yes
+}
+hcb_usa_32_path = {
+	NOT = { has_completed_focus = USA_support_rock_island }
+	has_completed_focus = USA_selective_training_act
+}
+hcb_usa_32_ready = {
+	hcb_usa_32_path = yes
+}
+hcb_usa_33_path = {
+	NOT = { has_completed_focus = USA_tank_experiments }
+	has_completed_focus = USA_support_rock_island
+}
+hcb_usa_33_ready = {
+	hcb_usa_33_path = yes
+}
+hcb_usa_34_path = {
+	NOT = { has_completed_focus = USA_rubber_reserve_company }
+	has_completed_focus = USA_office_of_scientific_research_and_development
+}
+hcb_usa_34_ready = {
+	hcb_usa_34_path = yes
+}
+hcb_usa_35_path = {
+	NOT = { has_completed_focus = USA_army_of_the_united_states }
+	has_completed_focus = USA_louisiana_maneuvers
+}
+hcb_usa_35_ready = {
+	hcb_usa_35_path = yes
+}
+hcb_usa_36_path = {
+	NOT = { has_completed_focus = USA_fund_the_navy }
+	has_completed_focus = USA_two_ocean_navy_act
+}
+hcb_usa_36_ready = {
+	hcb_usa_36_path = yes
+}
+hcb_usa_37_path = {
+	NOT = { has_completed_focus = USA_bureau_of_ships }
+	has_completed_focus = USA_two_ocean_navy_act
+}
+hcb_usa_37_ready = {
+	hcb_usa_37_path = yes
+}
+hcb_usa_38_path = {
+	NOT = { has_completed_focus = USA_carrier_primacy }
+	has_completed_focus = USA_bureau_of_ships
+	NOT = { has_completed_focus = USA_battleship_primacy }
+}
+hcb_usa_38_ready = {
+	hcb_usa_38_path = yes
+}
+hcb_usa_39_path = {
+	NOT = { has_completed_focus = USA_bureau_of_aeronautics }
+	has_completed_focus = USA_carrier_primacy
+}
+hcb_usa_39_ready = {
+	hcb_usa_39_path = yes
+}
+hcb_usa_40_path = {
+	NOT = { has_completed_focus = USA_naval_radar }
+	has_completed_focus = USA_bureau_of_aeronautics
+}
+hcb_usa_40_ready = {
+	hcb_usa_40_path = yes
+}
+hcb_usa_41_path = {
+	NOT = { has_completed_focus = USA_build_the_pentagon }
+	has_completed_focus = USA_war_department
+}
+hcb_usa_41_ready = {
+	hcb_usa_41_path = yes
+}
+hcb_usa_42_path = {
+	NOT = { has_completed_focus = USA_combined_bomber_offensive }
+	has_completed_focus = USA_strategic_bombing
+}
+hcb_usa_42_ready = {
+	hcb_usa_42_path = yes
+	has_war = yes OR = { is_in_faction_with = GER is_in_faction_with = JAP is_in_faction_with = ITA is_in_faction_with = SOV is_in_faction_with = FRA is_in_faction_with = ENG }
+}
+hcb_usa_43_path = {
+	NOT = { has_completed_focus = USA_escort_effort }
+	has_completed_focus = USA_bureau_of_ships
+}
+hcb_usa_43_ready = {
+	hcb_usa_43_path = yes
+}
+hcb_usa_44_path = {
+	NOT = { has_completed_focus = USA_convoy_tactics }
+	has_completed_focus = USA_escort_effort
+}
+hcb_usa_44_ready = {
+	hcb_usa_44_path = yes
+}
+hcb_usa_45_path = {
+	NOT = { has_completed_focus = USA_expand_the_USMC }
+	has_completed_focus = USA_fund_the_navy
+}
+hcb_usa_45_ready = {
+	hcb_usa_45_path = yes
+}
+hcb_usa_46_path = {
+	NOT = { has_completed_focus = USA_amphibious_operations }
+	has_completed_focus = USA_expand_the_USMC
+}
+hcb_usa_46_ready = {
+	hcb_usa_46_path = yes
+}
+hcb_usa_47_path = {
+	NOT = { has_completed_focus = USA_tank_destroyer_doctrine }
+	has_completed_focus = USA_tank_experiments
+	NOT = { has_completed_focus = USA_main_battle_tanks }
+}
+hcb_usa_47_ready = {
+	hcb_usa_47_path = yes
+}
+hcb_usa_48_path = {
+	NOT = { has_completed_focus = USA_armored_infantry }
+	OR = {
+		has_completed_focus = USA_main_battle_tanks
+		has_completed_focus = USA_tank_destroyer_doctrine
+	}
+}
+hcb_usa_48_ready = {
+	hcb_usa_48_path = yes
+}
+hcb_usa_49_path = {
+	NOT = { has_completed_focus = USA_airborne_divisions }
+	has_completed_focus = USA_louisiana_maneuvers
+}
+hcb_usa_49_ready = {
+	hcb_usa_49_path = yes
+}
+hcb_usa_50_path = {
+	NOT = { has_completed_focus = USA_first_special_service_force }
+	has_completed_focus = USA_selective_training_act
+}
+hcb_usa_50_ready = {
+	hcb_usa_50_path = yes
+}
+hcb_usa_51_path = {
+	NOT = { has_completed_focus = USA_manhattan_project }
+	has_completed_focus = USA_scientist_haven
+}
+hcb_usa_51_ready = {
+	hcb_usa_51_path = yes
+}
+hcb_usa_52_path = {
+	NOT = { has_completed_focus = USA_womens_armed_service_integration_act }
+	has_completed_focus = USA_army_of_the_united_states
+}
+hcb_usa_52_ready = {
+	hcb_usa_52_path = yes
+	congress_medium_support_trigger = yes
+}
+hcb_usa_53_path = {
+	NOT = { has_completed_focus = USA_fleet_submarines }
+	has_completed_focus = USA_bureau_of_ships
+}
+hcb_usa_53_ready = {
+	hcb_usa_53_path = yes
+	is_special_project_completed = sp:sp_naval_cruiser_submarine
+}
+hcb_usa_54_path = {
+	NOT = { has_completed_focus = USA_unrestricted_submarine_warfare }
+	has_completed_focus = USA_fleet_submarines
+}
+hcb_usa_54_ready = {
+	hcb_usa_54_path = yes
+}
+hcb_usa_55_path = {
+	NOT = { has_completed_focus = USA_intervention_in_the_americas }
+	has_completed_focus = USA_war_plans_division
+}
+hcb_usa_55_ready = {
+	hcb_usa_55_path = yes
+}
+hcb_usa_56_path = {
+	NOT = { has_completed_focus = USA_reinforce_monroe_doctrine }
+	has_completed_focus = USA_intervention_in_the_americas
+}
+hcb_usa_56_ready = {
+	hcb_usa_56_path = yes
+}
+hcb_usa_57_path = {
+	NOT = { has_completed_focus = USA_war_plan_gray }
+	has_completed_focus = USA_reinforce_monroe_doctrine
+}
+hcb_usa_57_ready = {
+	hcb_usa_57_path = yes
+}
+hcb_usa_58_path = {
+	NOT = { has_completed_focus = USA_hemisphere_defense }
+	has_completed_focus = USA_war_plan_gray
+	NOT = { has_country_flag = fcb_off_foreign }
+}
+hcb_usa_58_ready = {
+	hcb_usa_58_path = yes
+}
+hcb_usa_valid = {
+	OR = {
+		AND = {
+			check_variable = { fcb_work = 1 }
+			hcb_usa_1_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 2 }
+			hcb_usa_2_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 3 }
+			hcb_usa_3_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 4 }
+			hcb_usa_4_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 5 }
+			hcb_usa_5_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 6 }
+			hcb_usa_6_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 7 }
+			hcb_usa_7_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 8 }
+			hcb_usa_8_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 9 }
+			hcb_usa_9_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 10 }
+			hcb_usa_10_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 11 }
+			hcb_usa_11_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 12 }
+			hcb_usa_12_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 13 }
+			hcb_usa_13_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 14 }
+			hcb_usa_14_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 15 }
+			hcb_usa_15_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 16 }
+			hcb_usa_16_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 17 }
+			hcb_usa_17_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 18 }
+			hcb_usa_18_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 19 }
+			hcb_usa_19_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 20 }
+			hcb_usa_20_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 21 }
+			hcb_usa_21_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 22 }
+			hcb_usa_22_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 23 }
+			hcb_usa_23_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 24 }
+			hcb_usa_24_path = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 25 }
+			hcb_usa_25_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 26 }
+			hcb_usa_26_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 27 }
+			hcb_usa_27_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 28 }
+			hcb_usa_28_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 29 }
+			hcb_usa_29_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 30 }
+			hcb_usa_30_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 31 }
+			hcb_usa_31_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 32 }
+			hcb_usa_32_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 33 }
+			hcb_usa_33_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 34 }
+			hcb_usa_34_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 35 }
+			hcb_usa_35_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 36 }
+			hcb_usa_36_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 37 }
+			hcb_usa_37_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 38 }
+			hcb_usa_38_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 39 }
+			hcb_usa_39_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 40 }
+			hcb_usa_40_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 41 }
+			hcb_usa_41_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 42 }
+			hcb_usa_42_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 43 }
+			hcb_usa_43_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 44 }
+			hcb_usa_44_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 45 }
+			hcb_usa_45_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 46 }
+			hcb_usa_46_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 47 }
+			hcb_usa_47_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 48 }
+			hcb_usa_48_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 49 }
+			hcb_usa_49_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 50 }
+			hcb_usa_50_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 51 }
+			hcb_usa_51_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 52 }
+			hcb_usa_52_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 53 }
+			hcb_usa_53_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 54 }
+			hcb_usa_54_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 55 }
+			hcb_usa_55_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 56 }
+			hcb_usa_56_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 57 }
+			hcb_usa_57_ready = yes
+		}
+		AND = {
+			check_variable = { fcb_work = 58 }
+			hcb_usa_58_ready = yes
+		}
+	}
+}
